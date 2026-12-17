@@ -3,10 +3,10 @@
   <channel>
     <title>英语语法小课</title>
     <link>https://github.com/ppboomhhh/english-grammar</link>
-    <description>英语语法小课 RSS 订阅源（精选自开源课程，以 CC BY-SA 4.0 相同方式共享）</description>
+    <description>英语语法小课 · 第 1–3 课学习句子结构，第 4–11 课练习长句精读。每课附练习与解析（CC BY-SA 4.0）。</description>
     <language>zh-CN</language>
-    <copyright>Adapted from Bilingual English Grammar Courseware by Adam Wang (CC BY-SA 4.0)</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 15:05:00 +0800</lastBuildDate>
+    <copyright>第 1–3 课：Adapted from Bilingual English Grammar Courseware by Adam Wang (CC BY-SA 4.0)。第 4–11 课：《英语语法小课》长句精读系列（CC BY-SA 4.0）。</copyright>
+    <lastBuildDate>Thu, 17 Dec 2026 19:15:54 +0800</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/ppboomhhh/english-grammar/main/grammar.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>第 1 课（学习顺序 1/3）：句子成分（M11 · Sentence Elements）</title>
@@ -230,6 +230,240 @@
 <blockquote><p><strong>判定口诀 · Shortcut：</strong>数谓语、看连词：一套主谓是 <em>简单</em>，逗号 + 连词是 <em>并列</em>，从句挂主句是 <em>复合</em>。</p></blockquote>
 <hr/>
 <p><strong>来源与许可声明：</strong><br/>原课程：《高校英语语法双语课件 · Bilingual English Grammar Courseware》（Part Ⅱ 句法篇 · M14 句子的种类（Simple · Compound · Complex））<br/>原作者：Adam Wang（英语教师，arikimizord@163.com）<br/>原仓库：<a href="https://github.com/Arikimizord/english-grammar-bilingual-slides">https://github.com/Arikimizord/english-grammar-bilingual-slides</a><br/>原课链接：<a href="https://github.com/Arikimizord/english-grammar-bilingual-slides/blob/main/content/sentence-types.py">https://github.com/Arikimizord/english-grammar-bilingual-slides/blob/main/content/sentence-types.py</a><br/>许可协议：原教学内容与例句采用 <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0（署名-相同方式共享 4.0 国际）</a> 发布，本改编 RSS 条目同样以 CC BY-SA 4.0 许可共享。<br/>修改说明：从原仓库教学内容源码提取完整内容并转换为适配 RSS 阅读器的 HTML 排版，仅在开头新增一句中文学习目标并将练习题与参考答案分层排版；原讲解、例句、常见错误与练习解析均保留自原课程，未使用原仓库 AGPL-3.0 演示模板。</p>
+]]></description>
+    </item>
+    <item>
+      <title>第 4 课（长句精读 1/8）：哪个样品裂了？找出名词和它的修饰语</title>
+      <link>https://github.com/hzpt-inet-club/english-note/blob/62624d81c2cb236a725a97f656fd90001da1a75e/docs/guide/adjectiveToNoun.md</link>
+      <guid isPermaLink="false">english-grammar-close-reading-modifiers</guid>
+      <pubDate>Thu, 17 Dec 2026 19:15:45 +0800</pubDate>
+      <description><![CDATA[
+<p><strong>学习目标</strong>　读到一串名词时，能找出主语的中心词，判断后面的动作或状态属于谁。</p>
+<blockquote><p>The small sample on the shelf between the boxes <strong>was</strong> damaged.</p></blockquote>
+<p>架子上那几个盒子之间的小样品受损了。为什么离动词最近的名词是复数 boxes，却用 was？</p>
+<h2>先缩短，再把细节放回去</h2>
+<ol>
+<li><strong>The sample was damaged.</strong> 样品受损了。主语的中心词是单数 sample，所以用 was。</li>
+<li><strong>The small sample</strong> 中，small 放在名词前，告诉我们样品的大小。</li>
+<li><strong>on the shelf</strong> 说明样品在架子上。<strong>between the boxes</strong> 把位置缩小到盒子之间。即便 boxes 是复数，主句仍然用 was。</li>
+</ol>
+<h2>修饰语也能跟在名词后面</h2>
+<p>We found <strong>something unusual</strong> in the sample. 我们在样品中发现了异常之处。形容词修饰 something、anything 等不定代词时通常放在后面。</p>
+<p>再看同一地点的三种说法。<em>at the desk</em> 指在桌旁这个位置，<em>on the desk</em> 指在桌面上，<em>in the desk</em> 指在桌子内部，例如抽屉里。选词取决于想表达的空间关系。</p>
+<h2>随堂练习</h2>
+<ol><li>The labels on the bottle ___ wet. 填 was 还是 were？哪里湿了？</li><li>The box next to the samples on the desk was empty. 哪个东西是空的？</li><li>把 unusual 放进 Did you notice anything? 中。</li></ol>
+<hr/>
+<h3>答案与解析</h3>
+<ol><li><strong>were</strong>。湿的是标签 labels。瓶子本身湿不湿，句子没说。</li><li><strong>The box</strong>。先读 The box was empty，再补回修饰信息。</li><li>Did you notice <strong>anything unusual</strong>? 你注意到什么异常了吗？</li></ol>
+<hr/>
+<p>选题参考　hzpt-inet-club / english-note（<a href="https://github.com/hzpt-inet-club/english-note/blob/62624d81c2cb236a725a97f656fd90001da1a75e/LICENSE">MIT</a>）<br/><a href="https://github.com/hzpt-inet-club/english-note/blob/62624d81c2cb236a725a97f656fd90001da1a75e/docs/guide/adjectiveToNoun.md">形容词和名词</a> · <a href="https://github.com/hzpt-inet-club/english-note/blob/62624d81c2cb236a725a97f656fd90001da1a75e/docs/guide/preposition.md">地点介词</a></p>
+<p>延伸阅读　<a href="https://dictionary.cambridge.org/grammar/british-grammar/adjectives-before-nouns">Cambridge · 形容词的位置</a> / <a href="https://dictionary.cambridge.org/grammar/british-grammar/in-on-at-place">Cambridge · 地点介词</a></p>
+<p>《英语语法小课》长句精读系列 · 讲解、例句与练习为本系列编写，采用 <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> 共享。外部参考资料按原站许可使用。</p>
+]]></description>
+    </item>
+    <item>
+      <title>第 5 课（长句精读 2/8）：谁只检查了什么？读懂 only 的范围</title>
+      <link>https://github.com/hzpt-inet-club/english-note/blob/62624d81c2cb236a725a97f656fd90001da1a75e/docs/guide/adverb.md</link>
+      <guid isPermaLink="false">english-grammar-close-reading-only-focus</guid>
+      <pubDate>Thu, 17 Dec 2026 19:15:46 +0800</pubDate>
+      <description><![CDATA[
+<p><strong>学习目标</strong>　看到 only 时，能说清楚它排除了哪些可能，哪些问题仍然没有答案。</p>
+<h2>两份交接记录</h2>
+<p>A. <strong>Only Mei</strong> checked the labels.<br/>只有梅检查了标签。</p>
+<p>B. Mei checked <strong>only the labels</strong>.<br/>梅只检查了标签。</p>
+<p>A 回答“谁检查了标签”。梅可能还检查了包装。B 回答“梅检查了哪些东西”。其他人也有可能检查过标签。</p>
+<h2>only 在动词前时，读一读上下文</h2>
+<p><em>Mei only checked the labels.</em> 这句单独出现时，only 的位置还不足以确定说话人想强调什么。试着看后面接哪一句。</p>
+<ul><li><strong>She didn’t replace them.</strong> 她只是检查了一下，没更换标签。对比的是两个动作。</li><li><strong>She didn’t check the seals.</strong> 她只检查了标签，没检查封条。对比的是两样东西。</li></ul>
+<p>写交接记录时，可以把 only 放到要限定的词组前，或直接补一句，说明没做什么。</p>
+<h2>随堂练习</h2>
+<ol><li>Only Ben read the report. 能否推出本没读邮件？</li><li>Ben read only the first page. 能否推出其他人没读第一页？</li><li>“只有夜班组发现了这条裂纹。”用 only 改写 The night team noticed the crack.</li></ol>
+<hr/>
+<h3>答案与解析</h3>
+<ol><li>不能。句子限定了读报告的人，没交代本还读了什么。</li><li>不能。它限定了本的阅读范围，没交代其他读者。</li><li><strong>Only the night team</strong> noticed the crack. 把 only 放在主语前，限定发现裂纹的团队。</li></ol>
+<hr/>
+<p>选题参考　hzpt-inet-club / english-note（<a href="https://github.com/hzpt-inet-club/english-note/blob/62624d81c2cb236a725a97f656fd90001da1a75e/LICENSE">MIT</a>）<br/><a href="https://github.com/hzpt-inet-club/english-note/blob/62624d81c2cb236a725a97f656fd90001da1a75e/docs/guide/adverb.md">副词</a></p>
+<p>延伸阅读　<a href="https://dictionary.cambridge.org/grammar/british-grammar/only">Cambridge · only 的位置和含义</a></p>
+<p>《英语语法小课》长句精读系列 · 讲解、例句与练习为本系列编写，采用 <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> 共享。外部参考资料按原站许可使用。</p>
+]]></description>
+    </item>
+    <item>
+      <title>第 6 课（长句精读 3/8）：比谁快，还是比以前快？补全 than 后的省略</title>
+      <link>https://github.com/hzpt-inet-club/english-note/blob/62624d81c2cb236a725a97f656fd90001da1a75e/docs/guide/compare.md</link>
+      <guid isPermaLink="false">english-grammar-close-reading-comparison</guid>
+      <pubDate>Thu, 17 Dec 2026 19:15:47 +0800</pubDate>
+      <description><![CDATA[
+<p><strong>学习目标</strong>　找出比较的双方，避免把人、物、属性和时间混在一起。</p>
+<h2>先看比较的是哪项指标</h2>
+<p>The weight of sample A is lower than <strong>that of sample B</strong>.</p>
+<p>样品 A 的重量小于样品 B 的重量。这里的 that 代替前面出现过的 <strong>the weight</strong>。把两边都写出来，就是 A 的重量和 B 的重量。也可以直接说 <em>Sample A is lighter than sample B.</em></p>
+<h2>短短一个 did，能帮你找出比较对象</h2>
+<ul><li>Lin finished the test faster than <strong>Jo did</strong>. 林比乔更快完成测试。did 代替 finished the test。</li><li>Lin finished the test faster than <strong>she did last week</strong>. 林这次完成测试比她上周更快。这次换了时间，做测试的人没换。</li></ul>
+<h2>一句话可能有两种读法</h2>
+<p><em>Jo trusts Lin more than Pat.</em> 到底是谁信任谁？补上被省略的词，就能看出区别。</p>
+<ul><li>Jo trusts Lin more than <strong>Pat does</strong>. 乔比帕特更信任林。比较的是两个人对林的信任程度。</li><li>Jo trusts Lin more than <strong>she trusts Pat</strong>. 乔对林的信任超过了她对帕特的信任。</li></ul>
+<h2>随堂练习</h2>
+<ol><li>The cost of shipping is higher than that of storage. 两边分别是什么费用？</li><li>The repair took longer than we expected. 实际耗时和预期耗时，哪个更长？</li><li>“安比马克检查了更多样品。”补全 Ann checked more samples than Mark ___.</li></ol>
+<hr/>
+<h3>答案与解析</h3>
+<ol><li>运输费和仓储费。that 指 the cost。</li><li>实际耗时更长。than 后面给出了预期的参照值。</li><li><strong>did</strong>。比较的是安和马克各自检查的样品数量。</li></ol>
+<hr/>
+<p>选题参考　hzpt-inet-club / english-note（<a href="https://github.com/hzpt-inet-club/english-note/blob/62624d81c2cb236a725a97f656fd90001da1a75e/LICENSE">MIT</a>）<br/><a href="https://github.com/hzpt-inet-club/english-note/blob/62624d81c2cb236a725a97f656fd90001da1a75e/docs/guide/compare.md">比较级</a></p>
+<p>延伸阅读　<a href="https://dictionary.cambridge.org/us/grammar/british-grammar/comparison-clauses-bigger-than-we-had-imagined">Cambridge · 比较从句与省略</a></p>
+<p>《英语语法小课》长句精读系列 · 讲解、例句与练习为本系列编写，采用 <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> 共享。外部参考资料按原站许可使用。</p>
+]]></description>
+    </item>
+    <item>
+      <title>第 7 课（长句精读 4/8）：雨停了，比赛为什么还取消了？区分时间、原因和让步</title>
+      <link>https://dictionary.cambridge.org/grammar/british-grammar/because-because-of</link>
+      <guid isPermaLink="false">english-grammar-close-reading-reason-and-contrast</guid>
+      <pubDate>Thu, 17 Dec 2026 19:15:48 +0800</pubDate>
+      <description><![CDATA[
+<p><strong>学习目标</strong>　先找出发生了什么，再判断连接词有没有说明原因。</p>
+<h2>只换一个词，关系就变了</h2>
+<ul>
+<li>The team stopped playing <strong>after</strong> it started to rain.<br/>开始下雨后，球队停止了比赛。只交代先后，可能恰好到了休息时间。</li>
+<li>The team stopped playing <strong>because</strong> it started to rain.<br/>球队因为开始下雨而停止了比赛。这里明确交代了原因。</li>
+</ul>
+<p>because 后面可以接 <em>it started to rain</em> 这样的从句。改用名词短语时，可说 <em>because of the rain</em>。</p>
+<h2>把出乎意料的背景和真正的原因分开</h2>
+<blockquote><p><strong>Although</strong> the rain had stopped, the match was cancelled <strong>because</strong> the field was flooded.</p></blockquote>
+<p>尽管雨已经停了，比赛还是因为场地积水而取消了。<strong>Although</strong> 引出的情况让人原以为可以继续比赛。<strong>because</strong> 后才是取消比赛的理由。</p>
+<h2>否定的是动作，还是理由？</h2>
+<p><em>He didn’t leave because he was angry.</em> 脱离上下文，两种理解都有可能。对照下面两种更明确的写法。</p>
+<ul><li><strong>Because he was angry, he stayed.</strong> 他因为生气留了下来。</li><li><strong>He left, but not because he was angry.</strong> 他走了，但生气并非离开的原因。</li></ul>
+<h2>随堂练习</h2>
+<ol><li>Although the train was late, I missed it because I went to the wrong platform. 火车晚点和走错站台，哪个解释了我没赶上车？</li><li>The screen went dark after I pressed the button. 能断定按键导致黑屏吗？</li><li>We stayed indoors ___ the heavy rain. 填 because 还是 because of？</li></ol>
+<hr/>
+<h3>答案与解析</h3>
+<ol><li>走错站台。车晚点本来给了我更多时间，所以是让步背景。</li><li>不能。after 只明确了先后关系。按键导致黑屏是一种可能的解释。</li><li><strong>because of</strong>。the heavy rain 是名词短语。换成从句可写 because it was raining heavily。</li></ol>
+<hr/>
+<p>延伸阅读　<a href="https://dictionary.cambridge.org/grammar/british-grammar/because-because-of">Cambridge · because 与 because of</a> / <a href="https://dictionary.cambridge.org/grammar/british-grammar/although-or-though">Cambridge · although 与 though</a></p>
+<p>《英语语法小课》长句精读系列 · 讲解、例句与练习为本系列编写，采用 <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> 共享。外部参考资料按原站许可使用。</p>
+]]></description>
+    </item>
+    <item>
+      <title>第 8 课（长句精读 5/8）：进门时，测试已经结束了吗？用过去完成时排先后</title>
+      <link>https://dictionary.cambridge.org/grammar/british-grammar/past-perfect-i-</link>
+      <guid isPermaLink="false">english-grammar-close-reading-past-perfect</guid>
+      <pubDate>Thu, 17 Dec 2026 19:15:49 +0800</pubDate>
+      <description><![CDATA[
+<p><strong>学习目标</strong>　读懂 had + 过去分词，按事情实际发生的顺序复述句子。</p>
+<h2>同一个进门动作，三种不同的现场</h2>
+<p>把 <em>When I entered the lab</em> 想成“我走进实验室的那一刻”。接下来只看后半句。</p>
+<ul>
+<li>The test <strong>started</strong> when I entered the lab.<br/>我进门时，测试开始了。两个动作在时间上紧接或重合。</li>
+<li>The test <strong>was running</strong> when I entered the lab.<br/>我进门时，测试正在进行。我赶上了测试过程。</li>
+<li>The test <strong>had already ended</strong> when I entered the lab.<br/>我进门时，测试已经结束了。我没赶上测试。</li>
+</ul>
+<h2>过去完成时从哪个时刻往回看？</h2>
+<p><em>At nine, I found that someone had moved the samples.</em></p>
+<p>九点是我<strong>发现</strong>这件事的时间。移走样品发生在那之前。如果要说明八点就移走了，可以写 <em>At nine, I found that someone had moved the samples at eight.</em></p>
+<p>当 before、after 已经把先后说清楚时，两件事也可以都用一般过去时。例如 <em>I checked the labels before I packed the samples.</em> 我先核对标签，后打包样品。</p>
+<h2>随堂练习</h2>
+<ol><li>By the time we reached the gate, the plane had taken off. 先到登机口，还是飞机先起飞？</li><li>When I called, Jo was writing the report. 能确定报告当时已写完吗？</li><li>At noon, we discovered that the freezer had stopped working. 能确定冰柜是中午坏的吗？</li></ol>
+<hr/>
+<h3>答案与解析</h3>
+<ol><li>先起飞。reached 是参照点，had taken off 指此前已发生的事。</li><li>不能。was writing 表示打电话时还在写。</li><li>不能。中午发现，停机在先，具体时间未知。</li></ol>
+<hr/>
+<p>延伸阅读　<a href="https://dictionary.cambridge.org/grammar/british-grammar/past-perfect-i-">Cambridge · 过去完成时</a></p>
+<p>《英语语法小课》长句精读系列 · 讲解、例句与练习为本系列编写，采用 <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> 共享。外部参考资料按原站许可使用。</p>
+]]></description>
+    </item>
+    <item>
+      <title>第 9 课（长句精读 6/8）：经理说了什么？拆开报告里的两层从句</title>
+      <link>https://dictionary.cambridge.org/us/grammar/british-grammar/relative-pronouns</link>
+      <guid isPermaLink="false">english-grammar-close-reading-nested-clauses</guid>
+      <pubDate>Thu, 17 Dec 2026 19:15:50 +0800</pubDate>
+      <description><![CDATA[
+<p><strong>学习目标</strong>　读到 the report he had submitted was incomplete 时，能解释为什么 submitted 后又出现了 was。</p>
+<blockquote><p>The manager told the employee that the report he had submitted was incomplete.</p></blockquote>
+<p><strong>词汇提示</strong>　manager 经理，employee 员工，submit 提交，incomplete 不完整的。先想想，谁告诉谁？什么东西不完整？</p>
+<h2>从最短的句子开始</h2>
+<ol>
+<li><strong>The report was incomplete.</strong> 报告不完整。was 把 report 和它的状态 incomplete 连起来。</li>
+<li><strong>The report [he had submitted] was incomplete.</strong> 他之前提交的那份报告不完整。方括号里的定语从句回答“哪一份”。把它展开就是 <em>He had submitted the report.</em></li>
+<li><strong>The manager told the employee that</strong> … 经理告诉员工……。that 后面的整件事，就是经理说的内容。</li>
+</ol>
+<p>合起来就是“经理告诉员工，他之前提交的报告不完整。”单凭这句话，he 究竟指经理还是员工仍需上下文判断。想明确是员工提交的，可以写 <em>the report the employee had submitted</em>。</p>
+<h2>为什么有时看不见关系词？</h2>
+<p><em>the report <strong>(that)</strong> he had submitted</em> 中，he 是从句主语，报告是提交的对象。关系词在这个限定性定语从句中作宾语，可以省略。</p>
+<p>换成 <em>the report <strong>that</strong> caused the delay</em> 时，是报告导致了延误。that 作从句主语，这里不能直接删掉它。</p>
+<h2>随堂练习</h2>
+<ol><li>The files Maya sent yesterday are missing. 哪些文件不见了？把修饰部分划掉后还剩什么？</li><li>The engineer said that the sensor we replaced was faulty. 什么出了故障？谁换了它？</li><li>The sensor that failed was new. 能直接去掉 that 吗？</li></ol>
+<hr/>
+<h3>答案与解析</h3>
+<ol><li>玛雅昨天发的文件。主干是 <strong>The files are missing.</strong> 关系词可以放在 files 和 Maya 之间。</li><li>工程师说，我们更换的那个传感器有故障。we 是 replaced 的主语，sensor 是 was faulty 的主语。</li><li>不能。that 作 failed 的主语。主句表达的是 The sensor was new.</li></ol>
+<hr/>
+<p>延伸阅读　<a href="https://dictionary.cambridge.org/us/grammar/british-grammar/relative-pronouns">Cambridge · 关系代词</a> / <a href="https://dictionary.cambridge.org/grammar/british-grammar/say-or-tell">Cambridge · say 与 tell</a></p>
+<p>《英语语法小课》长句精读系列 · 讲解、例句与练习为本系列编写，采用 <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> 共享。外部参考资料按原站许可使用。</p>
+]]></description>
+    </item>
+    <item>
+      <title>第 10 课（长句精读 7/8）：下次会帮忙，还是当时本可以帮？读懂过去的假设</title>
+      <link>https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-third-mixed</link>
+      <guid isPermaLink="false">english-grammar-close-reading-third-conditional</guid>
+      <pubDate>Thu, 17 Dec 2026 19:15:51 +0800</pubDate>
+      <description><![CDATA[
+<p><strong>学习目标</strong>　辨认说话人是在做承诺，还是在设想过去本可以怎样。</p>
+<h2>先判断还有没有机会</h2>
+<p><strong>出发前</strong>　If you tell me the time, I’ll pick you up.<br/>你告诉我时间，我就去接你。接人的事还有机会发生。</p>
+<p><strong>回到家后</strong>　If you had told me the time, I would have picked you up.<br/>你要是当时告诉我时间，我就去接你了。这句话在回想一个未实现的可能。</p>
+<h2>拆开条件和结果</h2>
+<blockquote><p>If I <strong>had known</strong> about the problem, I <strong>would have helped</strong> you.</p></blockquote>
+<ul><li><strong>If + had + 过去分词</strong> 在这里设想过去的条件。当时要是知道有这个问题……</li><li><strong>would have + 过去分词</strong> 表示设想中的过去结果。……我当时就会帮你了。</li></ul>
+<p>通常可以听出，说话人当时并不知情，也没帮上忙。只译成“如果我知道，我会帮你”，读者可能误以为这是一个未来的承诺。</p>
+<h2>同样用 had，为什么意思变了？</h2>
+<p><em>I had left before you called.</em> 这是陈述过去的先后。<br/><em>If I had left earlier, I would have caught the train.</em> 这是想象另一种过去。要把 if 和后半句一起读。</p>
+<h2>随堂练习</h2>
+<ol><li>If the file arrives today, I’ll check it. 文件还有可能今天到吗？</li><li>If I had seen your message, I would have replied. 这能当作稍后回消息的承诺吗？</li><li>If we had checked the address, we ___ the mistake. 用 would 和 notice 补全，表达“当时就会发现”。</li></ol>
+<hr/>
+<h3>答案与解析</h3>
+<ol><li>有可能。说话人把今天收到文件当成仍然开放的条件。</li><li>不能。说话人回想的是过去，通常暗示没看到，所以没回复。</li><li><strong>would have noticed</strong>。地址核对和发现错误都属于对过去的设想。</li></ol>
+<hr/>
+<p>延伸阅读　<a href="https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-third-mixed">British Council · 第三条件句与混合条件句</a></p>
+<p>《英语语法小课》长句精读系列 · 讲解、例句与练习为本系列编写，采用 <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> 共享。外部参考资料按原站许可使用。</p>
+]]></description>
+    </item>
+    <item>
+      <title>第 11 课（长句精读 8/8）：综合精读｜一封延迟发货的邮件</title>
+      <link>https://dictionary.cambridge.org/grammar/british-grammar/say-or-tell</link>
+      <guid isPermaLink="false">english-grammar-close-reading-report-review</guid>
+      <pubDate>Thu, 17 Dec 2026 19:15:52 +0800</pubDate>
+      <description><![CDATA[
+<p><strong>学习目标</strong>　读完一封短邮件，分清已经发生的事、明确给出的理由和事后的假设。先用自己的话复述，再往下看答案。</p>
+<h2>邮件原文</h2>
+<blockquote><p>Hi Jo,</p>
+<p>Although the samples had passed the test, we delayed the shipment because the report you sent us was missing a page.</p>
+<p>At 10 a.m., the manager told us that the lab had already sent a complete copy to the wrong email address. Only Maya had noticed the error.</p>
+<p>If we had received the complete copy before nine, we would have shipped the samples this morning.</p>
+<p>Lin</p></blockquote>
+<p><strong>词汇提示</strong>　shipment 发货，was missing a page 缺了一页，complete copy 完整副本，address 地址，ship 发出货物。</p>
+<h2>先做六个判断</h2>
+<ol>
+<li>样品测试通过了吗？发货延迟的直接原因是什么？</li>
+<li>去掉第一句中的 although 和 because 两个从句，主句还剩什么？</li>
+<li>谁发来的报告缺页？从哪几个词看出来？</li>
+<li>上午十点发生了什么？能确定实验室几点发出了完整副本吗？</li>
+<li>Only Maya had noticed the error. 能推出玛雅只发现过这一个错误吗？</li>
+<li>最后一句是在确认发货时间吗？仅凭邮件，能知道下午是否发货吗？</li>
+</ol>
+<hr/>
+<h2>答案与解析</h2>
+<ol>
+<li><strong>通过了。</strong> Although 引出让步。because 后面才是直接原因，收到的报告缺了一页。</li>
+<li><strong>We delayed the shipment.</strong> 我们推迟了发货。先把这个结果找出来，再补上理由。</li>
+<li><strong>乔。</strong> 邮件开头写着 Hi Jo，the report [you sent us] 中的 you 指乔。乔发来的那份缺页，实验室发出的完整副本则发错了邮箱。</li>
+<li><strong>十点是经理告知的时间。</strong> had already sent 表示实验室在此之前已经发出副本。具体几点发出、是否早于九点，都无法确定。</li>
+<li><strong>不能。</strong> Only Maya 限定发现错误的人。她是否还发现了别的问题，邮件没有说。</li>
+<li><strong>最后一句是假设。</strong> 若九点前收到完整副本，上午就会发货。句中没有确认实际发货时间，也没有提到下午的安排。</li>
+</ol>
+<h2>再试一次</h2>
+<p>遮住原文，用英文回复乔，说明延误原因，再问能否重新发送完整报告。</p>
+<p><strong>参考写法</strong>　We delayed the shipment because a page was missing from the report. Could you send us the full report again?</p>
+<hr/>
+<p>延伸阅读　<a href="https://dictionary.cambridge.org/grammar/british-grammar/say-or-tell">Cambridge · say 与 tell</a> / <a href="https://dictionary.cambridge.org/us/grammar/british-grammar/relative-pronouns">Cambridge · 关系代词</a> / <a href="https://dictionary.cambridge.org/grammar/british-grammar/past-perfect-i-">Cambridge · 过去完成时</a> / <a href="https://dictionary.cambridge.org/grammar/british-grammar/because-because-of">Cambridge · because 与 because of</a> / <a href="https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-third-mixed">British Council · 第三条件句与混合条件句</a></p>
+<p>《英语语法小课》长句精读系列 · 讲解、例句与练习为本系列编写，采用 <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> 共享。外部参考资料按原站许可使用。</p>
 ]]></description>
     </item>
   </channel>
