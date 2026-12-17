@@ -3,40 +3,40 @@
   <channel>
     <title>英语语法小课</title>
     <link>https://github.com/ppboomhhh/english-grammar</link>
-    <description>第一模块 · 入门 00 为导读，01–12 为课程，13 为自测。另保留长句精读系列 8 课。请按入门编号学习。</description>
+    <description>第一模块分四个单元，00 为导读，01–12 为课程，13 为自测。另保留长句精读系列 8 课。请按入门编号学习。</description>
     <language>zh-CN</language>
     <copyright>入门 05、06、11 改编自 Adam Wang 的 Bilingual English Grammar Courseware。入门系列与长句精读系列采用 CC BY-SA 4.0，详见各课署名。</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 19:48:22 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 20:13:05 +0800</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/ppboomhhh/english-grammar/main/grammar.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>第一模块修订目录｜从这里打开新版入门课</title>
+      <title>第一模块｜四个单元的学习顺序与讲义</title>
       <link>https://github.com/ppboomhhh/english-grammar/blob/main/README.md</link>
       <guid isPermaLink="false">english-grammar-basics-revision-20261217</guid>
-      <pubDate>Thu, 17 Dec 2026 19:48:22 +0800</pubDate>
+      <pubDate>Thu, 17 Dec 2026 20:13:05 +0800</pubDate>
       <category>入门导览</category>
       <description><![CDATA[
-<p>入门课已经重新编排。原来读过的内容可以直接从下面的目录进入，不需要更换订阅地址。</p>
+<p>第一模块分为四个单元。每课先解释概念，再带你读例句，逐步加入新条件。第 04、07、10、12 课末尾用同一个故事复习。</p>
 <p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/00.md">先读导读</a>　·　<a href="https://github.com/ppboomhhh/english-grammar/blob/main/reference.md">查询语法用法</a></p>
-<h2>读清人物和物品</h2>
+<h2>单元一　从单词到主语</h2>
 <p>找出谁做了什么，判断代词指谁。</p>
-<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/01.md">01　词性与成分｜拍照的人，还是喜欢照片的人？</a></p>
-<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/02.md">02　名词与冠词｜借一支笔，还是借刚才那支？</a></p>
-<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/03.md">03　代词与指代｜这条消息到底是谁发的？</a></p>
-<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/04.md">04　主谓一致｜为什么一盒电池用 is？</a></p>
-<h2>看懂句子主干</h2>
+<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/01.md">01　词性与句子成分｜一个词为什么能有两个身份？</a></p>
+<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/02.md">02　名词与冠词｜怎样让对方知道你说的是哪一个</a></p>
+<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/03.md">03　代词与指代｜怎样找回被省去的人名</a></p>
+<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/04.md">04　主谓一致｜为什么一盒电池用 is</a></p>
+<h2>单元二　从主干到完整句子</h2>
 <p>看出一句话在描述什么状态，或说明谁把什么给了谁。</p>
-<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/05.md">05　句子成分｜读到一长串词，先抓哪几个？</a></p>
-<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/06.md">06　五种句型｜给她一件东西，还是让她变得开心？</a></p>
-<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/07.md">07　There be｜桌上有钥匙，还是钥匙在桌上？</a></p>
-<h2>还原时间和细节</h2>
+<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/05.md">05　句子成分｜怎样从三组词读到一个长句</a></p>
+<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/06.md">06　五种基本句型｜动词后面还需要什么</a></p>
+<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/07.md">07　存在句｜“有一把钥匙”和“钥匙在这儿”</a></p>
+<h2>单元三　还原时间、否定和细节</h2>
 <p>区分习惯与事实，找出否定和修饰的范围。</p>
-<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/08.md">08　时间线索｜每天八点、此刻和昨天八点</a></p>
-<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/09.md">09　否定与提问｜没早走，等于没走吗？</a></p>
-<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/10.md">10　修饰语｜小心的人，还是仔细地看？</a></p>
-<h2>检查逻辑</h2>
+<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/08.md">08　时间与动作｜怎样区分习惯、正在发生和已经发生</a></p>
+<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/09.md">09　否定与提问｜动词为什么要变回原形</a></p>
+<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/10.md">10　修饰语｜怎样分辨一句话在描述人还是描述动作</a></p>
+<h2>单元四　读懂分句之间的关系</h2>
 <p>复述先后与因果，分清事实和猜测。</p>
-<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/11.md">11　句子怎么连接｜看见 and，就有两个句子吗？</a></p>
-<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/12.md">12　先后与因果｜下雨后停赛，就一定是因为下雨吗？</a></p>
+<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/11.md">11　分句与连接｜一句话里有几个完整的陈述</a></p>
+<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/12.md">12　时间、因果与转折｜一句话究竟说明了多少</a></p>
 <p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/13.md">13　入门自测｜司机带走了哪一箱？</a></p>
 <p>每节课的练习后面都有解析。若旧文章仍显示原版，点击上面的课名即可读修订版。</p>
 ]]></description>
@@ -48,76 +48,107 @@
       <pubDate>Thu, 17 Dec 2026 19:27:21 +0800</pubDate>
       <category>第一模块 · 入门</category>
       <description><![CDATA[
-<blockquote><p>I left after the meeting ended.</p><p>I left because the meeting ended.</p></blockquote>
-<p>先想一个问题。哪一句能让你转述成“我是因为会议结束才离开的”？</p>
-<p>第一句只把两件事排了先后。第二句把散会说成了离开的理由。两句只差一个词，能告诉旁人的事却不一样。</p>
-<h2>怎么用这套课</h2>
-<p><strong>先读。</strong> 看到英文先停一下，试着用中文说出画面，再往下读译文和解释。</p>
-<p><strong>再换。</strong> 找出两个例句里发生变化的部分。只改一个词时，事情的时间、人物或理由跟着变了吗？</p>
-<p><strong>最后写。</strong> 每课先独立做四题，答案集中在后面。答错时记下“我多猜了什么”或“我漏看了哪个词”，隔天换句话再试。</p>
-<p>如果阅读器按发布时间排序，请按标题里的两位编号学习。原来的第 1、2、3 课对应现在的 05、06、11。长句精读系列可以先放一放。</p>
-<h2>读清人物和物品</h2>
+<h2>第一模块　怎样读懂一句英语</h2>
+<p>第一模块只练一个目标。看到一句英语，能用自己的话说清谁做了什么、事情先后怎样、哪些原因是原文明说的。</p>
+<p><strong>四个单元，十二节课。</strong> 第一单元先认识词，再组成短语。第二单元把短语放进一个完整句子。第三单元改变时间、否定和修饰的范围。第四单元把几个分句连起来，分清先后和理由。</p>
+<h2>一节课怎样学</h2>
+<p>先读概念，再用自己的话讲一遍。读例句时，可以先挡住译文。对照讲解，看看判断的依据是哪个词、哪组词或哪一处变化。</p>
+<p>一课分成四到五小节。学到能把这个小节的例子解释清楚，就可以先停下来。课末四题用新句子检验，解析集中放在后面。</p>
+<h2>一把钥匙，四次回读</h2>
+<p>在 04、07、10、12 课末尾，会读到同一把实验室钥匙的故事。每次只增加一部分信息。先说说这次多知道了什么，再找出仍然不能确定的事。</p>
+<p>如果阅读器按发布时间排序，请按标题里的课号读。下面的课名都能打开相应的讲义。</p>
+<h2>单元一　从单词到主语</h2>
 <p>找出谁做了什么，判断代词指谁。</p>
-<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/01.md">01　词性与成分｜拍照的人，还是喜欢照片的人？</a></p>
-<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/02.md">02　名词与冠词｜借一支笔，还是借刚才那支？</a></p>
-<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/03.md">03　代词与指代｜这条消息到底是谁发的？</a></p>
-<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/04.md">04　主谓一致｜为什么一盒电池用 is？</a></p>
-<h2>看懂句子主干</h2>
+<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/01.md">01　词性与句子成分｜一个词为什么能有两个身份？</a></p>
+<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/02.md">02　名词与冠词｜怎样让对方知道你说的是哪一个</a></p>
+<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/03.md">03　代词与指代｜怎样找回被省去的人名</a></p>
+<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/04.md">04　主谓一致｜为什么一盒电池用 is</a></p>
+<h2>单元二　从主干到完整句子</h2>
 <p>看出一句话在描述什么状态，或说明谁把什么给了谁。</p>
-<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/05.md">05　句子成分｜读到一长串词，先抓哪几个？</a></p>
-<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/06.md">06　五种句型｜给她一件东西，还是让她变得开心？</a></p>
-<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/07.md">07　There be｜桌上有钥匙，还是钥匙在桌上？</a></p>
-<h2>还原时间和细节</h2>
+<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/05.md">05　句子成分｜怎样从三组词读到一个长句</a></p>
+<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/06.md">06　五种基本句型｜动词后面还需要什么</a></p>
+<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/07.md">07　存在句｜“有一把钥匙”和“钥匙在这儿”</a></p>
+<h2>单元三　还原时间、否定和细节</h2>
 <p>区分习惯与事实，找出否定和修饰的范围。</p>
-<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/08.md">08　时间线索｜每天八点、此刻和昨天八点</a></p>
-<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/09.md">09　否定与提问｜没早走，等于没走吗？</a></p>
-<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/10.md">10　修饰语｜小心的人，还是仔细地看？</a></p>
-<h2>检查逻辑</h2>
+<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/08.md">08　时间与动作｜怎样区分习惯、正在发生和已经发生</a></p>
+<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/09.md">09　否定与提问｜动词为什么要变回原形</a></p>
+<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/10.md">10　修饰语｜怎样分辨一句话在描述人还是描述动作</a></p>
+<h2>单元四　读懂分句之间的关系</h2>
 <p>复述先后与因果，分清事实和猜测。</p>
-<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/11.md">11　句子怎么连接｜看见 and，就有两个句子吗？</a></p>
-<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/12.md">12　先后与因果｜下雨后停赛，就一定是因为下雨吗？</a></p>
+<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/11.md">11　分句与连接｜一句话里有几个完整的陈述</a></p>
+<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/12.md">12　时间、因果与转折｜一句话究竟说明了多少</a></p>
 <p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/13.md">13　入门自测｜司机带走了哪一箱？</a></p>
 <h2>怎么知道自己学会了</h2>
 <p>完成第 13 课后，先核对时间、否定和原因这三类题。即使总分不错，只要把“先发生”读成了“导致”，就回到第 12 课换两个例句重做。</p>
 <p>查某个用法时，打开<a href="https://github.com/ppboomhhh/english-grammar/blob/main/reference.md">参考语法库</a>，按课号找例句和原始出处。</p>
 <hr/>
-<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/README.md">课程目录</a>　·　<a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/01.md">下一课　词性与成分</a></p>
+<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/README.md">课程目录</a>　·　<a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/01.md">下一课　词性与句子成分</a></p>
 <p><small>英语语法小课　·　<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></p>
 ]]></description>
     </item>
     <item>
-      <title>入门 01　词性与成分｜拍照的人，还是喜欢照片的人？</title>
+      <title>入门 01　词性与句子成分｜一个词为什么能有两个身份？</title>
       <link>https://github.com/ppboomhhh/english-grammar/blob/main/lessons/01.md</link>
       <guid isPermaLink="false">english-grammar-basics-word-classes</guid>
       <pubDate>Thu, 17 Dec 2026 19:14:21 +0800</pubDate>
       <category>第一模块 · 入门</category>
       <description><![CDATA[
-<blockquote><p>We photograph birds.</p><p>We like this photograph.</p></blockquote>
-<p>两句话里都有 photograph。哪一句说我们拍鸟，哪一句只说我们喜欢一张照片？</p>
-<h2>先找句子里还缺什么</h2>
-<p>第一句里的 We 是“我们”，birds 是“鸟”。中间缺的是我们做的事。photograph 在这里是动词，意思是拍摄。</p>
-<blockquote><p>We <strong>photograph</strong> birds.</p></blockquote>
-<p>我们拍鸟。</p>
-<p>第二句中，like 已经说明了我们的态度。读到 this，就等着看“这张什么”。this photograph 合起来指一张照片。</p>
-<blockquote><p>We like <strong>this photograph</strong>.</p></blockquote>
-<p>我们喜欢这张照片。</p>
-<p>喜欢一张照片的人，未必就是拍它的人。这个区别在单词表里看不出来，得回到句子里找。</p>
-<h2>换一换位置，谁在跟着谁？</h2>
-<blockquote><p><strong>The photographer</strong> followed the bird.</p></blockquote>
-<p>摄影师跟着那只鸟。</p>
-<blockquote><p>The bird followed <strong>the photographer</strong>.</p></blockquote>
-<p>那只鸟跟着摄影师。</p>
-<p>photographer 两次都是名词。第一句里摄影师发出动作，作主语。第二句里摄影师是被跟随的对象，作宾语。</p>
-<p><strong>词性</strong>说的是一个词在这次使用中属于哪一类，如名词或动词。<strong>句子成分</strong>说的是一个词或一组词在句中起什么作用，如主语或宾语。</p>
-<h2>换个场景再读一次</h2>
-<blockquote><p>The students in the front row record the lesson.</p></blockquote>
-<p>前排的学生录下这节课。</p>
-<p>先把 the students in the front row 当成一整组。中心词是 students，in the front row 告诉你是哪些学生。看清这一组的边界，record 就好认了。</p>
+<p><small>单元一　从单词到主语</small></p>
+<h2>一　先弄懂“词性”这个词</h2>
+<p><strong>词性</strong>是词的语法类别。名词、动词、形容词都是词性的名称。我们给词分类时，会看它表达什么、能跟哪些词搭配、形式可以怎样变化。</p>
+<p>把这个定义说得直白一点。你想把一件事告诉别人，得先叫得出人或东西的名字，还得有词能说明发生了什么。给人、事物和想法命名的词叫<strong>名词</strong>。用来表示动作、变化或状态的词，常常是<strong>动词</strong>。</p>
+<p>本节先学名词和动词。知道它们的区别，就能解释为什么有时每个词都认识，整句话却读不通。</p>
+<blockquote><p>Dogs chase cats.</p></blockquote>
+<p>狗追猫。</p>
+<p>先看两头。Dogs 说的是狗，cats 说的是猫。它们各自点出了一类动物，都属于名词。中间的 chase 把两者联系起来，告诉我们发生了“追”这个动作，它是动词。</p>
+<p>试着把 chase 挡住。你还知道有狗和猫，却说不出它们在干什么。换成另一个动词看看。</p>
+<blockquote><p>Dogs fear cats.</p></blockquote>
+<p>狗怕猫。</p>
+<p>狗和猫没有换，句子却从追逐变成了害怕。fear 描写的是心理状态。判断一个词是不是动词，光问“能不能做出这个动作”还不够。</p>
+<h2>二　同一个拼写，怎么认出这次的词性</h2>
+<p><strong>一词多用</strong>指的是同一个拼写在不同句子里可能属于不同的词类。词典列出几种可能，句子里其他词能帮你选出合适的一种。</p>
+<p>比如 water，你可能先想到一杯水。把这个意思放进下面两句试试。</p>
+<blockquote><p>The <strong>water</strong> is cold.</p></blockquote>
+<p>水是凉的。</p>
+<p>这里 the 和 water 合起来指我们谈论的那份水。cold 交代它的状态。如果把 water 换成 milk，整句仍然成立。这个位置可以放表示东西的名词。</p>
+<blockquote><p>I <strong>water</strong> the flowers.</p></blockquote>
+<p>我给花浇水。</p>
+<p>这次 I 是“我”，the flowers 是“那些花”。如果把 water 也当名词，得到的只是“我、水、花”三样东西。句子还缺少“我对花做了什么”。</p>
+<p>把 water 换成 buy，就得到 I buy the flowers. 我买那些花。两个词都能在这个位置说明我做的事。回到原句，water 在这里是动词，意思是浇水。</p>
+<p>还有一条可以核对的线索。把浇花这件事放到昨天，句子变成 I watered the flowers yesterday. 这里的 water 能变成表示过去的 watered。第一句中指水的名词不能这样表示时间。</p>
+<h2>三　为什么还要学“句子成分”</h2>
+<p><strong>句子成分</strong>是一个词或一组词在具体句子中承担的作用。名词和动词是词的类别。主语、谓语、宾语是分析一句话时常用的三个名称。</p>
+<p>在下面这种“谁追谁”的普通陈述句里，<strong>主语</strong>告诉我们在说谁，<strong>谓语动词</strong>告诉我们发生什么，<strong>宾语</strong>告诉我们这个动作指向谁。</p>
+<blockquote><p>The dog chased the cat.</p></blockquote>
+<p>那只狗追了那只猫。</p>
+<p>这次我们按意思把句子分成三组。</p>
+<p><strong>The dog</strong>　说的是哪一方在追？狗。这一整组作主语，组里的 dog 是名词。</p>
+<p><strong>chased</strong>　发生了什么？追赶。它是动词，在这里作谓语动词。</p>
+<p><strong>the cat</strong>　追的是谁？猫。这一整组作宾语，组里的 cat 也是名词。</p>
+<p>现在只交换前后两组，其他地方不动。</p>
+<blockquote><p>The cat chased the dog.</p></blockquote>
+<p>那只猫追了那只狗。</p>
+<p>dog 依旧表示一种动物，词性没变。变化的是 the dog 在句子里的任务，从追的一方变成了被追的一方。</p>
+<p>所以，“dog 是名词”和“the dog 作宾语”可以同时正确。前一句在给词分类，后一句在说明这组词在这句话里起什么作用。</p>
+<h2>四　为什么有时主语长得像半句话</h2>
+<p><strong>短语</strong>是几个词组合起来、在句子里共同起作用的单位。一个名词带上描述它的词，往往就组成了一个名词短语。决定这组词主要说什么的那个词，叫<strong>中心词</strong>。</p>
+<p>假设门口有好几只狗。你说“那只狗”，朋友可能不知道你指哪只。你可以加上颜色、大小，或者它所在的位置。</p>
+<blockquote><p>The little dog by the door chased the cat.</p></blockquote>
+<p>门边那只小狗追了那只猫。</p>
+<p>先从较短的 The dog chased the cat. 想起。little 是“小的”，告诉你狗的大小。by the door 是“在门边”，告诉你狗的位置。两处信息都在帮你认出那只狗。</p>
+<p>因此，完整主语是 <strong>The little dog by the door</strong>，中心词是 <strong>dog</strong>。door 虽然紧挨着 chased，仍然只是地点中的一个名词。门没有跑去追猫。</p>
+<h2>五　把刚才的判断用在新句子里</h2>
+<blockquote><p>The students near the window water the plants.</p></blockquote>
+<p>读到 water，先不要急着翻译。先确定前面这一组说的是谁。</p>
+<p>The students 是学生们。near the window 限定是窗边的那些学生。合起来是完整主语，到 window 为止。</p>
+<p>剩下 water the plants。the plants 能独立指那些植物。现在要找的是“学生们对植物做什么”。这正是第二小节里 water 作动词的用法。</p>
+<p>整句的意思是“窗边的学生们给植物浇水。”</p>
+<p><strong>本课结束时，试着不用术语解释一遍。</strong> 为什么 water 要读成“浇水”？为什么不能把 window 当成做事的那一方？能把这两个理由说清楚，就可以试试下面的练习。</p>
 <hr/>
-<h2>先自己做一遍</h2>
-<p><strong>01</strong>　I water the plants. / The water is cold.</p>
-<p>两处 water 各是什么意思？</p>
-<p><strong>02</strong>　The boy with two dogs saw Mia.</p>
+<h2>独立练习</h2>
+<p><strong>01</strong>　We cook dinner. / The cook watched us.</p>
+<p>两处 cook 各表示什么？怎样验证哪一处是动词？</p>
+<p><strong>02</strong>　The boy with two dogs saw Mia.（saw 表示“看见了”）</p>
 <p>谁看见了谁？with two dogs 在补充谁的信息？</p>
 <p><strong>03</strong>　The cat watched the children.</p>
 <p>把观察者改成孩子们，其他意思尽量不变。</p>
@@ -126,8 +157,8 @@
 <p><em>写好自己的答案，再往下核对。</em></p>
 <hr/>
 <h2>答案与解析</h2>
-<p><strong>01</strong>　第一句是动词“给……浇水”，第二句是名词“水”。把第一句的 I 换成 She，就能看到动词的变化，She waters the plants.</p>
-<p><strong>02</strong>　男孩看见了米娅。with two dogs 说明是哪位男孩。离 saw 最近的 dogs 并没有作主语。</p>
+<p><strong>01</strong>　第一句的 cook 是动词，表示做饭。We cooked dinner yesterday. 能把动作放到昨天。第二句里，the cook 指厨师，表示一个人，watched 才说出他做的事。</p>
+<p><strong>02</strong>　男孩看见了米娅。只读 The boy saw Mia. 仍然能讲清楚谁看见谁。with two dogs 说明是哪位男孩，所以完整主语是 The boy with two dogs，中心词是 boy。</p>
 <p><strong>03</strong>　The children watched the cat. 两个名词短语调换了位置，动词 watched 仍表示过去的动作。</p>
 <p><strong>04</strong>　参考写法是 We plan our trips. 和 This plan looks good. 前一句 plan 表示计划行程的动作，后一句 plan 指一份方案。只要两种用法成立，换别的词也可以。</p>
 <hr/>
@@ -137,37 +168,60 @@
 ]]></description>
     </item>
     <item>
-      <title>入门 02　名词与冠词｜借一支笔，还是借刚才那支？</title>
+      <title>入门 02　名词与冠词｜怎样让对方知道你说的是哪一个</title>
       <link>https://github.com/ppboomhhh/english-grammar/blob/main/lessons/02.md</link>
       <guid isPermaLink="false">english-grammar-basics-noun-phrases</guid>
       <pubDate>Thu, 17 Dec 2026 19:15:21 +0800</pubDate>
       <category>第一模块 · 入门</category>
       <description><![CDATA[
-<blockquote><p>Can I borrow <strong>a</strong> pen?</p><p>Can I borrow <strong>the</strong> pen?</p></blockquote>
-<p>第一位同学想借支笔，递一支能写的就行。第二位说话时，你可能会顺着他的目光，看桌上那支刚用过的笔。</p>
-<h2>听的人知道是哪一支吗？</h2>
-<blockquote><p>I found <strong>a pen</strong> under my seat.</p></blockquote>
-<p>我在座位下面找到一支笔。</p>
-<blockquote><p><strong>The pen</strong> still works.</p></blockquote>
-<p>那支笔还能写。</p>
-<p>第二句换成 the，听者就能接上前一句的那支笔。再看一个第一次就用 the 的场景。</p>
-<blockquote><p>Please close <strong>the door</strong>.</p></blockquote>
-<p>请把门关上。</p>
-<p>两个人在只有一扇门的房间里，说话前都没提过门，也能明白是哪扇。决定用词的是对方能否认出来。</p>
-<h2>读出声，听冠词后面的第一个音</h2>
-<blockquote><p>an umbrella　·　a blue umbrella</p></blockquote>
-<p>一把伞　·　一把蓝伞</p>
-<p>加了 blue，紧跟冠词的就是辅音 /b/。同样的道理，hour 开头的 h 不发音，所以说 an hour。useful 的开头是辅音 /j/，所以说 a useful tip。</p>
-<h2>能不能数，要看你在数什么</h2>
-<blockquote><p>We need <strong>paper</strong>.</p></blockquote>
-<p>我们需要纸。</p>
-<blockquote><p>We need <strong>two sheets of paper</strong>.</p></blockquote>
+<p><small>单元一　从单词到主语</small></p>
+<h2>一　名词为什么有时要变形</h2>
+<p><strong>名词</strong>可以给人、事物、地点或想法命名。谈论名词所指的东西时，英语经常要求我们先交代数量。能按当前意思直接数出一个、两个的，叫<strong>可数名词</strong>。把它看成材料、总量或一类信息时，常用<strong>不可数名词</strong>。</p>
+<p>想象你在文具店。你可以买两本笔记本，也可以买一些纸。说“两本”时，单位已经包含在笔记本这个词里。说“两张纸”时，你额外选择了“张”这个单位。</p>
+<blockquote><p>I need a notebook.</p></blockquote>
+<p>我需要一本笔记本。</p>
+<blockquote><p>I need two notebooks.</p></blockquote>
+<p>我需要两本笔记本。</p>
+<p>notebook 表示可以单独拿起来的一本东西。第一句用 a 引出一本，第二句用 two 表示数量，同时 notebook 也变成复数 notebooks。中文说“两本笔记本”，名词本身不变，英语这一步容易漏。</p>
+<p>常见的复数变化有三种。pen 直接加 s 成为 pens。box 末尾的音和 s 连读不方便，写作 boxes。city 的 y 前面是辅音字母，复数写 cities。对照 key 和 keys，y 前是元音字母 e，就不用改 y。</p>
+<h2>二　不可数的东西怎样说数量</h2>
+<p><strong>不可数</strong>说的是某个词在当前意思下的用法。人当然数得清桌上摆了几张纸，英语里却要说清楚自己是按张、按包，还是按卷来数。</p>
+<blockquote><p>We need some paper.</p></blockquote>
+<p>我们需要一些纸。</p>
+<blockquote><p>We need two sheets of paper.</p></blockquote>
 <p>我们需要两张纸。</p>
-<p>这里 paper 指材料。想说具体数量，就把“张”数出来。类似的还有 two cups of tea 和 three pieces of information。</p>
-<p>说一般规律时，可以用复数泛指一类东西。<strong>Pens can leak.</strong> 指笔可能漏墨，没有指定哪几支。</p>
-<p>常用复数先记三组。pen 变 pens，box 变 boxes，city 变 cities。key 的 y 前是元音字母，直接写 keys。</p>
+<p>第二句中 sheet 是“张”，two 直接数它，所以变成 sheets。of paper 再说明这两张是什么材料。这里的 paper 和第一句一样，仍指纸这种材料。</p>
+<p>这个办法也能处理看不见的东西。英语里的 information 通常指信息的总量。一条信息说 a piece of information，两条说 two pieces of information。先找出计数单位，就知道复数加在哪里了。</p>
+<h2>三　冠词给听者什么提示</h2>
+<p><strong>冠词</strong>是放在名词短语前部、帮助听者辨认所指的词。a 和 an 叫不定冠词，常用来引出某类事物中的一个。the 叫定冠词，表示说话人认为对方能知道自己指的是哪一个或哪一些。</p>
+<p>假设你在教室里想借笔。只要能写，哪一支都行。你可能会这样说。</p>
+<blockquote><p>Can I borrow <strong>a pen</strong>?</p></blockquote>
+<p>我可以借支笔吗？</p>
+<p>如果对方拿出一支蓝笔和一支黑笔，问你要哪支，回答就变了。</p>
+<blockquote><p>Can I borrow <strong>the blue pen</strong>?</p></blockquote>
+<p>我可以借那支蓝笔吗？</p>
+<p>两支里只有一支蓝色的，blue 提供了辨认的依据。the 提醒对方，你现在要的是能认出来的那一支。</p>
+<p>下次看到“第一次提到用 a，第二次提到用 the”时，记得它只解释了一种常见情形。两个人坐在只有一扇门的房间里，第一句话就能说 Please close the door. 因为双方已经能认出是哪扇门。</p>
+<h2>四　为什么同一个名词一会儿用 a，一会儿用 an</h2>
+<p>a 和 an 表达的意思相同。选哪一个，取决于紧挨冠词的下一个<strong>音</strong>。先读出那个音，再看拼写。</p>
+<blockquote><p>an umbrella</p></blockquote>
+<p>一把伞。</p>
+<p>umbrella 以元音开头，所以选 an。</p>
+<blockquote><p>a blue umbrella</p></blockquote>
+<p>一把蓝伞。</p>
+<p>这次先读到 blue，它以辅音 /b/ 开头，所以改用 a。</p>
+<p>an hour 和 a useful tip 也遵循同一条规则。hour 的 h 不发音。useful 虽然写在开头的是 u，读出来却以 /j/ 这个辅音开头，和 yes 的开头一样。</p>
+<h2>五　什么时候可以什么都不加</h2>
+<p>泛指一类事物时，复数名词和不可数名词常常直接出现。换上 the，范围就缩小了。</p>
+<blockquote><p>I like coffee.</p></blockquote>
+<p>我喜欢喝咖啡。</p>
+<blockquote><p>I like the coffee here.</p></blockquote>
+<p>我喜欢这里的咖啡。</p>
+<p>第二句只评价这家店的咖啡。听者不能据此确定你平时是否喜欢咖啡。</p>
+<p><strong>限定词</strong>是放在名词短语前部，帮助确定所指或数量的词，冠词是其中一类。普通单数可数名词通常需要限定词。“我需要一支笔”写 I need a pen. 如果说 my pen，my 已经限定了所指，就不再加 a。</p>
+<p><strong>遇到一个名词，分两次判断。</strong> 先看这个意思能不能直接数，再看听者能不能确定是哪一个。前一步处理数量，后一步处理所指。</p>
 <hr/>
-<h2>先自己做一遍</h2>
+<h2>独立练习</h2>
 <p><strong>01</strong>　We need ___ umbrella. I’ll take ___ green one by the door.</p>
 <p>先随便要一把伞，随后指明门边那把绿伞。两处怎么填？</p>
 <p><strong>02</strong>　___ hour / ___ university</p>
@@ -190,39 +244,55 @@
 ]]></description>
     </item>
     <item>
-      <title>入门 03　代词与指代｜这条消息到底是谁发的？</title>
+      <title>入门 03　代词与指代｜怎样找回被省去的人名</title>
       <link>https://github.com/ppboomhhh/english-grammar/blob/main/lessons/03.md</link>
       <guid isPermaLink="false">english-grammar-basics-pronouns</guid>
       <pubDate>Thu, 17 Dec 2026 19:16:21 +0800</pubDate>
       <category>第一模块 · 入门</category>
       <description><![CDATA[
-<blockquote><p>Mia sent Jo a photo. Jo thanked her.</p></blockquote>
-<p>米娅给乔发了一张照片。乔向她道谢。</p>
-<p>先把 her 换回人名。在只有两个人的普通语境中，乔感谢的是发照片的米娅。接下来把第二句换掉。</p>
-<blockquote><p>Mia called Jo when she arrived.</p></blockquote>
-<p>假设米娅和乔都是女生。是米娅到了才打电话，还是乔到了，米娅才打电话？这次只凭一句话就定不下来了。</p>
-<h2>三个位置，三种读法</h2>
-<blockquote><p><strong>She</strong> showed me the photo.</p></blockquote>
-<p>她给我看了那张照片。</p>
+<p><small>单元一　从单词到主语</small></p>
+<h2>一　代词代替的往往是一整组词</h2>
+<p><strong>代词</strong>是可以用来指人或事物的词。有时代词接着上文，指向已提过的人或东西。有时它靠说话场景决定含义，例如，两个人轮流说 I，指的是各自本人。</p>
+<p>假设你正在复述一件事。每句话都把人名念一遍，虽然听得懂，却很啰嗦。代词让你少说几个字，也把“找回人名”的任务交给了听者。</p>
+<blockquote><p>The girl by the window has a camera. <strong>She</strong> uses <strong>it</strong> every day.</p></blockquote>
+<p>窗边的女孩有一台相机。她每天都用它。</p>
+<p>先看 She uses it. 单独读，只知道一位女性经常使用某样东西。回到上一句，She 接上的是整个 the girl by the window，it 接上的是 a camera。</p>
+<p>把两处还原，得到 The girl by the window uses the camera every day. 还原后意思连贯，是检查指代的一种方法。</p>
+<h2>二　为什么同一个人一会儿是 she，一会儿是 her</h2>
+<p><strong>人称代词</strong>指 I、you、he 等用来指称说话人、听话人或谈论对象的代词。它们有些会随句中作用改变形式。作主语常用的形式叫<strong>主格</strong>，作动词或介词的宾语常用的形式叫<strong>宾格</strong>。可以把人名放回去，先看那个人在这句里做什么。</p>
+<blockquote><p><strong>Mia</strong> helped Leo.</p></blockquote>
+<p>米娅帮助了利奥。</p>
+<blockquote><p><strong>She</strong> helped him.</p></blockquote>
+<p>她帮助了他。</p>
+<p>前一句里 Mia 是主语，Leo 是帮助的对象。所以换成代词时，Mia 用 she，Leo 用 him。</p>
+<blockquote><p><strong>He</strong> thanked her.</p></blockquote>
+<p>他向她道谢。</p>
+<p>这回道谢的是利奥，他从上一句的 him 变成了 he。米娅从 she 变成了 her。两个人没有变，句中的作用换了。</p>
+<p>再看 Leo waited for her. 这里的 for 是介词，把“等”同等待的对象联系起来。放在 for 后面要用宾格 her。</p>
+<h2>三　her 后面有没有名词，意思会变</h2>
+<p><strong>表示所属的词</strong>告诉听者某件东西与谁有关。英语里有一组形式放在名词前，另一组可以单独代表“某人的东西”。</p>
 <blockquote><p>I thanked <strong>her</strong>.</p></blockquote>
 <p>我向她道谢。</p>
-<blockquote><p>I saved <strong>her photo</strong>.</p></blockquote>
-<p>我保存了她的照片。</p>
-<p>she 作主语。第二句的 her 是感谢的对象，作宾语。第三句的 her 和 photo 组成一组，表示照片与她有关。单凭 her photo 还不能确定是她拍的、她拥有的，还是她在照片里。</p>
-<h2>用四个短句代替一长串表格</h2>
-<blockquote><p><strong>I</strong> have a ticket.　我有票。</p><p>Give it to <strong>me</strong>.　把它给我。</p><p>This is <strong>my</strong> ticket.　这是我的票。</p></blockquote>
-<blockquote><p>This ticket is <strong>mine</strong>.　这张票是我的。</p></blockquote>
-<p>按“作主语、作宾语、名词前表所属、单独表所属”的顺序读下面各组，尤其留意相同的形式。</p>
-<blockquote><p>she · her · her · hers</p><p>he · him · his · his</p><p>we · us · our · ours</p><p>they · them · their · theirs</p><p>you · you · your · yours</p></blockquote>
-<p>指前面提过的一件东西，主语和宾语都可用 it。写“它的盖子”用 its lid。it’s 是 it is 或 it has 的缩写。</p>
-<h2>让含糊的句子变清楚</h2>
-<blockquote><p>When Mia arrived, she called Jo.</p></blockquote>
-<p>米娅到了就给乔打了电话。</p>
-<blockquote><p>When Jo arrived, Mia called her.</p></blockquote>
-<p>乔到了，米娅就给她打了电话。</p>
-<p>两句都用了人名，把关键信息放回了“到达”这个动作前面。</p>
+<blockquote><p>I found <strong>her camera</strong>.</p></blockquote>
+<p>我找到了她的相机。</p>
+<p>第一句中，her 就是感谢的对象。第二句中，找到的是一台相机，her 在 camera 前说明相机归谁。这里的宾语是整个 her camera。</p>
+<blockquote><p>This camera is <strong>hers</strong>.</p></blockquote>
+<p>这台相机是她的。</p>
+<p>现在 camera 已经说过，后半句不需要再念 her camera，用 hers 就能把“她的相机”表达完整。</p>
+<p>按“作主语、作宾语、放名词前、单独表示所属”的顺序读。每读一组，都试着放进上面的句子里。</p>
+<blockquote><p>you · you · your · yours</p><p>he · him · his · his</p><p>she · her · her · hers</p><p>we · us · our · ours</p><p>they · them · their · theirs</p></blockquote>
+<p>it 作主语和宾语时形式相同。its 放在名词前，例如 its cover 表示“它的封面”。it’s 则是 it is 或 it has 的缩写。</p>
+<h2>四　找不到唯一答案怎么办</h2>
+<p><strong>指代不明</strong>是指同一个代词有两个或更多说得通的指向。能指出歧义，也是一种准确理解。</p>
+<blockquote><p>Mia called Lily when she arrived.</p></blockquote>
+<p>这里假设米娅和莉莉都是女生。when she arrived 是“她到的时候”。到的人是米娅还是莉莉？两种解释在语法上都成立。离 she 最近的是 Lily，这一点不足以排除 Mia。</p>
+<blockquote><p>When Mia arrived, she called Lily.</p></blockquote>
+<p>米娅到了就给莉莉打了电话。</p>
+<blockquote><p>When Lily arrived, Mia called her.</p></blockquote>
+<p>莉莉到了，米娅就给她打了电话。</p>
+<p>要消除这个歧义，最有效的改动是把到达者的名字写在 arrived 前面。做阅读题时若没有这样的补充，就把两种可能保留下来。</p>
 <hr/>
-<h2>先自己做一遍</h2>
+<h2>独立练习</h2>
 <p><strong>01</strong>　The teacher gave ___ a camera.（we / us）</p>
 <p>选哪个？如果换成“我们的相机”，该用什么？</p>
 <p><strong>02</strong>　This book is ___. That’s ___ bag.（her / hers）</p>
@@ -245,35 +315,59 @@
 ]]></description>
     </item>
     <item>
-      <title>入门 04　主谓一致｜为什么一盒电池用 is？</title>
+      <title>入门 04　主谓一致｜为什么一盒电池用 is</title>
       <link>https://github.com/ppboomhhh/english-grammar/blob/main/lessons/04.md</link>
       <guid isPermaLink="false">english-grammar-basics-agreement</guid>
       <pubDate>Thu, 17 Dec 2026 19:17:21 +0800</pubDate>
       <category>第一模块 · 入门</category>
       <description><![CDATA[
-<blockquote><p>The box of batteries <strong>is</strong> heavy.</p><p>The batteries in the box <strong>are</strong> new.</p></blockquote>
-<p>两句话都出现了 box 和 batteries。读完后，能确定盒子是新的吗？</p>
-<h2>先看整组东西叫什么</h2>
-<p>第一句从 the box 开始，of batteries 说明装了什么。说“重”的是一整盒。</p>
-<blockquote><p><strong>The box</strong> is heavy.</p></blockquote>
-<p>这个盒子很重。</p>
-<p>第二句从 the batteries 开始，in the box 说明电池在哪儿。说“新”的是电池，盒子用过多久还不知道。</p>
-<blockquote><p><strong>The batteries</strong> are new.</p></blockquote>
-<p>这些电池是新的。</p>
-<p>遇到带 of、in、on 的长主语，先试着遮住补充信息。看清楚中心词以后，再把遮住的部分放回来。</p>
-<h2>同一台机器的两种介绍</h2>
-<blockquote><p>The printer <strong>is</strong> quiet.</p></blockquote>
+<p><small>单元一　从单词到主语</small></p>
+<h2>一　究竟是哪两部分要一致</h2>
+<p><strong>主谓一致</strong>是指在需要体现人称和单复数的地方，动词形式要与主语相配。人称区分说话人、听话人以及谈论的人或事物。单复数说明这里谈的是一个还是多个。</p>
+<p>中文说“这节电池很重”和“这些电池很重”，“很重”没有变化。英语说同样的事，动词通常会把数量的区别再表现一次。</p>
+<blockquote><p>The battery <strong>is</strong> heavy.</p></blockquote>
+<p>这节电池很重。</p>
+<blockquote><p>The batteries <strong>are</strong> heavy.</p></blockquote>
+<p>这些电池很重。</p>
+<p>先把表示“重”的 heavy 遮住。剩下的 battery 和 batteries 告诉你数量，is 和 are 也分别与这个数量配合。heavy 自己没有单复数变化。</p>
+<h2>二　先分清英语句子需要哪种动词</h2>
+<p><strong>be</strong> 是一个动词的原形。一般现在时里常见的 am、is、are 都是它的形式。它可以把主语和后面表示身份、状态、位置的内容连起来。</p>
+<blockquote><p>The printer <strong>is quiet</strong>.</p></blockquote>
 <p>打印机很安静。</p>
+<p>quiet 是表示性质的形容词。中文可以直接说“打印机很安静”，英语写成 The printer quiet. 就缺了把这两部分连起来的动词，所以要加 is。</p>
 <blockquote><p>The printer <strong>works</strong> well.</p></blockquote>
 <p>打印机运转良好。</p>
-<p>quiet 是形容词，借助 is 说明状态。works 自己就能表达“运转”。想说“它运转良好”，直接写 It works well. 加上 is 写成 It is works well. 就错了。</p>
-<h2>把主语换掉，大声读一遍</h2>
-<blockquote><p>I <strong>am</strong> ready. I <strong>work</strong> here.</p><p>We <strong>are</strong> ready. We <strong>work</strong> here.</p></blockquote>
+<p>这次 work 自己就能说明“运转”。说平时运转良好，直接用 works 即可。有人把每句都加上 is，写成 The printer is works well. 问题就在于没有先看 works 已经承担了什么作用。</p>
+<h2>三　同一个意思，换主语试试</h2>
+<p>一般现在时常用来描述习惯和经常成立的情况。我们先固定“准备好了”和“在这里工作”这两种意思，看看换了人，哪些词必须跟着换。</p>
+<blockquote><p>I <strong>am</strong> ready. I <strong>work</strong> here.</p></blockquote>
+<p>我准备好了。我在这里工作。</p>
+<blockquote><p>You <strong>are</strong> ready. You <strong>work</strong> here.</p></blockquote>
+<p>你准备好了。你在这里工作。</p>
 <blockquote><p>She <strong>is</strong> ready. She <strong>works</strong> here.</p></blockquote>
-<p>一般现在时肯定句里，he、she、it 和单数人名常配 works。you、we、they 和复数主语配 work。I 也用 work。</p>
-<p>有些变化需要多写一个字母或换拼法。watch 变 watches，study 变 studies，play 变 plays。have 的特殊形式是 has。</p>
+<p>她准备好了。她在这里工作。</p>
+<p>I 和 you 都可能只指一个人，普通动词却都用 work。只有“一个人”这条信息还不够。</p>
+<p>说话人谈到的 he、she、it 或单个人名叫<strong>第三人称单数</strong>。在一般现在时肯定句里，普通动词常加 s 或 es。we、they 和普通复数名词则用 work，搭配 be 时用 are。</p>
+<p>拼写上，watch 变 watches，study 变 studies，play 变 plays。注意 have 的特殊变化，I have a key. 换成 Mia 作主语，得到 Mia has a key.</p>
+<h2>四　主语里有两个名词，听谁的</h2>
+<p>第 01 课讲过中心词。完整主语有时很长，但整组词到底说的是什么，通常由中心词决定。先把短语拆开，就能选对动词。</p>
+<blockquote><p>The <strong>box</strong> of batteries <strong>is</strong> heavy.</p></blockquote>
+<p>那一盒电池很重。</p>
+<p>第一步，圈出完整主语 the box of batteries。第二步，暂时遮住 of batteries。还剩 the box，谈的是一个盒子。第三步，选 is，再把电池放回去。</p>
+<blockquote><p>The <strong>batteries</strong> in the box <strong>are</strong> new.</p></blockquote>
+<p>盒子里的电池是新的。</p>
+<p>这次遮住 in the box，剩下 the batteries，谈的是多节电池，所以选 are。至于盒子是不是新的，原句没有交代。</p>
+<h2>五　用两处变化检查自己</h2>
+<blockquote><p>The student reads here.</p><p>The students read here.</p></blockquote>
+<p>第一句的 student 没有复数 s，reads 的 s 表示第三人称单数。第二句 students 的 s 表示复数，read 便用原形。</p>
+<p>看到 s 先认词性。名词尾的 s 和动词尾的 s 可能在传递相反的数量信息。</p>
+<h2>单元一回读　谁拿着钥匙</h2>
+<blockquote><p>Ben is the student near the lockers. He has a key.</p></blockquote>
+<p>本是储物柜旁的那个学生。他有一把钥匙。</p>
+<p>先合上译文，试着解释为什么不用 have。第一句的中心人物是 Ben，near the lockers 只说明学生的位置。第二句的 He 指回 Ben。谈的是第三人称单数，have 要变成 has。</p>
+<p>再想想 a key 提供了多少信息。钥匙第一次被介绍出来，我们还不知道它能开哪一扇门。带着这个问题读第二单元。</p>
 <hr/>
-<h2>先自己做一遍</h2>
+<h2>独立练习</h2>
 <p><strong>01</strong>　The names on this list ___ correct.（is / are）</p>
 <p>中心词是什么？</p>
 <p><strong>02</strong>　The price of these tickets ___ high.（is / are）</p>
@@ -296,35 +390,52 @@
 ]]></description>
     </item>
     <item>
-      <title>入门 05　句子成分｜读到一长串词，先抓哪几个？</title>
+      <title>入门 05　句子成分｜怎样从三组词读到一个长句</title>
       <link>https://github.com/ppboomhhh/english-grammar/blob/main/lessons/05.md</link>
       <guid isPermaLink="false">english-grammar-arikimizord-m11-sentence-elements</guid>
       <pubDate>Thu, 17 Dec 2026 15:01:00 +0800</pubDate>
       <category>第一模块 · 入门</category>
       <description><![CDATA[
-<blockquote><p>The student in the blue jacket carefully checked the labels on the bottles after lunch.</p></blockquote>
-<p>先别逐字翻译。如果只能把这件事用三个英文词组告诉同学，你会留下哪三组？</p>
-<h2>第一遍，找发生的事</h2>
-<p>句中能表示过去动作的是 <strong>checked</strong>，意思是检查了。往前问“谁检查”，往后问“检查什么”。</p>
-<blockquote><p><strong>The student</strong> checked <strong>the labels</strong>.</p></blockquote>
+<p><small>单元二　从主干到完整句子</small></p>
+<h2>一　什么叫句子的主干</h2>
+<p><strong>句子主干</strong>是读句子时用来抓住核心意思的部分。先找到主语和谓语中的动词，再看这个动词还需要哪些信息。具体保留什么，要由这句话表达的意思来决定。</p>
+<p>想象同学没听清你刚才说的话，只来得及追问一句“谁干了什么”。你最先补给他的，往往就是主干。我们从一个短句开始，亲手把它扩展成长句。</p>
+<blockquote><p>The student checked the labels.</p></blockquote>
 <p>那个学生检查了标签。</p>
-<p>The student 是主语，checked 是谓语动词，the labels 是宾语。这三个部分已经足够把事情讲明白。</p>
-<h2>第二遍，给两个名词补上细节</h2>
-<blockquote><p>The student <strong>in the blue jacket</strong></p></blockquote>
-<p>穿蓝夹克的那个学生</p>
-<blockquote><p>the labels <strong>on the bottles</strong></p></blockquote>
-<p>瓶子上的标签</p>
-<p>这两处都在回答“哪一个或哪些”，分别修饰 student 和 labels，作定语。检查对象是标签，瓶子只是帮你认出哪些标签。</p>
-<h2>第三遍，听清怎么做和什么时候做</h2>
-<p><strong>carefully</strong> 回答“怎么检查”，<strong>after lunch</strong> 回答“什么时候检查”。这两处作状语，补充动作发生的方式和时间。</p>
-<p>整句可以读成“午饭后，那个穿蓝夹克的学生仔细检查了瓶子上的标签。”</p>
-<h2>为什么有时找不到宾语？</h2>
+<p><strong>The student</strong> 是主语，指出这句话在说谁。<strong>checked</strong> 是谓语动词，告诉我们做了什么。<strong>the labels</strong> 是宾语，说明检查的对象。</p>
+<p>如果用“主语加谓语”来分析整句，checked the labels 这整个部分都在说明主语做了什么。单独指出 checked 时，我们说的是其中的动词。看教材时遇到“谓语”和“谓语动词”，要留意讨论的范围。</p>
+<h2>二　定语怎么让一个名词变得具体</h2>
+<p><strong>定语</strong>是修饰名词等成分、限定或描写所指对象的部分。通俗地说，当别人问你“哪一个”“什么样的”，你的补充往往就是定语。</p>
+<blockquote><p>The <strong>careful</strong> student checked the labels.</p></blockquote>
+<p>那个细心的学生检查了标签。</p>
+<p>careful 放在 student 前，给学生加了一个特点。再想想，实验室里有好几个学生，谁知道你说的是哪位？用衣服来辨认会更容易。</p>
+<blockquote><p>The student <strong>in the blue jacket</strong> checked the labels <strong>on the bottles</strong>.</p></blockquote>
+<p>穿蓝夹克的学生检查了瓶子上的标签。</p>
+<p>in the blue jacket 跟着 student，帮助辨认人。on the bottles 跟着 labels，帮助辨认标签。两组词虽然都放在名词后面，仍然承担定语的作用。</p>
+<p>到这里，完整主语已经长成 the student in the blue jacket，完整宾语也长成 the labels on the bottles。主干表达的事情没有改变。</p>
+<h2>三　状语怎样补充一件事</h2>
+<p><strong>状语</strong>可以说明动作发生的时间、地点、原因、方式等。读到一个补充部分，试试用它回答“何时”“在哪里”“怎样做”，再看答案是否说得通。</p>
+<blockquote><p>The student checked the labels <strong>carefully</strong>.</p></blockquote>
+<p>学生仔细检查了标签。</p>
+<p>carefully 告诉你这一次怎么检查。和上面的 careful student 比较，前者说做事的方式，后者说人的特点。一个平时粗心的人，这一次也可能检查得很仔细。</p>
+<blockquote><p><strong>After lunch</strong>, the student in the blue jacket carefully checked the labels on the bottles.</p></blockquote>
+<p>午饭后，那个穿蓝夹克的学生仔细检查了瓶子上的标签。</p>
+<p>先找 checked，再问“谁检查什么”，便能找回开头的短句。接着分别补回两组定语，最后把 after lunch 和 carefully 放到事件上。长句里的每个词就都有了去处。</p>
+<h2>四　有些句子需要找表语</h2>
+<p><strong>表语</strong>跟在连系动词后，说明主语是什么、怎么样。常见的连系动词有 be、become、look、taste 等。要看它们在具体句子里的意思。</p>
 <blockquote><p>The labels <strong>were wet</strong>.</p></blockquote>
-<p>那些标签是湿的。</p>
-<p>wet 描述主语的状态，叫表语。这里没有谁对谁做动作。另一种情况是 The labels fell. 标签掉了，fell 本身已经把事情讲完整。</p>
-<p>遇到 is checking 这样的组合，先把两个词一起圈出来。is 帮你读出时间和状态，checking 告诉你具体动作。</p>
+<p>标签是湿的。</p>
+<p>这里根本没有“标签对谁做了什么”。were 把 labels 和 wet 联系起来，wet 说的就是标签的状态，所以它是表语。</p>
+<blockquote><p>The student <strong>is checking</strong> the labels.</p></blockquote>
+<p>那个学生正在检查标签。</p>
+<p>同样出现了 be 的形式，这一次 is 和 checking 一起表达正在进行的动作。先把它们一起读，再去找 checking 的对象。只看见 is 就把后面都判成表语，会把动作读丢。</p>
+<h2>五　把判断过程说给别人听</h2>
+<blockquote><p>The student by the window read the report in the library yesterday.</p></blockquote>
+<p>昨天，窗边那名学生在图书馆读了报告。</p>
+<p>照这个译法，by the window 说明哪位学生，in the library 说明在哪里读，yesterday 说明什么时候读。读者在没有上下文时也可能把 in the library 理解为限定哪份报告。</p>
+<p>如果要清楚表达阅读地点，可以把它提到前面。In the library, the student by the window read the report yesterday. 这一步提醒我们，词挨得近只是线索，句意也要能配合。</p>
 <hr/>
-<h2>先自己做一遍</h2>
+<h2>独立练习</h2>
 <p><strong>01</strong>　The girl by the door found my keys yesterday.</p>
 <p>只保留谁、做了什么、涉及什么。</p>
 <p><strong>02</strong>　The soup tastes sweet. / Mia tasted the soup.</p>
@@ -342,50 +453,57 @@
 <p><strong>04</strong>　The woman is checking our tickets. 只拿掉 near the gate。若把 is 也删掉，句子就缺少表示现在进行的助动词。</p>
 <hr/>
 <p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/reference.md#r05">查本课用法与来源</a></p>
-<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/README.md">课程目录</a>　·　<a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/06.md">下一课　五种句型</a></p>
+<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/README.md">课程目录</a>　·　<a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/06.md">下一课　五种基本句型</a></p>
 <p><small>改编自 Adam Wang <a href="https://github.com/Arikimizord/english-grammar-bilingual-slides/blob/862062deafccfbb0aa1a95e5c77300f31c4226c1/content/sentence-elements.py">《高校英语语法双语课件》</a>。重写讲解、例句、练习和排版，按 <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> 共享。</small></p>
 ]]></description>
     </item>
     <item>
-      <title>入门 06　五种句型｜给她一件东西，还是让她变得开心？</title>
+      <title>入门 06　五种基本句型｜动词后面还需要什么</title>
       <link>https://github.com/ppboomhhh/english-grammar/blob/main/lessons/06.md</link>
       <guid isPermaLink="false">english-grammar-arikimizord-m12-five-basic-patterns</guid>
       <pubDate>Thu, 17 Dec 2026 15:02:00 +0800</pubDate>
       <category>第一模块 · 入门</category>
       <description><![CDATA[
-<blockquote><p>We made Mia a cake.</p><p>We made Mia happy.</p></blockquote>
-<p>两句只换了结尾。你能把两处 made 都译成“做了” 吗？</p>
-<h2>最后一个词决定了怎样理解前面的动作</h2>
-<p>第一句是“我们给米娅做了一个蛋糕”。给谁做？米娅。做了什么？蛋糕。Mia 和 a cake 是两个不同的对象，这叫<strong>双宾语</strong>。</p>
-<p>第二句是“我们让米娅很开心”。happy 说的是米娅的状态，可以单独说成 Mia was happy. 它是<strong>宾语补足语</strong>。</p>
-<p>试着说 Mia was a cake. 在做蛋糕的场景下，这显然不通。遇到“动词后面跟两组词”的句子，可以先用这个办法检查。</p>
-<h2>把五种常见结构放进同一个故事</h2>
-<p><strong>① 主语＋动词　SV</strong></p>
+<p><small>单元二　从主干到完整句子</small></p>
+<h2>一　为什么要学句型</h2>
+<p><strong>句型</strong>是主语、动词和其他必要成分的一种常见组合。学句型的实际用途，是读到一个动词时能判断这句话讲完了没有，后面的词在补充谁。</p>
+<p>想象收到一条消息。“米娅笑了。”听到这里，意思已经完整。“米娅给了……”你会继续等，给了谁，给了什么？这个差别来自两个动词在这里的用法。</p>
+<p>下面用同一场生日聚会和几句相关的对话来解释五种组合。S 表示主语，V 表示动词，O 表示宾语，C 表示补语。先弄懂每句说了什么，最后再看缩写。</p>
+<h2>二　动词自己能说完，还是要交代对象</h2>
+<p><strong>主谓结构（SV）</strong>中，主语和动词已经表达了一个完整的事件。此时动词不直接带宾语，这种用法叫不及物用法。</p>
 <blockquote><p>Mia smiled.</p></blockquote>
 <p>米娅笑了。</p>
-<p>smiled 到这里已经说完，不需要再找宾语。</p>
-<p><strong>② 主语＋系动词＋表语　SVC</strong></p>
+<p>你可以补充她何时笑、在哪里笑，但不需要再交代“笑了什么东西”。在 Mia smiled at Jo. 里，Jo 跟在介词 at 后面，仍然不是 smiled 的直接宾语。</p>
+<p><strong>主谓宾结构（SVO）</strong>中，动词直接接一个宾语，告诉我们动作涉及谁或什么。这种用法叫及物用法。</p>
+<blockquote><p>Mia cut the cake.</p></blockquote>
+<p>米娅切了蛋糕。</p>
+<p>问“切的是什么”，the cake 直接回答了这个问题。没有介词把 cut 和 the cake 隔开。</p>
+<p>对照 The door opened. 和 Mia opened the door. 前句是门开了，后句是米娅把门打开了。两句都用 opened，所以判断句型时要看本句中的搭配。</p>
+<h2>三　动词后面也可以在解释主语</h2>
+<p><strong>主系表结构（SVC）</strong>用连系动词引出对主语的说明。后面这部分叫表语，也常叫主语补足语。直白地说，读完后你知道主语是谁，或处在什么状态。</p>
 <blockquote><p>Mia looked happy.</p></blockquote>
 <p>米娅看起来很开心。</p>
-<p>happy 说明主语 Mia 的状态。</p>
-<p><strong>③ 主语＋动词＋宾语　SVO</strong></p>
-<blockquote><p>Mia cut the cake.</p></blockquote>
-<p>米娅切开蛋糕。</p>
-<p>cut 后面告诉你切了什么。</p>
-<p><strong>④ 主语＋动词＋两个宾语　SVOO</strong></p>
-<blockquote><p>Mia gave Jo a slice.</p></blockquote>
-<p>米娅给了乔一块蛋糕。</p>
-<p>Jo 是接收者，a slice 是给出的东西。也可以说 Mia gave a slice to Jo.</p>
-<p><strong>⑤ 主语＋动词＋宾语＋宾补　SVOC</strong></p>
-<blockquote><p>The surprise made Jo speechless.</p></blockquote>
-<p>这个惊喜让乔说不出话来。</p>
-<p>speechless 说的是 Jo。当你已经看出谁说不出话，记不记得缩写都不妨碍理解。</p>
-<h2>什么时候不能随意删掉地点？</h2>
+<p>问“谁开心”，答案是 Mia。happy 说的是主语的状态。换成 Mia looked at Jo，looked 表示看这个动作，读法就不同了。</p>
+<blockquote><p>Mia became a teacher.</p></blockquote>
+<p>米娅成了一名老师。</p>
+<p>a teacher 虽然是名词短语，仍在说明 Mia 的身份。若把 became 换成 met，老师就变成了米娅遇到的另一个人，句型也变为主谓宾。</p>
+<h2>四　两个宾语和宾语补足语有什么区别</h2>
+<p><strong>双宾语结构（SVOO）</strong>中，两个宾语分别说明接收者或受益者，以及给出或准备的东西。可以分别问“给谁”和“给什么”。</p>
+<blockquote><p>We made <strong>Mia</strong> <strong>a cake</strong>.</p></blockquote>
+<p>我们给米娅做了一个蛋糕。</p>
+<p>Mia 是间接宾语，说明给谁做。a cake 是直接宾语，说明做了什么。把受益者放到后面可以说 We made a cake for Mia. 若用 gave 表示把蛋糕给她，则说 We gave the cake to Mia.</p>
+<p><strong>主谓宾宾补结构（SVOC）</strong>里，最后一部分给宾语补上身份、状态等信息。问完“对谁”，再追问“这个人怎么了”。</p>
+<blockquote><p>We made <strong>Mia</strong> <strong>happy</strong>.</p></blockquote>
+<p>我们让米娅很开心。</p>
+<p>这句的 made 有“使得”的意思。happy 描述的是宾语 Mia。把这两部分单独拿出来，能说成 Mia was happy. 于是可以判断，happy 是宾语补足语。</p>
+<p>遇到两个名词也可以这样检验。They made Jo captain. 能理解成 Jo became captain，队长就是乔本人。We made Mia a cake. 却不能理解成米娅变成了蛋糕。</p>
+<h2>五　五种句型的使用边界</h2>
 <blockquote><p>Mia put the cake on the table.</p></blockquote>
-<p>米娅把蛋糕放在桌上。</p>
-<p>试着在 cake 后停住。听者还会等你交代“放在哪儿”。五种句型很适合起步，有些动词还需要额外成分才能把意思补全。</p>
+<p>米娅把蛋糕放到了桌上。</p>
+<p>上一课说，地点经常提供附加信息。但这里的 put 表示“把某物放到某处”。若只读到 Mia put the cake，听者自然会追问“放哪儿”。on the table 把放置动作补充完整。</p>
+<p>再看 Mia ate the cake at the table. 去掉 at the table，仍然说清了她吃掉了蛋糕。两处都表示地点，对动词的重要程度却不同。五种句型是常用的起点，碰到这样的句子就回到动词本身判断。</p>
 <hr/>
-<h2>先自己做一遍</h2>
+<h2>独立练习</h2>
 <p><strong>01</strong>　The door opened. / Jo opened the door.</p>
 <p>哪一句里 door 作宾语？</p>
 <p><strong>02</strong>　Jo became a teacher. / Jo met a teacher.</p>
@@ -402,48 +520,67 @@
 <p><strong>04</strong>　I made her a sandwich for lunch. / I made her angry. 也可以说 I made a sandwich for her. 这里用 for 表示为谁准备食物。</p>
 <hr/>
 <p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/reference.md#r06">查本课用法与来源</a></p>
-<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/README.md">课程目录</a>　·　<a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/07.md">下一课　There be</a></p>
+<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/README.md">课程目录</a>　·　<a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/07.md">下一课　存在句</a></p>
 <p><small>改编自 Adam Wang <a href="https://github.com/Arikimizord/english-grammar-bilingual-slides/blob/862062deafccfbb0aa1a95e5c77300f31c4226c1/build.py#L625-L698">《高校英语语法双语课件》</a>。重写讲解、例句、练习和排版，按 <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> 共享。</small></p>
 ]]></description>
     </item>
     <item>
-      <title>入门 07　There be｜桌上有钥匙，还是钥匙在桌上？</title>
+      <title>入门 07　存在句｜“有一把钥匙”和“钥匙在这儿”</title>
       <link>https://github.com/ppboomhhh/english-grammar/blob/main/lessons/07.md</link>
       <guid isPermaLink="false">english-grammar-basics-there-be</guid>
       <pubDate>Thu, 17 Dec 2026 19:20:21 +0800</pubDate>
       <category>第一模块 · 入门</category>
       <description><![CDATA[
-<p>你在图书馆捡到一把钥匙。这时发给群里的消息，和回答正在找钥匙的同学，会有一点区别。</p>
-<h2>第一次告诉别人这里有什么</h2>
-<blockquote><p>There’s a key on the desk.</p></blockquote>
+<p><small>单元二　从主干到完整句子</small></p>
+<h2>一　什么是存在句</h2>
+<p><strong>存在句</strong>用来告诉别人某处有某人、某物，或某件事存在。入门阶段最常见的形式是 there 加 be 的适当形式，再引出要介绍的人或物。</p>
+<p>设想你在图书馆看见一把没人认领的钥匙。你想告诉同学这里多了件东西，听者还不知道你要说的是钥匙。</p>
+<blockquote><p>There is a key on the desk.</p></blockquote>
 <p>桌上有一把钥匙。</p>
-<p>重点是出现了一把钥匙。There’s 是 There is 的缩写，开头这个 there 用来引出事物。</p>
-<h2>别人已经知道你说的是哪把钥匙</h2>
-<blockquote><p>Where’s the key?</p></blockquote>
-<p>钥匙在哪儿？</p>
+<p>按英语顺序读，There is 先让听者知道“有这么一样东西”，a key 说出是什么，on the desk 最后交代地点。中文常把地点先说出来，因此不必按单词的先后直译。</p>
+<p>这里句首的 there 负责引出事物。再读 There is a key over there. 最后的 over there 才是表示“在那边”的地点。</p>
+<h2>二　指同一把钥匙，为什么要换句型</h2>
+<p>如果钥匙已经是双方谈论的对象，想补充的只是它的位置，常用“已知的物品加 be 加地点”的结构。把已知的东西先说出来，听者就知道你在回答什么。</p>
+<blockquote><p>Where is the key?</p></blockquote>
+<p>钥匙在哪里？</p>
 <blockquote><p>The key is on the desk.</p></blockquote>
-<p>钥匙在桌上。</p>
-<p>这次先说对方在找的东西，再把新信息“在桌上”放到后面。冠词从 a 换成了 the，正好可以复习第 02 课。</p>
-<h2>谁手里有钥匙？</h2>
+<p>那把钥匙在桌上。</p>
+<p>上一句里的 a key 现在变成了 the key。对方已经知道你指的是哪一把。此时 on the desk 才是对方等着听的答案。</p>
+<p>如果问题换成“谁拿着钥匙”，需要谈的是持有关系。</p>
 <blockquote><p>I have the key.</p></blockquote>
 <p>钥匙在我手里。</p>
-<p>这句话告诉大家谁拿着钥匙。There is a key on the desk. 只交代桌上有钥匙，没说明它属于谁。</p>
-<h2>把数字换掉，再把句子变成问句</h2>
-<blockquote><p>There <strong>is</strong> one seat left.</p></blockquote>
-<p>还剩一个座位。</p>
-<blockquote><p>There <strong>are</strong> two seats left.</p></blockquote>
+<p>have 的主语是持有者 I。若说 Mia has the key，持有者变为 Mia。there be 本身不说明钥匙归谁，也不能推出桌子的主人就是钥匙的主人。</p>
+<h2>三　怎么决定 be 的形式</h2>
+<p>普通陈述句里我们先找主语的中心词。在只有一组事物的存在句里，可以先往 be 后面看，找出被引出的名词短语。判断的是它所表示的单复数。</p>
+<blockquote><p>There <strong>is</strong> a bottle of water in the bag.</p></blockquote>
+<p>包里有一瓶水。</p>
+<blockquote><p>There <strong>are</strong> two bottles of water in the bag.</p></blockquote>
+<p>包里有两瓶水。</p>
+<p>第二句说的是 two bottles，中心词 bottles 是复数，因此用 are。紧跟其后的 water 说明瓶子里是什么，不改变数量。</p>
+<p>若直接说水，There is some water in the bag. 这里 water 按不可数名词处理，用 is。</p>
+<h2>四　从“有”变成“有没有”和“有多少”</h2>
+<p><strong>一般疑问句</strong>是可以直接回答“是”或“否”的问句。存在句变成这种问句，先把 be 移到 there 前面。</p>
+<blockquote><p>There are two seats left.</p></blockquote>
 <p>还剩两个座位。</p>
-<blockquote><p><strong>Are there</strong> any seats left?</p></blockquote>
+<blockquote><p>Are there any seats left?</p></blockquote>
 <p>还有空位吗？</p>
-<blockquote><p>Yes, there are. / No, there aren’t.</p></blockquote>
-<p>有。／没有了。</p>
-<p>不可数名词用单数形式。There is some water left. 表示还剩一些水。问具体数量，可以说 How many seats are there?</p>
+<p>第一句知道数量，第二句连有没有空位都不知道。除了把 are 提前，还把 two 换成了 any，询问有无。回答时用 Yes, there are. 或 No, there aren’t.</p>
+<blockquote><p>How many seats are there?</p></blockquote>
+<p>有多少个座位？</p>
+<p>这次问的是具体数量，how many 后面接复数 seats。只答 Yes 还没提供对方要的信息。</p>
+<p>讲过去的情况时，is 对应 was，are 对应 were。There were two seats left. 表示当时还剩两个。换成 Were there two seats left?，就是向对方核实当时还剩的是不是两个。</p>
+<p><strong>把选择顺序记下来。</strong> 先想自己是介绍某处有什么，还是在说已知物品的位置，或说明谁持有它。选好句型，再检查数量和时间。</p>
+<h2>单元二回读　钥匙交给了谁</h2>
+<blockquote><p>Ben is the student near the lockers. He has a key. There are two doors to the lab. Ben gives Mia the key.</p></blockquote>
+<p>本是储物柜旁的那个学生。他有一把钥匙。实验室有两扇门。本把钥匙交给米娅。</p>
+<p>先读最后一句。Mia 和 the key 是两个宾语。Mia 是接收者，the key 是交出去的东西。换成 Ben gives the key to Mia，接收者并没有改变。</p>
+<p>再检查第三句。There are two doors 只告诉我们门的数量。读者现在知道钥匙到了谁手里，却还不知道能开哪扇门。</p>
 <hr/>
-<h2>先自己做一遍</h2>
+<h2>独立练习</h2>
 <p><strong>01</strong>　There ___ two clean cups, but there ___ no tea.</p>
 <p>两处分别填什么？</p>
 <p><strong>02</strong>　有人问 Where is my notebook? 你看到它在椅子上。用一句话回答。</p>
-<p><strong>03</strong>　过去说“有多个”用 there were。把“昨天教室里有三个学生”译成英文，再改成问句。</p>
+<p><strong>03</strong>　把“昨天教室里有三个学生”译成英文，再改成问句。</p>
 <p><strong>04</strong>　There’s a bike outside.</p>
 <p>能不能据此说自行车属于门口的人？想说“她有一辆车”该怎么写？</p>
 <p><em>写好自己的答案，再往下核对。</em></p>
@@ -455,44 +592,53 @@
 <p><strong>04</strong>　不能。地点推不出所有权。She has a bike. 表达她拥有一辆自行车。</p>
 <hr/>
 <p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/reference.md#r07">查本课用法与来源</a></p>
-<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/README.md">课程目录</a>　·　<a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/08.md">下一课　时间线索</a></p>
+<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/README.md">课程目录</a>　·　<a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/08.md">下一课　时间与动作</a></p>
 <p><small>英语语法小课　·　<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></p>
 ]]></description>
     </item>
     <item>
-      <title>入门 08　时间线索｜每天八点、此刻和昨天八点</title>
+      <title>入门 08　时间与动作｜怎样区分习惯、正在发生和已经发生</title>
       <link>https://github.com/ppboomhhh/english-grammar/blob/main/lessons/08.md</link>
       <guid isPermaLink="false">english-grammar-basics-time-basics</guid>
       <pubDate>Thu, 17 Dec 2026 19:21:21 +0800</pubDate>
       <category>第一模块 · 入门</category>
       <description><![CDATA[
-<blockquote><p>Ben usually opens the lab at eight.</p><p>Today he is waiting outside.</p><p>Yesterday he opened the lab at nine.</p></blockquote>
-<p>只凭这三句，你能告诉同学“今天实验室已经开门了”吗？</p>
-<h2>先给每句话找时间</h2>
-<p><strong>平时的习惯</strong></p>
-<blockquote><p>Ben usually <strong>opens</strong> the lab at eight.</p></blockquote>
-<p>本通常八点开实验室的门。</p>
-<p>usually 表示通常。一般现在时描述习惯，不能保证今天也一样。Ben 是一个人，所以用 opens。</p>
-<p><strong>今天眼前的情况</strong></p>
-<blockquote><p>Today he <strong>is waiting</strong> outside.</p></blockquote>
-<p>今天他正在外面等。</p>
-<p>is waiting 合起来读。这里用现在进行时说眼下正在做什么。句子没说他在等谁，也没说门开没开。</p>
-<p><strong>昨天发生的事</strong></p>
-<blockquote><p>Yesterday he <strong>opened</strong> the lab at nine.</p></blockquote>
-<p>昨天他九点开了门。</p>
-<p>这句虽然排在最后，开门却发生在昨天，早于今天的等待。</p>
-<p>所以，刚才那条“今天已经开门”的消息还不能发。能确认的是他现在在外面等。</p>
-<h2>别把时间词当成唯一线索</h2>
-<blockquote><p>She <strong>is</strong> in the library now.</p></blockquote>
-<p>她现在在图书馆。</p>
-<blockquote><p>She <strong>is reading</strong> in the library now.</p></blockquote>
-<p>她现在正在图书馆看书。</p>
-<p>第一句只交代位置。第二句才有正在进行的阅读动作。两句都有 now。</p>
-<h2>过去式不一定以 ed 结尾</h2>
-<blockquote><p>open → opened　　check → checked</p><p>go → went　　leave → left</p><p>see → saw　　take → took</p><p>I / he / she / it → was</p><p>you / we / they → were</p></blockquote>
-<p>最后两行说的是 be 的过去式。普通动词表达过去时，不要在 went 前面再加 was。</p>
+<p><small>单元三　还原时间、否定和细节</small></p>
+<h2>一　英语用什么表示时间</h2>
+<p><strong>时态</strong>是动词用形式变化表示时间关系的一种方式。理解一个动作时，还要看说话人是把它当作一件事来讲，还是要让我们看到它进行中的样子。这第二个角度，在语法里常叫<strong>体</strong>。</p>
+<p>说得简单一点，读一句话时分开想两件事。第一，讲的是哪个时候？第二，讲的是平时的习惯、眼前的过程，还是过去发生的一件事？</p>
+<p>这节先学三种最常用的说法。我们固定同一个人、同一件事，只换观察它的时间和角度。</p>
+<h2>二　一般现在时为什么可以不表示眼前</h2>
+<p><strong>一般现在时</strong>常用来讲习惯、规律和相对稳定的情况。它告诉人“平常是怎样”，单凭这条信息还看不见某一次具体动作。</p>
+<blockquote><p>Ben opens the lab at eight every morning.</p></blockquote>
+<p>本每天早上八点开实验室的门。</p>
+<p>Ben 是第三人称单数，open 写成 opens。every morning 把一个动作放到重复的日程里。如果你是新同学，问实验室一般几点开门，这句就能回答你。</p>
+<p>假如现在是下午三点，这句话仍然可以成立。本说的是日常安排，不要求你说这句话时有人正在开门。</p>
+<p>再看 Ben usually opens the lab at eight. usually 把语气降为“通常”。即使昨天九点才开门，他仍可能平时都在八点开门。</p>
+<h2>三　现在进行时怎样把动作放到眼前</h2>
+<p><strong>现在进行时</strong>在这里用来表示说话时正在进行的动作。它由 am、is、are 中的一个加上动词的 ing 形式构成。前面一部分配合主语，后面一部分指明动作。</p>
+<blockquote><p>Ben <strong>is opening</strong> the lab door now.</p></blockquote>
+<p>本现在正在开实验室的门。</p>
+<p>is 配合 Ben，opening 告诉我们他正做什么。把 Ben 换成 They，句子就变成 They are opening the lab door now. 改变的是 be 的形式，opening 保持不变。</p>
+<p>现在反过来检查一个容易误判的句子。</p>
+<blockquote><p>Ben <strong>is outside</strong> now.</p></blockquote>
+<p>本现在在外面。</p>
+<p>同样有 is 和 now，outside 却只说明位置。我们不知道本在等人、打电话，还是刚巧路过。这里没有正在进行的动作可供判断。看见 now 就选进行时，会漏掉这层区别。</p>
+<h2>四　一般过去时怎样标出实际发生的一次</h2>
+<p><strong>一般过去时</strong>把动作或状态放在过去的时间里。在叙述昨天的经过时，普通动词常变为过去式，be 则用 was 或 were。</p>
+<blockquote><p>Yesterday Ben <strong>opened</strong> the lab at nine.</p></blockquote>
+<p>昨天本九点开了实验室的门。</p>
+<p>这里的 opened 讲的是昨天那一次。平时八点，昨天九点，比平常晚了一小时。两句话放在一起没有矛盾，因为一个讲通常情况，一个讲具体事件。</p>
+<p>规则动词常加 ed，如 check 变 checked。以不发音的 e 结尾常只加 d，如 arrive 变 arrived。也有不规则变化，go 变 went，leave 变 left，see 变 saw，take 变 took。</p>
+<blockquote><p>I was outside. We went home at six.</p></blockquote>
+<p>我当时在外面。我们六点回了家。</p>
+<p>第一句用 was 交代过去的位置。把 I 换成 we，就用 were。第二句 went 已经是 go 的过去式，表达“当时回家”时不再加 was 或 were。</p>
+<h2>五　同一段话里出现三个时间</h2>
+<blockquote><p>Ben usually opens the lab at eight. He is waiting outside now. Yesterday he opened it at nine.</p></blockquote>
+<p>先按时间把信息归位。usually 给出平时的开门时间。is waiting 告诉你本此刻在外面等。yesterday 让最后那句回到昨天，it 指实验室。</p>
+<p>现在同学问你“今天开门了吗”。最准确的回答是“我只知道本正在外面等，今天是否开门还不清楚”。即使你认识每一个动词，也要确认它究竟属于哪一天。</p>
 <hr/>
-<h2>先自己做一遍</h2>
+<h2>独立练习</h2>
 <p><strong>01</strong>　She walks to class. / She is walking to class.</p>
 <p>哪一句适合用来回答“她现在正做什么”？</p>
 <p><strong>02</strong>　We ___ outside yesterday. Ben ___ home at six.（be / go）</p>
@@ -515,40 +661,54 @@
 ]]></description>
     </item>
     <item>
-      <title>入门 09　否定与提问｜没早走，等于没走吗？</title>
+      <title>入门 09　否定与提问｜动词为什么要变回原形</title>
       <link>https://github.com/ppboomhhh/english-grammar/blob/main/lessons/09.md</link>
       <guid isPermaLink="false">english-grammar-basics-questions-negatives</guid>
       <pubDate>Thu, 17 Dec 2026 19:22:21 +0800</pubDate>
       <category>第一模块 · 入门</category>
       <description><![CDATA[
-<blockquote><p>Jo didn’t leave early.</p></blockquote>
-<p>乔没有早走。</p>
-<p>如果乔六点正常下班，这句话成立。如果她加班到八点，这句话也成立。它排除的是“早走”，没有给出她具体几点走。</p>
-<h2>先把三个版本读出来</h2>
+<p><small>单元三　还原时间、否定和细节</small></p>
+<h2>一　否定究竟否定了什么</h2>
+<p><strong>否定句</strong>用来表示某种说法不成立。英语常用 not 表达否定。阅读时，先找出它对应的肯定说法，再检查否定之后还剩下哪些可能。</p>
 <blockquote><p>Jo left early.</p></blockquote>
 <p>乔早走了。</p>
-<blockquote><p>Jo <strong>didn’t leave</strong> early.</p></blockquote>
+<blockquote><p>Jo didn’t leave early.</p></blockquote>
 <p>乔没有早走。</p>
-<blockquote><p><strong>Did</strong> Jo <strong>leave</strong> early?</p></blockquote>
-<p>乔早走了吗？</p>
-<p>left 变回 leave，是因为表示过去的任务交给了 did。问句和否定句里都不需要再写一次过去式。</p>
-<h2>原句里已经有 be 或 can</h2>
-<blockquote><p>Jo is ready.</p><p>Jo isn’t ready.</p><p>Is Jo ready?</p></blockquote>
-<p>乔准备好了。／还没准备好。／准备好了吗？</p>
-<blockquote><p>Jo can drive.</p><p>Jo can’t drive.</p><p>Can Jo drive?</p></blockquote>
-<p>乔会开车。／不会开车。／会开车吗？</p>
-<p>否定时在 is 或 can 后加 not，问句把 is 或 can 提到主语前。is working 里的 is 也可以这样移动。</p>
-<h2>换成普通动词</h2>
-<blockquote><p>They work here. → Do they work here?</p><p>Jo works here. → Does Jo work here?</p><p>Jo worked here. → Did Jo work here?</p></blockquote>
-<p>前两问关心现在，第三问关心过去。对应的否定形式分别是 don’t work、doesn’t work、didn’t work。</p>
-<h2>只换一个位置，打电话的人就变了</h2>
+<p>肯定句说乔在正常时间以前离开。第二句排除了“早走”这种情况。如果乔正常下班，这句成立。如果她加班到晚上，这句同样成立。</p>
+<p>didn’t 是 did not 的缩写。再去掉 early，得到 Jo didn’t leave. 在谈论的这段时间内，乔没有离开。只少了一个表示时间的词，你能确定的事实就变了。</p>
+<h2>二　有些句子已经有能直接用的词</h2>
+<p><strong>一般疑问句</strong>请对方确认一件事是否成立。英语中，若原句已有 be 或 can，构成这类问句时可以把它移到主语前。构成否定句时，把 not 放到它后面。</p>
+<blockquote><p>Jo is ready.</p></blockquote>
+<p>乔准备好了。</p>
+<blockquote><p>Jo is not ready.</p></blockquote>
+<p>乔还没准备好。</p>
+<blockquote><p>Is Jo ready?</p></blockquote>
+<p>乔准备好了吗？</p>
+<p>三句都在谈乔和“准备好”这种状态。第二句多了 not，常缩写成 isn’t。第三句把 is 移到 Jo 前，原来的陈述变成了需要回答的问题。</p>
+<p>can 表示能力时也有同样的顺序。Jo can drive. 变成 Can Jo drive? 否定是 Jo cannot drive，常缩写成 Jo can’t drive.</p>
+<p>再看上一课的 Jo is reading. 要提问，只移动 is，得到 Is Jo reading? reading 留在原处，仍然说明她在做什么。</p>
+<h2>三　普通动词为什么需要 do 帮忙</h2>
+<p><strong>助动词</strong>是帮助主要动词构成特定语法形式的词。在下面的问句和否定句里，do 不表示“做某事”，它帮我们表达提问、否定，同时承担人称或过去时间的标记。</p>
+<blockquote><p>Jo <strong>works</strong> here.</p></blockquote>
+<p>乔在这里工作。</p>
+<blockquote><p><strong>Does</strong> Jo <strong>work</strong> here?</p></blockquote>
+<p>乔在这里工作吗？</p>
+<p>第一句里的 works 告诉你主语是第三人称单数。第二句在开头用了 does，已经交代了这层信息，后面的动词就用原形 work。若主语改为 they，问句以 Do they work 开头。</p>
+<blockquote><p>Jo <strong>left</strong> early.</p><p><strong>Did</strong> Jo <strong>leave</strong> early?</p><p>Jo <strong>didn’t leave</strong> early.</p></blockquote>
+<p>这次变化的是时间标记。肯定句用 left 表示过去，另外两句用 did 表示过去。因此不能同时写 Did Jo left early? 先找到负责表示过去的那个词，就知道哪里要恢复原形了。</p>
+<h2>四　问的是谁做，还是对谁做</h2>
+<p><strong>特殊疑问句</strong>要求对方补充一项具体信息。when 问时间，why 问理由，who 问人。问人时，先想好这个人在原句里起什么作用。</p>
+<blockquote><p>Lin called Jo.</p></blockquote>
+<p>林给乔打了电话。</p>
+<p>假设你没听清 Lin，知道的是有人给乔打了电话。用 who 直接替换主语就够了。</p>
 <blockquote><p>Who called Jo?</p></blockquote>
 <p>谁给乔打了电话？</p>
-<blockquote><p>Who did Jo call?</p></blockquote>
-<p>乔给谁打了电话？</p>
-<p>第一问缺打电话的人，who 自己就是主语。第二问已经知道打电话的是乔，问的是接电话的对象。复述时先弄清是谁拨的号码。</p>
+<p>假设你听清了 Lin，没听清接电话的人。林仍作主语，问题问的是宾语。要像刚才的过去时问句一样，先构成 Did Lin call …?，再把 who 放到句首。</p>
+<blockquote><p>Who did Lin call?</p></blockquote>
+<p>林给谁打了电话？</p>
+<p>这两句翻译时最容易把方向弄反。拿一个具体人名填回答案，看最终是谁拨出的电话，就能检查自己的理解。</p>
 <hr/>
-<h2>先自己做一遍</h2>
+<h2>独立练习</h2>
 <p><strong>01</strong>　Mia is reading.</p>
 <p>改成一般疑问句并作否定回答。</p>
 <p><strong>02</strong>　He studies at night.</p>
@@ -571,36 +731,58 @@
 ]]></description>
     </item>
     <item>
-      <title>入门 10　修饰语｜小心的人，还是仔细地看？</title>
+      <title>入门 10　修饰语｜怎样分辨一句话在描述人还是描述动作</title>
       <link>https://github.com/ppboomhhh/english-grammar/blob/main/lessons/10.md</link>
       <guid isPermaLink="false">english-grammar-basics-modifiers-basics</guid>
       <pubDate>Thu, 17 Dec 2026 19:23:21 +0800</pubDate>
       <category>第一模块 · 入门</category>
       <description><![CDATA[
-<blockquote><p>Lin looks careful.</p><p>Lin looks carefully at the label.</p></blockquote>
-<p>两句里都有 looks。哪一句真正在说“用眼睛看”？</p>
-<h2>把 looks 换成 seems 试试</h2>
-<blockquote><p>Lin <strong>looks careful</strong>.</p></blockquote>
+<p><small>单元三　还原时间、否定和细节</small></p>
+<h2>一　形容词给谁加上特点</h2>
+<p><strong>修饰</strong>就是给某个对象、动作或说法增加信息。<strong>形容词</strong>常用来表示人或事物的性质、特征和状态。先找它说的是谁，再考虑翻译成“什么样的”还是“怎么样”。</p>
+<blockquote><p>A <strong>quiet</strong> student opened the door.</p></blockquote>
+<p>一个安静的学生打开了门。</p>
+<p>quiet 放在 student 前，帮听者辨认这个学生。第 05 课把这种作用叫定语。在这里 quiet 是形容词，作定语。</p>
+<blockquote><p>The student <strong>is quiet</strong>.</p></blockquote>
+<p>这个学生很安静。</p>
+<p>quiet 仍然描述学生，只是现在通过 is 把这个特点说出来。它的词性保持不变，句子成分变成了表语。这是第 01 课“类别和作用可以分开看”的另一个例子。</p>
+<p>形容词也有后置的情形。We heard something strange. 意思是我们听到了奇怪的声音或动静。something 这类不定代词表示“某个东西或某件事”，说明特点的 strange 通常跟在它后面。</p>
+<h2>二　副词怎样把注意力转到动作上</h2>
+<p><strong>副词</strong>能修饰动词、形容词、其他副词，甚至整句话。这一节先看最容易和形容词混淆的一类，说明动作怎样发生的<strong>方式副词</strong>。</p>
+<blockquote><p>The student opened the door <strong>quietly</strong>.</p></blockquote>
+<p>那个学生轻轻地打开了门。</p>
+<p>问“学生平时安静吗”，这句没有回答。问“开门有没有发出很大声响”，quietly 提供了线索。副词告诉我们的是这次开门的方式。</p>
+<blockquote><p>The quiet student opened the door loudly.</p></blockquote>
+<p>那个平时安静的学生开门时弄出了很大的声响。</p>
+<p>这句话并不矛盾。quiet 描述人，loudly 描述这一次的动作。它们指向不同的对象，所以可以同时成立。</p>
+<p>许多方式副词来自形容词加 ly，如 careful 变 carefully。但 fast 在 a fast runner 和 She runs fast. 里拼写相同。看到一个词时先问它在说明什么，词尾可以帮助判断，却不是唯一依据。</p>
+<h2>三　为什么 look 后面两种词都能出现</h2>
+<p>有些动词不止一种用法。可以用替换办法，试试能不能把 look 换成 seem，仍然表达“看起来”。</p>
+<blockquote><p>Lin looks <strong>careful</strong>.</p></blockquote>
 <p>林看起来很谨慎。</p>
-<p>可以换成 Lin seems careful. 意思接近。这里 looks 把林和某种状态联系起来，careful 是形容词，描述人。</p>
-<blockquote><p>Lin <strong>looks carefully at</strong> the label.</p></blockquote>
+<p>Lin seems careful. 也能表达接近的意思。这里 looks 是连系动词，careful 说明的是林的特点。</p>
+<blockquote><p>Lin looks <strong>carefully</strong> at the label.</p></blockquote>
 <p>林仔细地看着标签。</p>
-<p>这回可以问“林在看什么”。carefully 是副词，告诉我们看得怎么样。做事仔细一次，不一定说明这个人一向谨慎。</p>
-<h2>同一幅画面，分清两种信息</h2>
-<blockquote><p>The <strong>quiet</strong> student closed the door <strong>quietly</strong>.</p></blockquote>
-<p>那个安静的学生轻轻关上了门。</p>
-<p>第一个词帮你辨认人，第二个词让你想象关门的声音。常见的方式副词会加 ly，但 fast 在 a fast train 和 The train moves fast. 中拼写完全相同。</p>
-<h2>介词短语也要找它在说明谁</h2>
-<blockquote><p>The woman <strong>by the window</strong> is reading <strong>in the library</strong>.</p></blockquote>
-<p>窗边那位女士正在图书馆看书。</p>
-<p>by the window 说明是哪位女士。in the library 交代这件事发生在哪儿。它们都表示地点，在句子里的作用却不一样。</p>
-<p>把地点缩小到一张桌子，也能换三种角度。at the desk 指人在桌旁这个位置，on the desk 指桌面上，in the desk 指桌子内部，比如抽屉里。</p>
-<h2>用三种时间定位一次见面</h2>
-<blockquote><p>We met <strong>at ten</strong> <strong>on a Monday</strong> <strong>in May</strong>.</p></blockquote>
-<p>五月的一个星期一，我们十点见了面。</p>
-<p>记住三个完整搭配就够了。at ten 说钟点，on a Monday 指某个星期一，in May 说月份。还有 at night 等固定搭配，遇到时作为一组来记。</p>
+<p>这次可以问林在看什么，答案是标签。looks 是具体动作，carefully 告诉我们看的方式。只记“look 后面加形容词”，就解释不了这句话。</p>
+<h2>四　把介词和它后面的词一起读</h2>
+<p><strong>介词</strong>表示事物和其他信息之间的关系。介词带上后面的名词或代词等，可以组成介词短语。例如 in the bag 是“在包里”。把它作为一组读，再看它与哪部分有关。</p>
+<blockquote><p>The keys <strong>in the bag</strong> are mine.</p></blockquote>
+<p>包里的钥匙是我的。</p>
+<blockquote><p>I left the keys <strong>in the bag</strong>.</p></blockquote>
+<p>我把钥匙留在了包里。</p>
+<p>第一句用 in the bag 指出是哪几把钥匙。第二句说的是把钥匙留在了哪里。同一组词可以参与不同的说明，不能一见到介词就把整个短语略过去。</p>
+<h2>五　用同一张桌子理解 at、on、in</h2>
+<blockquote><p>Jo is <strong>at the desk</strong>. The keys are <strong>on the desk</strong>. The letter is <strong>in the desk</strong>.</p></blockquote>
+<p>乔在桌旁，钥匙在桌面上，信放在书桌里面。</p>
+<p>说乔的位置时，把书桌当作一个地点。说钥匙时，强调它和桌面的接触。说信时，把书桌当作有内部空间的物体，信可能在抽屉里。</p>
+<p>说时间时也先记完整搭配。at six 表示六点，on Friday 表示星期五，in May 表示五月。例句 We met at six on Friday. 里，两组词一起缩小范围，说明的是星期五的六点。</p>
+<h2>单元三回读　平时的安排与昨天的情况</h2>
+<blockquote><p>There are two doors to the lab. Ben gives Mia the key every morning. She usually opens the front door at eight. Yesterday she didn’t open it at eight.</p></blockquote>
+<p>实验室有两扇门。本每天早晨把钥匙给米娅。她通常八点开前门，昨天却没在八点开。</p>
+<p>She 指米娅，it 指最近谈到的那扇前门。every morning 和 usually 描述平时，Yesterday 让最后一句回到了具体的一天。</p>
+<p>有人把消息转述成“昨天前门一直没开”。这句话多加了“一直”。原文只说米娅没有在八点开门。她可能晚些时候开了，也可能有别人开门。</p>
 <hr/>
-<h2>先自己做一遍</h2>
+<h2>独立练习</h2>
 <p><strong>01</strong>　The soup smells ___.（good / well）</p>
 <p>这里描述的是汤，还是闻的动作？</p>
 <p><strong>02</strong>　A fast runner runs fast.</p>
@@ -618,37 +800,60 @@
 <p><strong>04</strong>　We met on Friday at six. 换成上午十点，写 We met on Friday at ten in the morning. 星期前用 on，钟点前用 at。</p>
 <hr/>
 <p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/reference.md#r10">查本课用法与来源</a></p>
-<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/README.md">课程目录</a>　·　<a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/11.md">下一课　句子怎么连接</a></p>
+<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/README.md">课程目录</a>　·　<a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/11.md">下一课　分句与连接</a></p>
 <p><small>英语语法小课　·　<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></p>
 ]]></description>
     </item>
     <item>
-      <title>入门 11　句子怎么连接｜看见 and，就有两个句子吗？</title>
+      <title>入门 11　分句与连接｜一句话里有几个完整的陈述</title>
       <link>https://github.com/ppboomhhh/english-grammar/blob/main/lessons/11.md</link>
       <guid isPermaLink="false">english-grammar-arikimizord-m14-sentence-types</guid>
       <pubDate>Thu, 17 Dec 2026 15:03:00 +0800</pubDate>
       <category>第一模块 · 入门</category>
       <description><![CDATA[
-<blockquote><p>I opened the door and looked outside.</p><p>I opened the door, and the dog ran outside.</p></blockquote>
-<p>第一句是我开门、我往外看。第二句是我开门、狗跑出去。两句都有 and，真正变化的是第二个动作有了自己的主语。</p>
-<h2>一个人做两件事</h2>
-<blockquote><p><strong>I</strong> opened the door and looked outside.</p></blockquote>
-<p>我打开门，朝外看了看。</p>
-<p>读到 looked 时往回找，仍然是 I。opened 和 looked 共用一个主语。这里按一个独立分句来分析，是简单句。</p>
-<p>第 05 课练过给名词补充细节。The student in the blue jacket opened the heavy door and looked outside. 虽然更长，仍然是同一个人做两件事。</p>
-<h2>两边都能单独说</h2>
-<blockquote><p><strong>I opened the door</strong>, and <strong>the dog ran outside</strong>.</p></blockquote>
-<p>我一开门，狗就跑出去了。</p>
-<p>把 and 拿掉，两边都能单独成为完整陈述。两个独立分句由 and 连接，叫并列句。也可以根据意思换用 but、or 或 so。</p>
-<p>写作时如果两边都是完整陈述，别只用一个逗号硬接。可以用句号断开，或根据关系选择恰当的连接词。</p>
-<h2>一个分句给另一件事提供背景</h2>
-<blockquote><p><strong>When I opened the door</strong>, the dog ran outside.</p></blockquote>
-<p>我开门的时候，狗跑了出去。</p>
-<p>读到 When I opened the door，即使主语和动词都有，听者仍会等着听“当时发生了什么”。这部分是时间从句。the dog ran outside 可以独立陈述，是主句。这样的组合叫复合句。</p>
-<blockquote><p>The dog ran outside <strong>when I opened the door</strong>.</p></blockquote>
-<p>主句放到前面，开门和狗跑出去的时间关系仍然一样。</p>
+<p><small>单元四　读懂分句之间的关系</small></p>
+<h2>一　从短语走到分句</h2>
+<p><strong>分句</strong>是围绕动词组织起来的语法单位。英语里常见的陈述分句有主语和谓语。一个句子可以只有一个分句，也可以把几个分句组合在一起。</p>
+<p>这个定义有点抽象。先想象你翻开相册，看到一张照片，下方只写了“窗边那个女孩”。你知道这几个词指的是谁，却还没有读到一句关于她的陈述。</p>
+<blockquote><p>the girl by the window</p></blockquote>
+<p>窗边那个女孩</p>
+<p>girl 是中心词，by the window 指明位置。这组词合起来给一个人命名，是名词短语。现在给她添上一个动作。</p>
+<blockquote><p>The girl by the window waved.</p></blockquote>
+<p>窗边那个女孩挥了挥手。</p>
+<p>waved 让这组词从“提到一个人”变成了“说出这个人做了什么”。the girl by the window 充当主语，waved 是谓语动词。这是一个可以独立陈述的分句。</p>
+<h2>二　简单句里为什么能有两个动作</h2>
+<p><strong>简单句</strong>只含一个独立分句。独立指在普通语境里可以单独说完一件事。判断时别把句子长度或动作个数直接当成分句数量。</p>
+<blockquote><p>The girl waved and smiled.</p></blockquote>
+<p>女孩挥了挥手，笑了。</p>
+<p>and 是连词，可以把作用相同的词、短语或分句连起来。这里它连接 waved 和 smiled。第一个动作的主语是 the girl，第二个动作也由她完成。两个动作共用一个主语，仍按简单句分析。</p>
+<blockquote><p>The girl by the window waved and smiled at the children in the garden.</p></blockquote>
+<p>窗边的女孩朝花园里的孩子们挥手微笑。</p>
+<p>这句话长了不少。by the window 限定女孩，in the garden 限定孩子们。把两处细节遮住，挥手和微笑的仍然是同一个女孩。</p>
+<h2>三　并列句两边各自讲完一件事</h2>
+<p><strong>并列句</strong>把两个或更多独立分句连接起来。可以先尝试把连接处换成句号，检查两边是否各自在做完整的陈述。</p>
+<blockquote><p>The girl waved, and the children smiled.</p></blockquote>
+<p>女孩挥了挥手，孩子们笑了。</p>
+<p>拆开后得到 The girl waved. 和 The children smiled. 左边的主语是女孩，右边的主语是孩子们。与上面的例句比较，只多出了 the children，微笑的人就变了。</p>
+<p>再把 and 换成 but，看看说话人想强调什么。</p>
+<blockquote><p>The girl waved, but the children looked away.</p></blockquote>
+<p>女孩挥了挥手，孩子们却看向了别处。</p>
+<p>两边都能独立陈述。but 还传达了一种预期落差，原本可能以为孩子们会回应。正式书写这类句子时，可以用逗号加并列连词连接，或把两句分别写完。</p>
+<h2>四　复合句为什么有时读到逗号还不能停</h2>
+<p><strong>复合句</strong>包含主句和至少一个从句。主句在这里承载主要陈述，从句提供时间、原因等信息，或者在更大的结构里担任某个成分。</p>
+<blockquote><p>When the girl waved, the children smiled.</p></blockquote>
+<p>女孩挥手的时候，孩子们笑了。</p>
+<p>the girl waved 本来能独立说完一句话。加上 when，得到“当女孩挥手的时候”。这时读者还会等，那个时候怎么了？后面的 the children smiled 补上了主要陈述。</p>
+<p>把两部分换个顺序。</p>
+<blockquote><p>The children smiled when the girl waved.</p></blockquote>
+<p>孩子们在女孩挥手的时候笑了。</p>
+<p>when 带着的仍然是 the girl waved，所以时间背景没变。主句换到前面，也没有把两个动作的执行者交换。</p>
+<h2>五　用一个新句子检验分句边界</h2>
+<blockquote><p>After the bell rang, Mia closed her book and left.</p></blockquote>
+<p>铃响以后，米娅合上书离开了。</p>
+<p>先找 after，它引出的整个时间从句是 after the bell rang。剩下 Mia closed her book and left 是主句。最后检查 and，left 和 closed 共用主语 Mia。</p>
+<p>整句出现三个表示动作的动词，却只需要分出两个分句。下一课就用这个办法进一步判断，读出的关系是时间、原因，还是结果。</p>
 <hr/>
-<h2>先自己做一遍</h2>
+<h2>独立练习</h2>
 <p><strong>01</strong>　Jo washed the cups and put them away.</p>
 <p>put 的主语是谁？这是哪种句子？</p>
 <p><strong>02</strong>　Jo washed the cups, but I dried them.</p>
@@ -666,51 +871,71 @@
 <p><strong>04</strong>　He took out his phone and took a photo. 两个动作都发生在过去，用 and 连接。另一种自然说法是 He took out his phone and snapped a photo.</p>
 <hr/>
 <p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/reference.md#r11">查本课用法与来源</a></p>
-<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/README.md">课程目录</a>　·　<a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/12.md">下一课　先后与因果</a></p>
+<p><a href="https://github.com/ppboomhhh/english-grammar/blob/main/README.md">课程目录</a>　·　<a href="https://github.com/ppboomhhh/english-grammar/blob/main/lessons/12.md">下一课　时间、因果与转折</a></p>
 <p><small>改编自 Adam Wang <a href="https://github.com/Arikimizord/english-grammar-bilingual-slides/blob/862062deafccfbb0aa1a95e5c77300f31c4226c1/content/sentence-types.py">《高校英语语法双语课件》</a>。重写讲解、例句、练习和排版，按 <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> 共享。</small></p>
 ]]></description>
     </item>
     <item>
-      <title>入门 12　先后与因果｜下雨后停赛，就一定是因为下雨吗？</title>
+      <title>入门 12　时间、因果与转折｜一句话究竟说明了多少</title>
       <link>https://github.com/ppboomhhh/english-grammar/blob/main/lessons/12.md</link>
       <guid isPermaLink="false">english-grammar-basics-cause-time</guid>
       <pubDate>Thu, 17 Dec 2026 19:25:21 +0800</pubDate>
       <category>第一模块 · 入门</category>
       <description><![CDATA[
-<blockquote><p>The match stopped after it started to rain.</p></blockquote>
-<p>如果你是给校报写消息的记者，可以据此写下“比赛因雨暂停”吗？</p>
-<h2>把 after 换成 because，会多说出什么？</h2>
-<blockquote><p>The match stopped <strong>after</strong> it started to rain.</p></blockquote>
+<p><small>单元四　读懂分句之间的关系</small></p>
+<h2>一　先分清事件和事件之间的关系</h2>
+<p><strong>事件</strong>是句子说到的事。<strong>逻辑关系</strong>指说话人怎样把两件事联系起来。英语里的连接词往往同时告诉我们，哪两部分属于一组，以及读者应该怎样理解它们的关系。</p>
+<p>想象你在给校报整理一条消息。记事本上只记了两件事，一件是开始下雨，另一件是比赛暂停。编辑可能追问两个不同的问题。“哪件事先发生？”问的是时间。“为什么停赛？”问的是原因。同一份记录未必能回答两个问题。</p>
+<blockquote><p>It started to rain. The match stopped.</p></blockquote>
+<p>开始下雨了。比赛暂停了。</p>
+<p>按这种叙述顺序，很容易猜测下雨造成了停赛。但如果你要向别人转述一个已经确认的理由，还得看看原话有没有说出这层联系。</p>
+<h2>二　时间关系怎样确定先后</h2>
+<p><strong>时间从句</strong>用一个事件作为参照，交代另一个事件发生的时间。after 表示“在……之后”，before 表示“在……之前”。找到它们引出的那件事，就有了比较的依据。</p>
+<blockquote><p>The match stopped <strong>after it started to rain</strong>.</p></blockquote>
 <p>开始下雨后，比赛暂停了。</p>
-<p>雨先下，比赛后停。也许正好到了休息时间。只凭 after 这一个词，原因还没说清。</p>
-<blockquote><p>The match stopped <strong>because</strong> it started to rain.</p></blockquote>
+<p>先把 after it started to rain 整组圈起来。它告诉你“在开始下雨之后”。主句 the match stopped 里的暂停，发生在这个参照点之后。所以实际顺序是先下雨，再停赛。</p>
+<blockquote><p>It started to rain <strong>before the match stopped</strong>.</p></blockquote>
+<p>比赛暂停前就开始下雨了。</p>
+<p>现在 before 带着“比赛暂停”做参照。下雨发生在暂停之前。两句话的书写顺序相反，实际先后完全相同。</p>
+<p>试着只换连接词，别调换两件事的位置。</p>
+<blockquote><p>The match stopped <strong>before</strong> it started to rain.</p></blockquote>
+<p>比赛先暂停，然后才下起雨来。</p>
+<p>和第一句相比，这次先后真的变了。读到句末再还原时间线，比按英文出现的顺序记事更可靠。</p>
+<h2>三　因果关系怎样确定方向</h2>
+<p><strong>原因</strong>回答“为什么会这样”，<strong>结果</strong>回答“这件事带来了什么”。because 引出说话人给出的原因，表示结果的 so 则把后果接在前面那件事之后。</p>
+<blockquote><p>The match stopped <strong>because it started to rain</strong>.</p></blockquote>
 <p>比赛因为下雨而暂停。</p>
-<p>这次说话人把下雨明确说成了停赛原因。现在可以转述为“比赛因雨暂停”。</p>
-<h2>先把两件事排好，再翻译</h2>
-<blockquote><p>I locked the door <strong>after</strong> I checked the room.</p></blockquote>
-<p>我检查完房间才锁门。</p>
-<blockquote><p>I checked the room <strong>before</strong> I locked the door.</p></blockquote>
-<p>我锁门前检查了房间。</p>
-<p>两句的真实顺序都是先检查，后锁门。遇到 after，先看它后面的动作。遇到 before，它引出的动作较晚发生。</p>
-<h2>同一个原因，可以从两头讲</h2>
-<blockquote><p>We went inside <strong>because</strong> it was cold.</p></blockquote>
-<p>我们进了屋，因为外面冷。</p>
-<blockquote><p>It was cold, <strong>so</strong> we went inside.</p></blockquote>
-<p>外面冷，所以我们进了屋。</p>
-<p>because 后面回答“为什么”，so 后面回答“结果怎样”。一个简单的因果句通常选其中一种写法就够了。</p>
-<blockquote><p>It was cold, <strong>but</strong> we stayed outside.</p></blockquote>
-<p>外面很冷，我们却留在了外面。</p>
-<p>but 让你留意和预期相反的事实。留在外面的真正理由，也许是等人，原句没说。</p>
-<h2>最后读一句带否定的话</h2>
+<p>直接拿主句提问。Why did the match stop? 把 because 后面那组词放回答案里，就得到“因为开始下雨”。这句话明确把下雨说成停赛的理由。</p>
+<blockquote><p>It started to rain, <strong>so the match stopped</strong>.</p></blockquote>
+<p>开始下雨了，所以比赛暂停了。</p>
+<p>主次顺序换了，因果方向没变。现在从“下雨带来什么后果”来读，答案仍然是比赛暂停。把前一句改写成这句时，要把原因和结果交换位置，同时更换连接词。</p>
+<p>再回头看 after 的版本。假设比赛原定三点整暂停休息，两点五十九分刚好开始下雨。说“下雨后比赛暂停了”完全成立，说“比赛因为下雨而暂停”就缺少依据。能找出这样的另一种解释，就能看清原句的意思到哪里为止。</p>
+<h2>四　转折保留了哪些事实</h2>
+<p><strong>转折</strong>表示后面的内容与前面的情况形成对照，常常偏离了读者原来的预期。but 会提醒你注意这种落差。</p>
+<blockquote><p>It started to rain, <strong>but the match continued</strong>.</p></blockquote>
+<p>开始下雨了，比赛却还在继续。</p>
+<p>下雨是真的，比赛继续也是真的。读者原先可能预计要停赛，but 后面说明实际没有停。至于为什么继续，可能是雨很小，也可能是场地有顶棚。两种理由都没有写在句中。</p>
+<p>转述时，把“确实发生的事”与“我猜的原因”分别说出来。这一步能避免把自己补出的合理情节当成原文。</p>
+<h2>五　当否定词和 because 同时出现</h2>
+<p><strong>否定范围</strong>说的是 not 究竟否定哪一部分。前面第 09 课见过“没早走”和“没走”的区别。现在把时间换成原因，问题会更细。</p>
 <blockquote><p>We didn’t leave because it was cold.</p></blockquote>
-<p>单看这句，可能是在解释“没离开”，也可能在否定“离开的理由”。需要知道说话人到底走没走时，就把它拆成两句。</p>
+<p>脱离上下文时，读者可能把否定放在“离开”上，也可能把它理解成对“因为冷”的否定。可以先问“人到底走没走”，再用前后文确认。</p>
 <blockquote><p>It was cold, so we stayed.</p></blockquote>
 <p>天气冷，所以我们留了下来。</p>
-<blockquote><p>We left, but not because it was cold.</p></blockquote>
-<p>我们离开了，但并非因为冷。</p>
-<p>后一句演示怎样明确否定一个理由。把动作是否发生说清楚，听者就不用猜了。</p>
+<p>这个版本明确说了没走。冷是留下来的原因。</p>
+<blockquote><p>We left, but not because it was cold. We had a train to catch.</p></blockquote>
+<p>我们走了，但并非因为冷。我们得赶火车。</p>
+<p>这一次走了，否定的是“因为冷”这个理由。后面的赶火车给出了另一种解释。</p>
+<p>如果前后文没有给出任何线索，答题时可以把两种读法都写出来，并标明还需要知道什么。把一句有歧义的话硬译成唯一结论，反而容易读错。</p>
+<h2>单元四回读　把整段消息读完整</h2>
+<blockquote><p>Ben gives Mia the key every morning. She usually opens the front door at eight. Yesterday she didn’t open it at eight. She opened it at nine after Ben called her. She waited because the floor was wet.</p></blockquote>
+<p>先别看译文。找出平时的开门时间、昨天的开门时间、电话和开门的先后，再找一句明确解释她为什么等。</p>
+<p>本每天早晨把钥匙给米娅。她平时八点开前门。昨天她没在八点开，而是在本打过电话后，九点才开。她之所以等，是因为地面还湿着。</p>
+<p><strong>可以确定的时间</strong>　通常八点，昨天九点。after 指明来电在先，实际开门在后。电话具体几点打来，原文没说。</p>
+<p><strong>可以确定的理由</strong>　because 给出的等待原因是地面湿。即使来电紧挨着开门，也不能把电话里的内容编成“本通知她现在可以开门了”。</p>
+<p>最后试着把 after 换成 because。句子会明确说本的来电是她开门的原因。这就是连接词改变了什么。</p>
 <hr/>
-<h2>先自己做一遍</h2>
+<h2>独立练习</h2>
 <p><strong>01</strong>　I called Mia after I sent the file.</p>
 <p>哪件事先发生？换成 before，保持顺序不变。</p>
 <p><strong>02</strong>　The lights went out after I pressed the button.</p>
@@ -739,6 +964,7 @@
       <pubDate>Thu, 17 Dec 2026 19:26:21 +0800</pubDate>
       <category>第一模块 · 入门</category>
       <description><![CDATA[
+<p><small>单元四　读懂分句之间的关系</small></p>
 <p>这次试着接手一次实验室交班。你需要向同学转述留言，尤其记清哪些东西还在实验室。建议先读两遍，再回答问题。</p>
 <h2>周二下午三点，Sam 收到的留言</h2>
 <blockquote><p>Hi Sam,</p><p>We usually send the samples at ten. Today the driver arrived at nine. He took a different route because the main road was busy.</p></blockquote>
@@ -752,7 +978,7 @@
 <h2>交班前的十二个问题</h2>
 <p><strong>01</strong>　send 和 samples 在第一句中分别是什么词？请说出这个动作的执行者和对象。</p>
 <p><strong>02</strong>　为什么先写 two boxes，后面却说 the small box？把 box 换成复数时怎样拼写？</p>
-<p><strong>03</strong>　She gave me a clean bag. 和 I put the small box in it. 中，She、me、it 分别指谁或什么？</p>
+<p><strong>03</strong>　读 She gave me a clean bag. 和 I put the small box in it. 这两句，She、me、it 分别指谁或什么？</p>
 <p><strong>04</strong>　The labels on the small box were wet. 为什么用 were？能确定箱子本身也湿了吗？</p>
 <p><strong>05</strong>　把 I put the small box in it. 中的 it 换回具体名词。为什么不宜直接删掉 in it？</p>
 <p><strong>06</strong>　She gave me a clean bag. 属于哪种基本句型？改成用 to 的句子。</p>
