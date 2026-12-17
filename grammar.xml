@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>英语语法小课</title>
+    <link>https://github.com/ppboomhhh/english-grammar</link>
+    <description>英语语法小课 RSS 订阅源</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Thu, 17 Dec 2026 14:58:00 +0800</lastBuildDate>
+    <atom:link href="https://raw.githubusercontent.com/ppboomhhh/english-grammar/main/grammar.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>订阅测试</title>
+      <link>https://github.com/ppboomhhh/english-grammar#subscription-test</link>
+      <guid isPermaLink="false">english-grammar-subscription-test-1</guid>
+      <pubDate>Thu, 17 Dec 2026 14:58:00 +0800</pubDate>
+      <description><![CDATA[<p>如果你在 ReadYou 中看到了这条消息，说明「英语语法小课」RSS 订阅源已经建立成功，可以正常接收后续课程推送。</p>]]></description>
+    </item>
+  </channel>
+</rss>
