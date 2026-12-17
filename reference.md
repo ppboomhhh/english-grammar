@@ -2,7 +2,7 @@
 
 [回到课程目录](README.md)　·　[入门自测](lessons/13.md)
 
-第一模块收录 35 条用法笔记。每条给出判断方法、例句、常见误读和可复查的原文入口。按课号阅读，或在页面内查找关键词，如“主谓一致”“代词”“原因”。
+第一模块收录 47 条用法笔记。每条给出判断方法、例句、常见误读和可复查的原文入口。按课号阅读，或在页面内查找关键词，如“主谓一致”“代词”“原因”。
 
 **如何使用**　先自己解释例句，再看下一段的辨析。紧跟笔记的链接指向语法依据。每节最后的开源资料用于比较讲法和练习设计，不代替逐条依据。例句与解释为课程重新编写，外部网页保留原站内容。
 
@@ -55,6 +55,16 @@
 
 [Cambridge · noun phrases](https://dictionary.cambridge.org/grammar/british-grammar/noun-phrases)
 
+### 01.4　一词多用
+
+词义能提供线索，位置与形式可以交叉验证。
+
+> The cooks cook dinner.
+
+第一个 cooks 能换成 the boys 中的 boys，第二个 cook 能换成 prepare。名词和动词都可能有 s。
+
+[Cambridge · word classes and phrase](https://dictionary.cambridge.org/us/grammar/british-grammar/word-classes-and-phrase-)　·　[Cambridge · noun phrases](https://dictionary.cambridge.org/grammar/british-grammar/noun-phrases)
+
 **开源资料对照**　[english-note · grammar](https://github.com/hzpt-inet-club/english-note/blob/62624d81c2cb236a725a97f656fd90001da1a75e/docs/guide/grammar.md)　·　[双语课件 · verbs](https://github.com/Arikimizord/english-grammar-bilingual-slides/blob/862062deafccfbb0aa1a95e5c77300f31c4226c1/content/verbs.py)
 
 ## R02
@@ -101,6 +111,16 @@
 
 [British Council · articles a an the](https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/articles-a-an-the)
 
+### 02.5　材料和成品
+
+先看当前在数什么，再问听者能否确定所指。
+
+> There is glass on the floor. / There is a glass on the floor.
+
+glass 可指玻璃这种材料，a glass 指一个杯子。判断数量前要确定当前词义。
+
+[Cambridge · nouns countable and uncountable](https://dictionary.cambridge.org/us/grammar/british-grammar/nouns-countable-and-uncountable)　·　[British Council · articles a an the](https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/articles-a-an-the)　·　[Cambridge · other others the other or another](https://dictionary.cambridge.org/grammar/british-grammar/other-others-the-other-or-another)
+
 **开源资料对照**　[双语课件 · nouns](https://github.com/Arikimizord/english-grammar-bilingual-slides/blob/862062deafccfbb0aa1a95e5c77300f31c4226c1/content/nouns.py)　·　[双语课件 · articles](https://github.com/Arikimizord/english-grammar-bilingual-slides/blob/862062deafccfbb0aa1a95e5c77300f31c4226c1/content/articles.py)
 
 ## R03
@@ -136,6 +156,16 @@ my、her 等放在名词前，mine、hers 等可单独代表整个词组。
 she 可以指 Eva 或 Sue。不能把“离得最近”当成证据。
 
 [Purdue OWL · Using Pronouns Clearly](https://owl.purdue.edu/owl/general_writing/grammar/pronouns/index.html)
+
+### 03.4　换人称与追踪所指
+
+先认发言人和句中位置，再检验候选指向。
+
+> I asked Leo. He helped me.
+
+I 和 me 指同一位说话人，形式由句法作用决定。代词相同也未必总指同一个人。
+
+[British Council · personal pronouns](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/personal-pronouns)　·　[Purdue OWL · Using Pronouns Clearly](https://owl.purdue.edu/owl/general_writing/grammar/pronouns/index.html)　·　[Cambridge · personal pronouns](https://dictionary.cambridge.org/grammar/british-grammar/personal-pronouns)
 
 **开源资料对照**　[双语课件 · pronouns](https://github.com/Arikimizord/english-grammar-bilingual-slides/blob/862062deafccfbb0aa1a95e5c77300f31c4226c1/content/pronouns.py)
 
@@ -173,6 +203,16 @@ be 有自己的形式。不能用普通动词的加 s 规则推出 is。
 
 [British Council · present simple](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-simple)
 
+### 04.4　逐个看还是整体看
+
+有 each 时，先确认主语整体表示每一个还是多个。
+
+> Each of the bags has a tag. / The bags have tags.
+
+正式书面语中，each of 加复数名词作主语，动词通常用单数。
+
+[Cambridge · each](https://dictionary.cambridge.org/grammar/british-grammar/each-)　·　[Cambridge · subject verb agreement](https://dictionary.cambridge.org/grammar/british-grammar/subject-verb-agreement)
+
 **开源资料对照**　[双语课件 · verbs](https://github.com/Arikimizord/english-grammar-bilingual-slides/blob/862062deafccfbb0aa1a95e5c77300f31c4226c1/content/verbs.py)
 
 ## R05
@@ -208,6 +248,16 @@ are waiting 合起来表达动作和进行状态。两个词不能算作两个�
 in blue 说明哪个男孩，at noon 说明何时微笑。不能仅凭短语以介词开头就分类。
 
 [Cambridge · noun phrases](https://dictionary.cambridge.org/grammar/british-grammar/noun-phrases)　·　[Cambridge · clauses](https://dictionary.cambridge.org/grammar/british-grammar/clauses)
+
+### 05.4　结构与信息
+
+问修饰语补充的是哪个对象，再用改写检验。
+
+> I saw a man with binoculars.
+
+望远镜可能属于那名男子，也可能是我使用的工具。把工具或人物特征另写出来能消除歧义。
+
+[Cambridge · adjuncts](https://dictionary.cambridge.org/grammar/british-grammar/adjuncts)　·　[Cambridge · noun phrases](https://dictionary.cambridge.org/grammar/british-grammar/noun-phrases)
 
 **开源资料对照**　[english-note · sentence](https://github.com/hzpt-inet-club/english-note/blob/62624d81c2cb236a725a97f656fd90001da1a75e/docs/guide/sentence.md)　·　[双语课件 · sentence-elements](https://github.com/Arikimizord/english-grammar-bilingual-slides/blob/862062deafccfbb0aa1a95e5c77300f31c4226c1/content/sentence-elements.py)
 
@@ -255,6 +305,16 @@ Jo 是队长。这里没有另一件叫 captain 的东西交给 Jo。
 
 [Cambridge · complements](https://dictionary.cambridge.org/grammar/british-grammar/complements)
 
+### 06.5　给人解释
+
+同一个中文句型可能需要不同的英文搭配。
+
+> Jo explained the plan to me.
+
+explain 直接接说明的内容，向谁解释用 to 引出。不要套用 show me the plan。
+
+[Cambridge · explain](https://dictionary.cambridge.org/grammar/british-grammar/explain)　·　[Cambridge · objects](https://dictionary.cambridge.org/grammar/british-grammar/objects)
+
 **开源资料对照**　[english-note · giant](https://github.com/hzpt-inet-club/english-note/blob/62624d81c2cb236a725a97f656fd90001da1a75e/docs/guide/giant.md)　·　[双语课件 · 五种句型](https://github.com/Arikimizord/english-grammar-bilingual-slides/blob/862062deafccfbb0aa1a95e5c77300f31c4226c1/build.py#L625-L698)
 
 ## R07
@@ -280,6 +340,16 @@ Jo 是队长。这里没有另一件叫 captain 的东西交给 Jo。
 短答保留 there，不能用 Yes, they are. 回答存在与否。
 
 [British Council · using there there are](https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/using-there-there-are)
+
+### 07.3　存在句的否定
+
+有物品、物品可用、物品归谁是不同结论。
+
+> There aren’t any free seats.
+
+否定的是空座位的存在。哪怕有很多座位，只要全有人坐，这句话也成立。
+
+[British Council · using there there are](https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/using-there-there-are)　·　[Cambridge · there is and there are](https://dictionary.cambridge.org/us/grammar/british-grammar/there-is-and-there-are)
 
 **开源资料对照**　[双语课件 · there-be](https://github.com/Arikimizord/english-grammar-bilingual-slides/blob/862062deafccfbb0aa1a95e5c77300f31c4226c1/content/there-be.py)
 
@@ -307,6 +377,16 @@ arrived 是规则变化，left 来自 leave。时间要看动词和上下文，�
 
 [British Council · past simple](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/past-simple)
 
+### 08.3　状态与活动
+
+时间词和动词表达的意义要一起看。
+
+> I think it works. / I am thinking about the problem.
+
+表示看法时 think 通常用一般现在时。表示思考过程时可以用进行时。
+
+[British Council · stative verbs](https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/stative-verbs)　·　[British Council · 167639](https://learnenglish.britishcouncil.org/comment/167639)　·　[Cambridge · present simple or present continuous](https://dictionary.cambridge.org/uk/grammar/british-grammar/present-simple-or-present-continuous)
+
 **开源资料对照**　[双语课件 · verbs](https://github.com/Arikimizord/english-grammar-bilingual-slides/blob/862062deafccfbb0aa1a95e5c77300f31c4226c1/content/verbs.py)
 
 ## R09
@@ -332,6 +412,16 @@ who 直接问主语时通常不加 do。问宾语时，保留原主语。
 只有后一问确定 Jo 是看人的一方。
 
 [Cambridge · questions wh questions](https://dictionary.cambridge.org/grammar/british-grammar/questions-wh-questions)
+
+### 09.3　数量与否定
+
+先找原命题，问它在哪些情形下不成立。
+
+> Not all the doors were locked. / None of the doors were locked.
+
+前句至少有一扇没锁。后句每扇都没锁。前句本身不能确定具体有几扇锁上了。
+
+[Cambridge · all](https://dictionary.cambridge.org/us/grammar/british-grammar/all)　·　[Cambridge · no none and none of](https://dictionary.cambridge.org/grammar/british-grammar/no-none-and-none-of)　·　[Cambridge · questions yes no questions](https://dictionary.cambridge.org/uk/grammar/british-grammar/questions-yes-no-questions-)
 
 **开源资料对照**　[双语课件 · questions](https://github.com/Arikimizord/english-grammar-bilingual-slides/blob/862062deafccfbb0aa1a95e5c77300f31c4226c1/content/questions.py)
 
@@ -369,6 +459,16 @@ fast 既能描述人也能修饰跑的动作。根据作用判断，不能只看
 
 [Cambridge · at on and in time](https://dictionary.cambridge.org/grammar/british-grammar/at-on-and-in-time)　·　[Cambridge · in on at place](https://dictionary.cambridge.org/grammar/british-grammar/in-on-at-place)
 
+### 10.4　限制信息
+
+用追问和后文判断焦点。
+
+> Only Mia checked the list. / Mia checked only the list.
+
+前句限制检查者，后句限制她检查的东西。only 在主要动词前时还需上下文帮助判断。
+
+[Cambridge · only](https://dictionary.cambridge.org/grammar/british-grammar/only)　·　[Cambridge · adverbs forms](https://dictionary.cambridge.org/us/grammar/british-grammar/adverbs-forms)
+
 **开源资料对照**　[english-note · adjectiveToNoun](https://github.com/hzpt-inet-club/english-note/blob/62624d81c2cb236a725a97f656fd90001da1a75e/docs/guide/adjectiveToNoun.md)　·　[english-note · adverb](https://github.com/hzpt-inet-club/english-note/blob/62624d81c2cb236a725a97f656fd90001da1a75e/docs/guide/adverb.md)　·　[english-note · preposition](https://github.com/hzpt-inet-club/english-note/blob/62624d81c2cb236a725a97f656fd90001da1a75e/docs/guide/preposition.md)　·　[双语课件 · adjectives](https://github.com/Arikimizord/english-grammar-bilingual-slides/blob/862062deafccfbb0aa1a95e5c77300f31c4226c1/content/adjectives.py)　·　[双语课件 · adverbs](https://github.com/Arikimizord/english-grammar-bilingual-slides/blob/862062deafccfbb0aa1a95e5c77300f31c4226c1/content/adverbs.py)　·　[双语课件 · prepositions](https://github.com/Arikimizord/english-grammar-bilingual-slides/blob/862062deafccfbb0aa1a95e5c77300f31c4226c1/content/prepositions.py)
 
 ## R11
@@ -394,6 +494,16 @@ fast 既能描述人也能修饰跑的动作。根据作用判断，不能只看
 but 连接两个独立分句。when I arrived 给出时间，单独作完整陈述会缺少主句。
 
 [Cambridge · sentences](https://dictionary.cambridge.org/grammar/british-grammar/sentences)　·　[Cambridge · conjunctions](https://dictionary.cambridge.org/grammar/british-grammar/conjunctions)
+
+### 11.3　主从与并列
+
+先找每个动作的主语，再看连接词连接了哪些部分。
+
+> When the bell rang, Jo stood up and left.
+
+时间从句有自己的主语。主句中的两个动作共用 Jo。
+
+[Cambridge · sentences](https://dictionary.cambridge.org/grammar/british-grammar/sentences)　·　[Cambridge · clauses](https://dictionary.cambridge.org/grammar/british-grammar/clauses)　·　[Cambridge · relative pronouns](https://dictionary.cambridge.org/us/grammar/british-grammar/relative-pronouns)
 
 **开源资料对照**　[双语课件 · sentence-types](https://github.com/Arikimizord/english-grammar-bilingual-slides/blob/862062deafccfbb0aa1a95e5c77300f31c4226c1/content/sentence-types.py)
 
@@ -440,6 +550,16 @@ but 标出两项信息的对比，常提示出乎意料。
 如果是心烦所以没打，写 I was upset, so I didn’t call. 如果打了但另有原因，写 I called, but not because I was upset.
 
 [MLA Style Center · Commas with Because](https://style.mla.org/commas-with-because/)
+
+### 12.5　让步与转折
+
+用反例验证推断是否超出了原文。
+
+> Although it rained, we played. / It rained, but we played.
+
+前者把下雨作为让步背景，后者用 but 连接两个主要分句。两句都没有说为什么坚持。
+
+[Cambridge · conjunctions contrasting](https://dictionary.cambridge.org/grammar/british-grammar/conjunctions-contrasting)　·　[Cambridge · conjunctions causes reasons results and purpose](https://dictionary.cambridge.org/grammar/british-grammar/conjunctions-causes-reasons-results-and-purpose)
 
 **开源资料对照**　[双语课件 · sentence-types](https://github.com/Arikimizord/english-grammar-bilingual-slides/blob/862062deafccfbb0aa1a95e5c77300f31c4226c1/content/sentence-types.py)
 

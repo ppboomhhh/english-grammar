@@ -2,9 +2,9 @@
 
 先读 [00 导读](lessons/00.md)，或直接从 [01 词性与成分](lessons/01.md) 开始。
 
-[订阅 RSS](https://raw.githubusercontent.com/ppboomhhh/english-grammar/main/grammar.xml)　·　[参考语法库](reference.md)　·　[入门自测](lessons/13.md)
+[学习地图](study-map.md)　·　[订阅 RSS](https://raw.githubusercontent.com/ppboomhhh/english-grammar/main/grammar.xml)　·　[参考语法库](reference.md)　·　[入门自测](lessons/13.md)
 
-第一模块分成四个单元，共 12 节课。每课从概念和日常含义讲起，再逐句分析例子。第 04、07、10、12 课末尾用同一把钥匙的故事复习。每课有 4 道练习，最后用实验室留言做 12 道自测。
+第一模块分成四个单元，共 12 节课。每课从概念和日常含义讲起，再逐句分析例子。第 04、07、10、12 课末尾用同一把钥匙的故事复习。每课有 6 道练习，最后用实验室留言做 12 道自测。
 
 ## 单元一　从单词到主语
 
