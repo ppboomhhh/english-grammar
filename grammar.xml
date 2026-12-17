@@ -3,33 +3,140 @@
   <channel>
     <title>英语语法小课</title>
     <link>https://github.com/ppboomhhh/english-grammar</link>
-    <description>英语语法小课 · 第 1–3 课学习句子结构，第 4–11 课练习长句精读。每课附练习与解析（CC BY-SA 4.0）。</description>
+    <description>第一模块 · 入门 00 为导读，01–12 为课程，13 为自测。另保留长句精读系列 8 课。请按入门编号学习。</description>
     <language>zh-CN</language>
-    <copyright>第 1–3 课：Adapted from Bilingual English Grammar Courseware by Adam Wang (CC BY-SA 4.0)。第 4–11 课：《英语语法小课》长句精读系列（CC BY-SA 4.0）。</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 19:15:54 +0800</lastBuildDate>
+    <copyright>入门 05、06、11 改编自 Adam Wang 的 Bilingual English Grammar Courseware。入门系列与长句精读系列采用 CC BY-SA 4.0，详见各课署名。</copyright>
+    <lastBuildDate>Thu, 17 Dec 2026 19:27:21 +0800</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/ppboomhhh/english-grammar/main/grammar.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>第 1 课（学习顺序 1/3）：句子成分（M11 · Sentence Elements）</title>
+      <title>第一模块 · 入门 00｜学习顺序与导读</title>
+      <link>https://github.com/ppboomhhh/english-grammar</link>
+      <guid isPermaLink="false">english-grammar-basics-start</guid>
+      <pubDate>Thu, 17 Dec 2026 19:27:21 +0800</pubDate>
+      <category>第一模块 · 入门</category>
+      <description><![CDATA[
+<p><strong>从 01 开始，学到 13 就停。</strong> 每次只读一节。读完例句，把中文遮住，说清楚“谁、做什么、何时、为什么”。原文没说的内容可以直接答“不知道”。</p>
+<p>阅读器可能按发布时间排序，请认标题里的入门编号。05、06、11 沿用原来第 1、2、3 课的订阅标识。如果阅读器仍显示旧标题，请按下方的原课号查找，记得显示已读文章。</p><h2>01–04　认词和找主语</h2><ul><li><strong>01</strong>　词性与成分｜同一个 test，怎么读出两种意思？</li><li><strong>02</strong>　名词与冠词｜a、an、the 和复数</li><li><strong>03</strong>　代词与指代｜谁把谁的笔记给了谁？</li><li><strong>04</strong>　主谓一致｜什么时候用 is，什么时候用 works？</li></ul><h2>05–07　看懂句子结构</h2><ul><li><strong>05</strong>　句子成分｜找到主语、谓语和修饰语（原第 1 课）</li><li><strong>06</strong>　五种基本句型｜动词后面跟什么？（原第 2 课）</li><li><strong>07</strong>　There be｜桌上有什么，谁有什么？</li></ul><h2>08–10　时间、否定与修饰</h2><ul><li><strong>08</strong>　时间线索｜平时做、正在做、昨天做了</li><li><strong>09</strong>　否定与提问｜does、did 后面怎么写？</li><li><strong>10</strong>　形容词、副词和介词｜谁安静，谁轻轻关门？</li></ul><h2>11–13　判断关系与自测</h2><ul><li><strong>11</strong>　句子的种类｜简单句、并列句与复合句（原第 3 课）</li><li><strong>12</strong>　连接词｜先后、原因、结果和转折</li><li><strong>13</strong>　入门自测｜读懂一则实验室留言</li></ul><h2>先试一句</h2><p>I closed the window after the rain stopped.</p>
+<p>关窗和雨停，哪件事在前？这句话说明了关窗的原因吗？</p><hr/>
+<p><strong>核对</strong>　雨先停，随后关窗。after 交代时间，关窗的原因还不知道。答反了可以在学完 12 后再试。</p>
+<p>如果旧版第 3 课还显示 He took out his phone, ___ a photo.，请按修订后的 <em>He took out his phone and took a photo.</em> 学习。两个过去的动作由 and 连接。</p>
+<p>原第 4–11 课为独立的长句精读系列，本阶段可以暂时跳过。</p><hr/><p>《英语语法小课》第一模块 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>。外部资料按原站许可使用。</p>
+]]></description>
+    </item>
+    <item>
+      <title>第一模块 · 入门 01｜词性与成分｜同一个 test，怎么读出两种意思？</title>
+      <link>https://dictionary.cambridge.org/us/grammar/british-grammar/word-classes-and-phrase-</link>
+      <guid isPermaLink="false">english-grammar-basics-word-classes</guid>
+      <pubDate>Thu, 17 Dec 2026 19:14:21 +0800</pubDate>
+      <category>第一模块 · 入门</category>
+      <description><![CDATA[
+<p><strong>学完能做到</strong>　同一个单词换了位置，能判断它这一次在句中做什么。</p>
+
+<blockquote><p>We <strong>test</strong> the water. 我们检测水质。<br/>The <strong>test</strong> takes ten minutes. 这项检测要花十分钟。</p></blockquote>
+<p>第一句问“我们做什么”，test 表示动作，是动词。第二句问“什么要花十分钟”，the test 指一项检测，其中的 test 是名词。</p>
+<h2>先查词性，再看它在句中做什么</h2>
+<p><strong>The students</strong> check <strong>the samples</strong>. 学生们检查样品。students 和 samples 都是名词。前一组词作主语，告诉我们谁在检查。后一组作宾语，告诉我们检查什么。</p>
+<p>把主语换成 They，词性变成了代词，主语的作用没变。词性回答“这是什么词”，成分回答“这个词或词组在句中做什么”。</p>
+<h2>读长一点的句子</h2>
+<p>They carefully check two small bottles in the lab. 他们在实验室仔细检查两个小瓶子。</p>
+<ul><li>先读 <strong>They check bottles</strong>，找出谁做什么。</li><li>two 表数量，small 是形容词，说明瓶子大小。carefully 是副词，说明怎么检查。</li><li>in 是介词，in the lab 交代地点。the 是冠词，提示这里说的是双方知道的实验室。</li></ul>
+<h2>先独立做题</h2><ol><li>We plan the trip. / The plan is ready. 两个 plan 分别是什么词？</li><li>The teacher checks the list. 哪个词组作主语？哪个词组作宾语？</li><li>The new fan runs quietly. 哪个词说明风扇新？哪个词说明运转声音小？</li></ol>
+<hr/><h2>答案与解析</h2><ol><li>前者是动词“计划”，后者是名词“计划、方案”。</li><li>主语是 the teacher，宾语是 the list。两个词组的中心词都是名词。</li><li>new 修饰 fan，quietly 修饰 runs。句子主干是 The fan runs.</li></ol>
+<p>备课参考　<a href="https://github.com/hzpt-inet-club/english-note/blob/62624d81c2cb236a725a97f656fd90001da1a75e/docs/guide/grammar.md">english-note · 从词性开始</a></p>
+<p>下一节　第一模块 · 入门 02｜名词与冠词｜a、an、the 和复数</p>
+<p><a href="https://dictionary.cambridge.org/us/grammar/british-grammar/word-classes-and-phrase-">延伸阅读 · Cambridge</a></p><hr/><p>《英语语法小课》第一模块 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>。外部资料按原站许可使用。</p>
+]]></description>
+    </item>
+    <item>
+      <title>第一模块 · 入门 02｜名词与冠词｜a、an、the 和复数</title>
+      <link>https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/nouns-countable-uncountable</link>
+      <guid isPermaLink="false">english-grammar-basics-noun-phrases</guid>
+      <pubDate>Thu, 17 Dec 2026 19:15:21 +0800</pubDate>
+      <category>第一模块 · 入门</category>
+      <description><![CDATA[
+<p><strong>学完能做到</strong>　用冠词和数量判断是新提到的东西、已经知道的东西，还是一类事物。</p>
+
+<blockquote><p>I found <strong>a key</strong>. <strong>The key</strong> was under my chair.<br/>我找到了一把钥匙。那把钥匙就在我椅子下面。</p></blockquote>
+<p>第一句引入一把钥匙，第二句说的还是它。双方都知道是哪一个时，第一次提到也可以用 the，例如进门后说 <em>Please close the door.</em></p>
+<h2>先判断能不能一个一个数</h2>
+<ul><li>能数的单数普通名词通常需要限定词。可以说 a bottle、the bottle、my bottle。复数说 two bottles，box 变 boxes，city 变 cities。</li><li>泛指一类事物时，复数名词前可以不用冠词。<em>Bottles can break.</em> 瓶子可能会碎。</li><li>water、information 通常不可数。可说 some water、two bottles of water、a piece of information。数的是瓶或条，water 和 information 不加 s。</li></ul>
+<p><strong>a 还是 an？</strong> 听紧接着的发音。an hour 的 h 不发音，a university 的开头是辅音 /j/。有形容词时看形容词，如 an empty box。</p>
+<h2>先独立做题</h2><ol><li>I bought ___ notebook. ___ notebook is blue. 先引入，再指回它。</li><li>___ old book 和 ___ useful book 分别用什么？</li><li>“三杯水”写 three cup of waters 对吗？</li></ol>
+<hr/><h2>答案与解析</h2><ol><li>a，The。第二句仍在说同一本笔记本。</li><li>an old book，a useful book。useful 以 /j/ 起头。</li><li>写 three cups of water。可数的是 cup，三杯要用复数 cups。</li></ol>
+
+<p>下一节　第一模块 · 入门 03｜代词与指代｜谁把谁的笔记给了谁？</p>
+<p><a href="https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/nouns-countable-uncountable">延伸阅读 · British Council</a></p><hr/><p>《英语语法小课》第一模块 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>。外部资料按原站许可使用。</p>
+]]></description>
+    </item>
+    <item>
+      <title>第一模块 · 入门 03｜代词与指代｜谁把谁的笔记给了谁？</title>
+      <link>https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/personal-pronouns</link>
+      <guid isPermaLink="false">english-grammar-basics-pronouns</guid>
+      <pubDate>Thu, 17 Dec 2026 19:16:21 +0800</pubDate>
+      <category>第一模块 · 入门</category>
+      <description><![CDATA[
+<p><strong>学完能做到</strong>　沿着代词找到人物，分清谁在做事、谁接收、东西属于谁。</p>
+
+<blockquote><p>Mia gave Ben her notes. He thanked her.<br/>米娅把自己的笔记给了本。本向米娅道谢。</p></blockquote>
+<p>先圈出动作 gave 和 thanked。第一句里 her 放在 notes 前，说明笔记归谁。第二句里 her 跟在 thanked 后面，回答“感谢谁”。这里按通常语境把两个 her 都理解为米娅。</p>
+<h2>用同一组人物换位置</h2>
+<ul><li><strong>She</strong> called <strong>him</strong>. 她给他打电话。</li><li><strong>He</strong> called <strong>her</strong>. 他给她打电话。</li><li>This is <strong>her notebook</strong>. The blue one is <strong>mine</strong>. 这是她的笔记本。蓝色那本是我的。mine 相当于 my notebook。</li></ul>
+<p>按“做主语 / 作宾语或放在介词后 / 放在名词前表示所属”读三遍。</p>
+<p>I / me / my　·　we / us / our<br/>you / you / your　·　they / them / their<br/>he / him / his　·　she / her / her　·　it / it / its</p>
+<p><strong>指代不明时保留疑问。</strong> Mia told Lily that she was late. 两人都可能是 she。若要明确莉莉迟到，可以写 Mia told Lily, “You’re late.”</p>
+<h2>先独立做题</h2><ol><li>The teacher gave ___ a map.（we / us）</li><li>I put the keys in the drawer. Please leave ___ there.（it / them）</li><li>This is ___ bag. That one is ___.（my / mine）</li></ol>
+<hr/><h2>答案与解析</h2><ol><li>us。老师把地图给我们，接收者用宾格。</li><li>them 指复数 keys。there 指抽屉里。</li><li>my bag 后有名词，mine 本身就表示“我的包”。</li></ol>
+
+<p>下一节　第一模块 · 入门 04｜主谓一致｜什么时候用 is，什么时候用 works？</p>
+<p><a href="https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/personal-pronouns">延伸阅读 · British Council</a></p><hr/><p>《英语语法小课》第一模块 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>。外部资料按原站许可使用。</p>
+]]></description>
+    </item>
+    <item>
+      <title>第一模块 · 入门 04｜主谓一致｜什么时候用 is，什么时候用 works？</title>
+      <link>https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-simple</link>
+      <guid isPermaLink="false">english-grammar-basics-agreement</guid>
+      <pubDate>Thu, 17 Dec 2026 19:17:21 +0800</pubDate>
+      <category>第一模块 · 入门</category>
+      <description><![CDATA[
+<p><strong>学完能做到</strong>　找到主语的中心词，再选一般现在时的动词形式。</p>
+
+<blockquote><p>The machine <strong>is</strong> quiet. 机器很安静。<br/>The machine <strong>works</strong> well. 机器运转良好。</p></blockquote>
+<p>quiet 是形容词，需要 is 把它和主语连起来。works 自己就能说明机器运转。表达“机器运转良好”时写 <em>It works well.</em>，不要写 <em>It is works well.</em></p>
+<h2>把主语换掉，读一遍</h2>
+<ul><li>I <strong>am</strong> ready. I <strong>work</strong> here.</li><li>You / We / They <strong>are</strong> ready. You / We / They <strong>work</strong> here.</li><li>He / She <strong>is</strong> ready. He / She <strong>works</strong> here.</li></ul>
+<p>一般现在时肯定句中，he、she、it 或单数人名等作主语，普通动词通常加 s。watch 变 watches，study 变 studies，have 变 has。</p>
+<h2>离动词最近的名词会误导你</h2>
+<p>The <strong>box</strong> of gloves <strong>is</strong> heavy. 那盒手套很重。先遮住 of gloves，看到 The box is heavy，再把手套补回去。</p>
+<h2>先独立做题</h2><ol><li>The labels on the box ___ wet.（is / are）</li><li>My sister ___ English every day.（study / studies）</li><li>改错并说明原因。They are work here.</li></ol>
+<hr/><h2>答案与解析</h2><ol><li>are。湿的是 labels，on the box 只说明标签在哪儿。</li><li>studies。my sister 是第三人称单数，辅音字母加 y 结尾的 study 变 studies。</li><li>They work here. 表达平时在这里工作，用 work。若表达“他们在这里”，则用 They are here.</li></ol>
+
+<p>下一节　第一模块 · 入门 05｜句子成分｜找到主语、谓语和修饰语</p>
+<p><a href="https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-simple">延伸阅读 · British Council</a></p><hr/><p>《英语语法小课》第一模块 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>。外部资料按原站许可使用。</p>
+]]></description>
+    </item>
+    <item>
+      <title>第一模块 · 入门 05｜句子成分｜找到主语、谓语和修饰语（原第 1 课）</title>
       <link>https://github.com/Arikimizord/english-grammar-bilingual-slides/blob/main/content/sentence-elements.py</link>
       <guid isPermaLink="false">english-grammar-arikimizord-m11-sentence-elements</guid>
       <pubDate>Thu, 17 Dec 2026 15:01:00 +0800</pubDate>
+      <category>第一模块 · 入门</category>
       <description><![CDATA[
 <p><strong>学习目标：</strong>先抓住句子的主语与谓语主干，区分动词后的宾语与表语，并识别挂在骨架上的定语和状语修饰成分。</p>
 <hr/>
 <h2>1. 先抓骨架：主语 + 谓语（Subject &amp; Predicate · 主语与谓语）</h2>
-<p><em>subject = 谁 / 什么 predicate = 动词</em></p>
+<p><em>Subject 指主语。先找谓语中的动词，再看它后面跟着什么。</em></p>
 <h3>主语 Subject（「谁 / 什么」）</h3>
 <ul>
 <li><strong>Swimming</strong> keeps me fit.<br/>说明：主语可以是名词、代词、doing 或从句</li>
 <li><strong>That he lied</strong> surprised nobody.<br/>说明：一个从句也能当主语</li>
 </ul>
 <p><strong>【随堂练】</strong>___ makes me sleepy.（Read / Reading）<br/><strong>【答案与解析】</strong>✔ <em>Reading</em> — 作主语用动名词；动词原形 Read 不能直接当主语。</p>
-<h3>谓语 Predicate（动词，跟主语的人称和数）</h3>
+<h3>谓语动词（注意主语的人称和数）</h3>
 <ul>
-<li>My roommate <strong>watches</strong> videos after class.<br/>说明：三单主语 → 动词加 -s</li>
+<li>My roommate <strong>watches</strong> videos after class.<br/>说明：一般现在时肯定句中，第三人称单数主语后的普通动词通常加 -s 或 -es</li>
 </ul>
-<blockquote><p><strong>常见错误 · Common Mistake：</strong>✘ <em>I am study English.</em> → ✔ <em>I study English.</em> / <em>I am studying English.</em>（一句只有一个谓语）</p></blockquote>
-<p><strong>【随堂练】</strong>He opened the door ___ looked out.（and / but）<br/><strong>【答案与解析】</strong>✔ <em>and</em> — 两个动作要么用连词，要么改非谓语，不能裸放两个谓语。</p>
+<blockquote><p><strong>常见错误 · Common Mistake：</strong>✘ <em>I am study English.</em> → ✔ <em>I study English.</em> / <em>I am studying English.</em>（表示正在学习用 am studying，表示习惯用 study）</p></blockquote>
+<p><strong>【随堂练】</strong>He opened the door ___ looked out.（and / but）<br/><strong>【答案与解析】</strong>✔ <em>and</em> — 两个动作顺接，共用主语 He，这里用 and 最自然。</p>
 <h2>2. 动词后面跟什么（Object &amp; Predicative · 宾语与表语）</h2>
 <p><em>object 宾语 predicative 表语</em></p>
 <h3>宾语 Object（动作的承受者）</h3>
@@ -53,7 +160,7 @@
 <li>She found a <strong>part-time</strong> job.<br/>说明：形容词放名词前</li>
 <li>Do you know the girl <strong>in red</strong>?<br/>说明：介词短语 / 从句放名词后</li>
 </ul>
-<blockquote><p><strong>常见错误 · Common Mistake：</strong>✘ <em>a student smart</em> → ✔ <em>a smart student</em>（单个形容词要放名词前）</p></blockquote>
+<blockquote><p><strong>常见错误 · Common Mistake：</strong>✘ <em>a student smart</em> → ✔ <em>a smart student</em>（这里的 smart 放在 student 前。修饰 something 时则放在后面，如 something new）</p></blockquote>
 <p><strong>【随堂练】</strong>The man ___ is my coach.（in a cap / cap）<br/><strong>【答案与解析】</strong>✔ <em>in a cap</em> — 介词短语后置修饰 the man：「戴帽子的那位」。</p>
 <h3>状语 Adverbial（修饰动词 / 形容词 / 整句）</h3>
 <ul>
@@ -64,12 +171,12 @@
 <p><strong>【随堂练】</strong>She answers questions ___.（quick / quickly）<br/><strong>【答案与解析】</strong>✔ <em>quickly</em> — 修饰动词 answers，作方式状语用副词。</p>
 <h2>4. 练一练：判断句子成分（Quick Practice · 认成分）</h2>
 <p><em>identify the element</em></p>
-<h3>划线提问 · 主语 / 谓语 / 宾语 / 表语 / 定语 / 状语</h3>
+<h3>判断斜体部分的作用 · 主语 / 谓语 / 宾语 / 表语 / 定语 / 状语</h3>
 <p><strong>题目：</strong></p><ol>
-<li><em>I</em> put the keys on the table. → 划线是 ______</li>
-<li>The noodles taste <em>spicy</em>. → 划线是 ______</li>
-<li>The boy <em>under the tree</em> is my classmate. → 划线是 ______</li>
-<li>My grandma waters the plants <em>every evening</em>. → 划线是 ______</li>
+<li><em>I</em> put the keys on the table. → 斜体部分是 ______</li>
+<li>The noodles taste <em>spicy</em>. → 斜体部分是 ______</li>
+<li>The boy <em>under the tree</em> is my classmate. → 斜体部分是 ______</li>
+<li>My grandma waters the plants <em>every evening</em>. → 斜体部分是 ______</li>
 </ol>
 <p><strong>参考答案与解析：</strong></p><ol>
 <li>✔ <em>主语 S</em> — 动作的发出者：谁放的钥匙。</li>
@@ -79,18 +186,20 @@
 </ol>
 <blockquote><p><strong>判定口诀 · Shortcut：</strong>主干先抓 <em>主谓</em>，修饰再挂两边：挂名词的是 <em>定语</em>，挂动词或整句的是 <em>状语</em>。</p></blockquote>
 <hr/>
-<p><strong>来源与许可声明：</strong><br/>原课程：《高校英语语法双语课件 · Bilingual English Grammar Courseware》（Part Ⅱ 句法篇 · M11 句子成分（Sentence Elements））<br/>原作者：Adam Wang（英语教师，arikimizord@163.com）<br/>原仓库：<a href="https://github.com/Arikimizord/english-grammar-bilingual-slides">https://github.com/Arikimizord/english-grammar-bilingual-slides</a><br/>原课链接：<a href="https://github.com/Arikimizord/english-grammar-bilingual-slides/blob/main/content/sentence-elements.py">https://github.com/Arikimizord/english-grammar-bilingual-slides/blob/main/content/sentence-elements.py</a><br/>许可协议：原教学内容与例句采用 <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0（署名-相同方式共享 4.0 国际）</a> 发布，本改编 RSS 条目同样以 CC BY-SA 4.0 许可共享。<br/>修改说明：从原仓库教学内容源码提取完整内容并转换为适配 RSS 阅读器的 HTML 排版，仅在开头新增一句中文学习目标并将练习题与参考答案分层排版；原讲解、例句、常见错误与练习解析均保留自原课程，未使用原仓库 AGPL-3.0 演示模板。</p>
+<p><strong>来源与许可声明：</strong><br/>原课程：《高校英语语法双语课件 · Bilingual English Grammar Courseware》（Part Ⅱ 句法篇 · M11 句子成分（Sentence Elements））<br/>原作者：Adam Wang（英语教师，arikimizord@163.com）<br/>原仓库：<a href="https://github.com/Arikimizord/english-grammar-bilingual-slides">https://github.com/Arikimizord/english-grammar-bilingual-slides</a><br/>原课链接：<a href="https://github.com/Arikimizord/english-grammar-bilingual-slides/blob/main/content/sentence-elements.py">https://github.com/Arikimizord/english-grammar-bilingual-slides/blob/main/content/sentence-elements.py</a><br/>许可协议：原教学内容与例句采用 <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0（署名-相同方式共享 4.0 国际）</a> 发布，本改编 RSS 条目同样以 CC BY-SA 4.0 许可共享。<br/>修改说明：本课根据原课程改编，调整了入门顺序、例句及练习解析，并保留原作者署名与许可。</p>
+<p>下一节　第一模块 · 入门 06｜五种基本句型｜动词后面跟什么？</p>
 ]]></description>
     </item>
     <item>
-      <title>第 2 课（学习顺序 2/3）：五种基本句型（M12 · Five Basic Patterns）</title>
+      <title>第一模块 · 入门 06｜五种基本句型｜动词后面跟什么？（原第 2 课）</title>
       <link>https://github.com/Arikimizord/english-grammar-bilingual-slides/blob/main/build.py#L625-L698</link>
       <guid isPermaLink="false">english-grammar-arikimizord-m12-five-basic-patterns</guid>
       <pubDate>Thu, 17 Dec 2026 15:02:00 +0800</pubDate>
+      <category>第一模块 · 入门</category>
       <description><![CDATA[
 <p><strong>学习目标：</strong>掌握英语五种基本句型骨架（SV / SVC / SVO / SVOO / SVOC），学会从长句中快速剥离出核心主干。</p>
 <hr/>
-<h2>1. 长句都由这 5 种骨架长出（Five Basic Patterns · 五种基本句型）</h2>
+<h2>1. 先学会辨认五种常见结构（Five Basic Patterns · 五种基本句型）</h2>
 <p><em>S 主语 · V 谓语 · O 宾语 · C 补语</em></p>
 <h3>1 · 主谓（SV）</h3>
 <ul>
@@ -113,12 +222,12 @@
 <li><strong>We</strong> <strong>call</strong> <strong>him</strong> <strong>Tom</strong>.<br/>说明：宾语 + 补充宾语的补语</li>
 </ul>
 <h2>2. 最重要的两种骨架（SVC 主系表 · SVO 主谓宾）</h2>
-<p><em>be / look / feel … 及物动词</em></p>
+<p><em>be、look、feel 可作系动词。及物动词如 like、eat 可以直接接宾语。</em></p>
 <h3>主系表 SVC（「是 / 变得 / 显得」）</h3>
 <ul>
 <li><strong>The sky</strong> <strong>looks</strong> <strong>blue</strong>.<br/>说明：系动词常见：be, look, feel, taste, seem, become</li>
 </ul>
-<blockquote><p><strong>常见错误 · Common Mistake：</strong>系动词后要形容词，不是副词：✘ <em>The sky looks beautifully-ly.</em> → ✔ <em>The sky looks blue.</em></p></blockquote>
+<blockquote><p><strong>常见错误 · Common Mistake：</strong>这里用形容词描述天空的样子：✘ <em>The sky looks beautifully.</em> → ✔ <em>The sky looks beautiful.</em></p></blockquote>
 <p><strong>【随堂练】</strong>The soup tastes <em>___</em>.（well / good）<br/><strong>【答案与解析】</strong>✔ <em>good</em> — taste 是系动词，后面接形容词作表语；well 一般修饰动作。</p>
 <h3>主谓宾 SVO（动作 + 宾语）</h3>
 <ul>
@@ -151,43 +260,138 @@
 <p><strong>参考答案与解析：</strong></p><ol>
 <li>✔ <em>SVOO</em> — 双宾：my mother（给人）+ a coat（给物）。</li>
 <li>✔ <em>SVC</em> — looks 是系动词，tired 是表语（说明 He 的状态）。</li>
-<li>✔ <em>SVOC</em> — the captain 补充说明 him：we made him [to be] the captain。</li>
+<li>✔ <em>SVOC</em> — the captain 补充说明 him：him 和 the captain 指同一个人。</li>
 <li>✔ <em>SV</em> — 主语 + 不及物动词，最短但完整的句子。</li>
 </ol>
-<blockquote><p><strong>记得 · Remember：</strong>先找 <em>S + V</em>，再看后面跟着 <em>O / C / OO / OC</em> —— 骨架就出来了，长句只是它的加长版。</p></blockquote>
+<blockquote><p><strong>记得 · Remember：</strong>先找 <em>S + V</em>，再看后面跟着 <em>O / C / OO / OC</em> —— 骨架就出来了，再看是否还有其他分句。</p></blockquote>
 <hr/>
-<p><strong>来源与许可声明：</strong><br/>原课程：《高校英语语法双语课件 · Bilingual English Grammar Courseware》（Part Ⅱ 句法篇 · M12 五种基本句型（Five Basic Patterns））<br/>原作者：Adam Wang（英语教师，arikimizord@163.com）<br/>原仓库：<a href="https://github.com/Arikimizord/english-grammar-bilingual-slides">https://github.com/Arikimizord/english-grammar-bilingual-slides</a><br/>原课链接：<a href="https://github.com/Arikimizord/english-grammar-bilingual-slides/blob/main/build.py#L625-L698">https://github.com/Arikimizord/english-grammar-bilingual-slides/blob/main/build.py#L625-L698</a><br/>许可协议：原教学内容与例句采用 <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0（署名-相同方式共享 4.0 国际）</a> 发布，本改编 RSS 条目同样以 CC BY-SA 4.0 许可共享。<br/>修改说明：从原仓库教学内容源码提取完整内容并转换为适配 RSS 阅读器的 HTML 排版，仅在开头新增一句中文学习目标并将练习题与参考答案分层排版；原讲解、例句、常见错误与练习解析均保留自原课程，未使用原仓库 AGPL-3.0 演示模板。</p>
+<p><strong>来源与许可声明：</strong><br/>原课程：《高校英语语法双语课件 · Bilingual English Grammar Courseware》（Part Ⅱ 句法篇 · M12 五种基本句型（Five Basic Patterns））<br/>原作者：Adam Wang（英语教师，arikimizord@163.com）<br/>原仓库：<a href="https://github.com/Arikimizord/english-grammar-bilingual-slides">https://github.com/Arikimizord/english-grammar-bilingual-slides</a><br/>原课链接：<a href="https://github.com/Arikimizord/english-grammar-bilingual-slides/blob/main/build.py#L625-L698">https://github.com/Arikimizord/english-grammar-bilingual-slides/blob/main/build.py#L625-L698</a><br/>许可协议：原教学内容与例句采用 <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0（署名-相同方式共享 4.0 国际）</a> 发布，本改编 RSS 条目同样以 CC BY-SA 4.0 许可共享。<br/>修改说明：本课根据原课程改编，调整了入门顺序、例句及练习解析，并保留原作者署名与许可。</p>
+<p>下一节　第一模块 · 入门 07｜There be｜桌上有什么，谁有什么？</p>
 ]]></description>
     </item>
     <item>
-      <title>第 3 课（学习顺序 3/3）：句子的种类：简单句 · 并列句 · 复合句（M14 · Simple · Compound · Complex）</title>
+      <title>第一模块 · 入门 07｜There be｜桌上有什么，谁有什么？</title>
+      <link>https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/using-there-there-are</link>
+      <guid isPermaLink="false">english-grammar-basics-there-be</guid>
+      <pubDate>Thu, 17 Dec 2026 19:20:21 +0800</pubDate>
+      <category>第一模块 · 入门</category>
+      <description><![CDATA[
+<p><strong>学完能做到</strong>　表达某处有东西、某人拥有东西，并能询问数量。</p>
+
+<blockquote><p><strong>There is a key</strong> on the desk. 桌上有一把钥匙。<br/><strong>The key is</strong> on the desk. 那把钥匙在桌上。<br/><strong>I have a key.</strong> 我有一把钥匙。</p></blockquote>
+<p>第一句话把钥匙介绍给听者，第二句直接回答“那把钥匙在哪儿”，第三句说明谁带着或拥有钥匙。中文都可能用到“有”，英文选句型时先想自己要回答哪个问题。</p>
+<h2>单数、复数与不可数</h2>
+<ul><li>There <strong>is</strong> a bottle in the bag. 包里有一个瓶子。</li><li>There <strong>are</strong> two bottles in the bag. 包里有两个瓶子。</li><li>There <strong>is</strong> some water in the bag. 包里有些水。water 在这里不可数。</li></ul>
+<p>一般疑问句把 is 或 are 移到开头。<em>Are there any clean cups?</em> 有干净的杯子吗？可以回答 <em>Yes, there are.</em> 或 <em>No, there aren’t.</em></p>
+<p>问数量用 <em>How many cups are there?</em> 注意句首 there 在 there be 中用来引出事物，本身不表示“那里”。</p>
+<h2>先独立做题</h2><ol><li>There ___ two seats near the door.</li><li>“她有一张票。”用 she 开头怎么说？</li><li>把 There is a bus at six. 改成一般疑问句，再作否定回答。</li></ol>
+<hr/><h2>答案与解析</h2><ol><li>are。two seats 是复数。</li><li>She has a ticket. 强调持票人，she 后用 has。</li><li>Is there a bus at six? No, there isn’t. 将 is 移到 there 前。</li></ol>
+
+<p>下一节　第一模块 · 入门 08｜时间线索｜平时做、正在做、昨天做了</p>
+<p><a href="https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/using-there-there-are">延伸阅读 · British Council</a></p><hr/><p>《英语语法小课》第一模块 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>。外部资料按原站许可使用。</p>
+]]></description>
+    </item>
+    <item>
+      <title>第一模块 · 入门 08｜时间线索｜平时做、正在做、昨天做了</title>
+      <link>https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/past-simple</link>
+      <guid isPermaLink="false">english-grammar-basics-time-basics</guid>
+      <pubDate>Thu, 17 Dec 2026 19:21:21 +0800</pubDate>
+      <category>第一模块 · 入门</category>
+      <description><![CDATA[
+<p><strong>学完能做到</strong>　用动词形式和时间词区分日常习惯、眼前动作和过去事件。</p>
+
+<h2>三次去实验室</h2>
+<ul><li>Ray <strong>checks</strong> the labels every morning. 雷每天早上检查标签。说的是习惯。</li><li>Ray <strong>is checking</strong> the labels now. 雷现在正在检查标签。is 和 checking 合在一起表示进行中的动作。</li><li>Ray <strong>checked</strong> the labels yesterday. 雷昨天检查了标签。事情发生在过去。</li></ul>
+<p>把时间词暂时盖住。只看 checks、is checking、checked，还能说出三句的区别吗？读到 <em>She is ready now.</em> 时，ready 是形容词，now 也可以和表示当前状态的句子一起用。</p>
+<h2>不规则变化先记几组</h2>
+<p>过去说“是、在”时，I / he / she / it 用 was，you / we / they 用 were。普通动词有规则变化，如 open → opened，也有不规则变化，如 go → went、see → saw、take → took、leave → left。</p>
+<blockquote><p>Yesterday I left the lab at five. Jo arrived at six.</p></blockquote>
+<p>我五点离开，乔六点到。先发生的事是我离开。句子没有说明乔为什么六点才到。</p>
+<h2>先独立做题</h2><ol><li>We ___ in the library yesterday.（are / were）</li><li>Look! The bus ___ now.（leaves / is leaving）</li><li>I go to class at eight. 把它改成“昨天我八点去上课了”。</li></ol>
+<hr/><h2>答案与解析</h2><ol><li>were。主语是 we，时间在昨天。</li><li>is leaving。此处让人看眼前正在驶离的车。</li><li>I went to class at eight yesterday. go 的过去式是 went。</li></ol>
+
+<p>下一节　第一模块 · 入门 09｜否定与提问｜does、did 后面怎么写？</p>
+<p><a href="https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/past-simple">延伸阅读 · British Council</a></p><hr/><p>《英语语法小课》第一模块 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>。外部资料按原站许可使用。</p>
+]]></description>
+    </item>
+    <item>
+      <title>第一模块 · 入门 09｜否定与提问｜does、did 后面怎么写？</title>
+      <link>https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/questions-negatives</link>
+      <guid isPermaLink="false">english-grammar-basics-questions-negatives</guid>
+      <pubDate>Thu, 17 Dec 2026 19:22:21 +0800</pubDate>
+      <category>第一模块 · 入门</category>
+      <description><![CDATA[
+<p><strong>学完能做到</strong>　把同一句陈述改成否定句和疑问句，保留原来的时间。</p>
+
+<h2>先找有没有可以直接移动的词</h2>
+<p><strong>She is ready.</strong> 她准备好了。<br/>She <strong>isn’t</strong> ready. 她没准备好。<br/><strong>Is</strong> she ready? 她准备好了吗？</p>
+<p>遇到 is working 也可以移动 is。<em>Is she working?</em> 若有 can，就用 <em>She can’t swim.</em> 和 <em>Can she swim?</em></p>
+<h2>普通动词常请 do、does、did 来帮忙</h2>
+<ul><li>They work here. → They <strong>don’t work</strong> here. → <strong>Do</strong> they work here?</li><li>She works here. → She <strong>doesn’t work</strong> here. → <strong>Does</strong> she work here?</li><li>She left early. → She <strong>didn’t leave</strong> early. → <strong>Did</strong> she leave early?</li></ul>
+<p>does 已经表示第三人称单数，did 已经表示过去。后面的动词都用原形。<em>She didn’t leave early.</em> 只说她没早走，不能推出她一整天都没走。</p>
+<h2>想知道哪一部分，就问哪一部分</h2>
+<p><em>When did she leave?</em> 问时间。<em>Why did she leave?</em> 问原因。直接问“谁走了”时，who 本身作主语，通常说 <em>Who left?</em></p>
+<h2>先独立做题</h2><ol><li>改成否定句。They were late.</li><li>改成疑问句。Mia checks the list.</li><li>改错。Why did he went home?</li></ol>
+<hr/><h2>答案与解析</h2><ol><li>They weren’t late. 在 were 后加 not，可缩写为 weren’t。</li><li>Does Mia check the list? 用 does，checks 还原为 check。</li><li>Why did he go home? did 表示过去，went 还原为 go。</li></ol>
+
+<p>下一节　第一模块 · 入门 10｜形容词、副词和介词｜谁安静，谁轻轻关门？</p>
+<p><a href="https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/questions-negatives">延伸阅读 · British Council</a></p><hr/><p>《英语语法小课》第一模块 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>。外部资料按原站许可使用。</p>
+]]></description>
+    </item>
+    <item>
+      <title>第一模块 · 入门 10｜形容词、副词和介词｜谁安静，谁轻轻关门？</title>
+      <link>https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/adverbials-manner</link>
+      <guid isPermaLink="false">english-grammar-basics-modifiers-basics</guid>
+      <pubDate>Thu, 17 Dec 2026 19:23:21 +0800</pubDate>
+      <category>第一模块 · 入门</category>
+      <description><![CDATA[
+<p><strong>学完能做到</strong>　用“什么样、怎么做、在哪里、什么时候”辨认修饰信息。</p>
+
+<blockquote><p>The <strong>quiet</strong> student closed the door <strong>quietly</strong>.<br/>那个安静的学生轻轻关上了门。</p></blockquote>
+<p>quiet 描写人，作形容词。quietly 说明关门的方式，作副词。把两处修饰语遮住，主干仍然是 The student closed the door.</p>
+<h2>同一个 look，后面该选什么词？</h2>
+<ul><li>Lin looks <strong>careful</strong>. 林看起来很谨慎。careful 描述林这个人。</li><li>Lin looks <strong>carefully</strong> at the label. 林仔细看标签。carefully 说明看的方式。</li></ul>
+<p>不要光看词尾。<em>a fast train</em> 中 fast 描述火车，<em>The train moves fast.</em> 中 fast 说明行驶速度。</p>
+<h2>给句子加地点和时间</h2>
+<p><strong>The student in red</strong> reads <strong>in the library</strong> <strong>at nine</strong>. 穿红衣服的学生九点在图书馆读书。in red 回答“哪个学生”，in the library 回答“在哪里读”。</p>
+<p>说时间时，常见搭配有 at nine（九点）、on Monday（星期一）、in June（六月）。先把整个介词短语一起读，再判断它说明什么。</p>
+<h2>先独立做题</h2><ol><li>The soup smells ___.（good / well）</li><li>The woman by the window spoke slowly. 哪部分说明是哪位女士？哪部分说明语速？</li><li>We meet ___ Monday ___ eight.</li></ol>
+<hr/><h2>答案与解析</h2><ol><li>good。这里的 smells 表示“闻起来”，描述汤的状态。</li><li>by the window 指明是哪位女士，slowly 说明说话慢。</li><li>on Monday at eight。具体星期用 on，钟点用 at。</li></ol>
+<p>备课参考　<a href="https://github.com/hzpt-inet-club/english-note/blob/62624d81c2cb236a725a97f656fd90001da1a75e/docs/guide/adverb.md">english-note · 副词</a>、<a href="https://github.com/hzpt-inet-club/english-note/blob/62624d81c2cb236a725a97f656fd90001da1a75e/docs/guide/preposition.md">地点介词</a></p>
+<p>下一节　第一模块 · 入门 11｜句子的种类｜简单句、并列句与复合句</p>
+<p><a href="https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/adverbials-manner">延伸阅读 · British Council</a></p><hr/><p>《英语语法小课》第一模块 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>。外部资料按原站许可使用。</p>
+]]></description>
+    </item>
+    <item>
+      <title>第一模块 · 入门 11｜句子的种类｜简单句、并列句与复合句（原第 3 课）</title>
       <link>https://github.com/Arikimizord/english-grammar-bilingual-slides/blob/main/content/sentence-types.py</link>
       <guid isPermaLink="false">english-grammar-arikimizord-m14-sentence-types</guid>
       <pubDate>Thu, 17 Dec 2026 15:03:00 +0800</pubDate>
+      <category>第一模块 · 入门</category>
       <description><![CDATA[
 <p><strong>学习目标：</strong>分清简单句、并列句与复合句，学会「数谓语、看连词」，不被长修饰语干扰并读懂简单从句。</p>
 <hr/>
-<h2>1. 一套主谓，就是简单句（Simple Sentence · 简单句）</h2>
+<h2>1. 一个独立分句可以包含并列动作（Simple Sentence · 简单句）</h2>
 <p><em>one subject-predicate pair</em></p>
 <p>简单句也可以很长：主语带定语、谓语带状语，骨架仍是一套主谓。</p>
 <h3>一套主谓（short or long）</h3>
 <ul>
 <li>My roommate <strong>cooks</strong> noodles at midnight.<br/>说明：主语 + 谓语，一套就够</li>
-<li><strong>The tired student in the back row</strong> <strong>passed</strong> the exam.<br/>说明：带定语带状语，仍是简单句</li>
+<li><strong>The tired student in the back row</strong> <strong>passed</strong> the exam.<br/>说明：tired 和 in the back row 都修饰 student，仍是简单句</li>
 </ul>
 <p><strong>【随堂练】</strong>Both twins ___ in the school band.（play / plays）<br/><strong>【答案与解析】</strong>✔ <em>play</em> — 主语 twins 复数，一套主谓的简单句。</p>
-<h3>两个谓语要连词（two verbs, one link）</h3>
+<h3>同一个人做两个动作</h3>
 <ul>
 <li>I opened the door <strong>and</strong> looked out.<br/>说明：两个动作，一个连词</li>
 </ul>
-<blockquote><p><strong>常见错误 · Common Mistake：</strong>✘ <em>I opened the door looked out.</em> → ✔ <em>…door and looked out.</em>（两个谓语不能裸奔）</p></blockquote>
-<p><strong>【随堂练】</strong>He took out his phone, ___ a photo.（take / took）<br/><strong>【答案与解析】</strong>✔ <em>took</em> — and 连接的动词要同形，共享一个主语。</p>
-<h2>2. 两条梁，用连词并肩（Compound Sentence · 并列句）</h2>
+<blockquote><p><strong>常见错误 · Common Mistake：</strong>✘ <em>I opened the door looked out.</em> → ✔ <em>…door and looked out.</em>（这里用 and 连接两个动作）</p></blockquote>
+<p><strong>【随堂练】</strong>He took out his phone and ___ a photo.（take / took）<br/><strong>【答案与解析】</strong>✔ <em>took</em> — 两个动作都发生在过去，共用主语 He，所以第二个动作也用过去式 took。</p>
+<h2>2. 用连词连接两个独立分句（Compound Sentence · 并列句）</h2>
 <p><em>句 + , + 连词 + 句</em></p>
 <p>并列连词四兄弟：and 并列、but 转折、or 选择、so 因果。</p>
 <h3>结构：句 + , + 连词 + 句（equal clauses）</h3>
 <ul>
-<li>I like milk tea, <strong>but</strong> it is expensive.<br/>说明：两个句子等价，用逗号 + 连词相连</li>
+<li>I like milk tea, <strong>but</strong> it is expensive.<br/>说明：两个分句都能独立成句，用逗号 + 连词相连</li>
 <li>It was raining, <strong>so</strong> we stayed in the dorm.<br/>说明：so 表结果：下雨，所以待在宿舍</li>
 </ul>
 <p><strong>【随堂练】</strong>Hurry up, ___ we’ll miss the bus.（or / so）<br/><strong>【答案与解析】</strong>✔ <em>or</em> — 这里是「否则」，表选择；so 表结果。</p>
@@ -197,20 +401,20 @@
 </ul>
 <blockquote><p><strong>常见错误 · Common Mistake：</strong>✘ <em>I like tea, he likes coffee.</em> → ✔ <em>…tea, but he likes coffee.</em>（逗号粘不住两个句子）</p></blockquote>
 <p><strong>【随堂练】</strong>I knocked, ___ nobody answered.（but / and）<br/><strong>【答案与解析】</strong>✔ <em>but</em> — 敲了门但没人应，转折关系用 but。</p>
-<h2>3. 一主一仆：主句 + 从句（Complex Sentence · 复合句）</h2>
+<h2>3. 主句与从句（Complex Sentence · 复合句）</h2>
 <p><em>main clause + subordinate clause</em></p>
-<p>一句话点破：并列句是「两条梁」并肩，复合句是「一主一仆」。</p>
+<p>看连词两侧能否各自成为完整的句子，再判断分句之间的关系。</p>
 <h3>主句 + 从句（because / when / if / that / who）</h3>
 <ul>
 <li>I stayed up <strong>because</strong> the exam was near.<br/>说明：because 引导原因从句，挂在主句上</li>
 <li>The girl <strong>who wears glasses</strong> is our monitor.<br/>说明：who 从句修饰 the girl，作定语</li>
 </ul>
 <p><strong>【随堂练】</strong>The classmate ___ helped me is here.（who / which）<br/><strong>【答案与解析】</strong>✔ <em>who</em> — 先行词是人用 who；which 用于物。</p>
-<h3>从句不能独立成句（no lone clause）</h3>
+<h3>正式写作中，时间或原因从句通常要配合主句</h3>
 <ul>
-<li><strong>When the bell rang</strong>, the students rushed out.<br/>说明：从句是仆人，离了主句就是半句话</li>
+<li><strong>When the bell rang</strong>, the students rushed out.<br/>说明：When the bell rang 只交代时间，主句说明学生做了什么</li>
 </ul>
-<blockquote><p><strong>常见错误 · Common Mistake：</strong>✘ <em>Because I was tired.</em> → ✔ <em>Because I was tired, I slept early.</em>（从句要靠主句）</p></blockquote>
+<blockquote><p><strong>常见错误 · Common Mistake：</strong>✘ <em>Because I was tired.</em> → ✔ <em>Because I was tired, I went to bed early.</em>（从句要靠主句）</p></blockquote>
 <p><strong>【随堂练】</strong>___ it rains tomorrow, we’ll stay indoors.（If / But）<br/><strong>【答案与解析】</strong>✔ <em>If</em> — 条件从句用 if；but 是并列连词，管不了从句。</p>
 <h2>4. 练一练：简单 / 并列 / 复合（Quick Practice · 判句型）</h2>
 <p><em>simple, compound or complex</em></p>
@@ -224,12 +428,57 @@
 <p><strong>参考答案与解析：</strong></p><ol>
 <li>✔ <em>简单句</em> — 一套主谓，状语再长也不变骨架。</li>
 <li>✔ <em>并列句</em> — 逗号 + but 连接两个等价分句。</li>
-<li>✔ <em>复合句</em> — when 引导时间从句 + 主句，一主一仆。</li>
-<li>✔ <em>并列句</em> — or 表「否则」，两个祈使分句并列。</li>
+<li>✔ <em>复合句</em> — when 引导时间从句，说明主句动作发生的时间。</li>
+<li>✔ <em>并列句</em> — or 表「否则」，前面是祈使句，后面是陈述句。</li>
 </ol>
-<blockquote><p><strong>判定口诀 · Shortcut：</strong>数谓语、看连词：一套主谓是 <em>简单</em>，逗号 + 连词是 <em>并列</em>，从句挂主句是 <em>复合</em>。</p></blockquote>
+<blockquote><p><strong>判定口诀 · Shortcut：</strong>看分句能否独立。He smiled and waved. 共用主语，是简单句。He smiled, and I waved. 有两个独立分句，是并列句。When he smiled, I waved. 含时间从句，是复合句。</p></blockquote>
 <hr/>
-<p><strong>来源与许可声明：</strong><br/>原课程：《高校英语语法双语课件 · Bilingual English Grammar Courseware》（Part Ⅱ 句法篇 · M14 句子的种类（Simple · Compound · Complex））<br/>原作者：Adam Wang（英语教师，arikimizord@163.com）<br/>原仓库：<a href="https://github.com/Arikimizord/english-grammar-bilingual-slides">https://github.com/Arikimizord/english-grammar-bilingual-slides</a><br/>原课链接：<a href="https://github.com/Arikimizord/english-grammar-bilingual-slides/blob/main/content/sentence-types.py">https://github.com/Arikimizord/english-grammar-bilingual-slides/blob/main/content/sentence-types.py</a><br/>许可协议：原教学内容与例句采用 <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0（署名-相同方式共享 4.0 国际）</a> 发布，本改编 RSS 条目同样以 CC BY-SA 4.0 许可共享。<br/>修改说明：从原仓库教学内容源码提取完整内容并转换为适配 RSS 阅读器的 HTML 排版，仅在开头新增一句中文学习目标并将练习题与参考答案分层排版；原讲解、例句、常见错误与练习解析均保留自原课程，未使用原仓库 AGPL-3.0 演示模板。</p>
+<p><strong>来源与许可声明：</strong><br/>原课程：《高校英语语法双语课件 · Bilingual English Grammar Courseware》（Part Ⅱ 句法篇 · M14 句子的种类（Simple · Compound · Complex））<br/>原作者：Adam Wang（英语教师，arikimizord@163.com）<br/>原仓库：<a href="https://github.com/Arikimizord/english-grammar-bilingual-slides">https://github.com/Arikimizord/english-grammar-bilingual-slides</a><br/>原课链接：<a href="https://github.com/Arikimizord/english-grammar-bilingual-slides/blob/main/content/sentence-types.py">https://github.com/Arikimizord/english-grammar-bilingual-slides/blob/main/content/sentence-types.py</a><br/>许可协议：原教学内容与例句采用 <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0（署名-相同方式共享 4.0 国际）</a> 发布，本改编 RSS 条目同样以 CC BY-SA 4.0 许可共享。<br/>修改说明：本课根据原课程改编，调整了入门顺序、例句及练习解析，并保留原作者署名与许可。</p>
+<p>下一节　第一模块 · 入门 12｜连接词｜先后、原因、结果和转折</p>
+]]></description>
+    </item>
+    <item>
+      <title>第一模块 · 入门 12｜连接词｜先后、原因、结果和转折</title>
+      <link>https://dictionary.cambridge.org/grammar/british-grammar/because</link>
+      <guid isPermaLink="false">english-grammar-basics-cause-time</guid>
+      <pubDate>Thu, 17 Dec 2026 19:25:21 +0800</pubDate>
+      <category>第一模块 · 入门</category>
+      <description><![CDATA[
+<p><strong>学完能做到</strong>　用一句中文分别说出先后、原因、结果和转折。</p>
+
+<h2>先把两个事实分开</h2>
+<p>A　The bus was late. 公交车晚点了。<br/>B　I missed the start of class. 我错过了课的开头。</p>
+<ul><li>I missed the start of class <strong>because</strong> the bus was late. 先说结果，because 引出原因。</li><li>The bus was late, <strong>so</strong> I missed the start of class. 先说原因，so 引出结果。</li><li>The bus was late, <strong>but</strong> I arrived on time. 车晚点了，我却准时到了。but 后面换成了一个出乎意料的结果。</li></ul>
+<p>前两句讲的是同一件事。把中文“因为……所以……”译成一个普通英文句子时，在这两种写法中选一种即可。</p>
+<h2>时间顺序和原因分别判断</h2>
+<p><em>I called Jo after I got home.</em> 后写的 got home 先发生。先到家，再打电话，为什么打电话还不知道。</p>
+<p><em>I called Jo before I got home.</em> 换成 before，变成先打电话再到家。<em>I called Jo because I needed help.</em> 这次才说明原因是需要帮忙。</p>
+<h2>先独立做题</h2><ol><li>I washed the cup before I used it. 先洗还是先用？</li><li>The light went out after I sat down. 这句话是否证明我坐下导致灯灭？</li><li>把 We stayed inside because it rained. 改用 so，保持原意。</li><li>I was tired, ___ I finished the work anyway.（but / so）</li></ol>
+<hr/><h2>答案与解析</h2><ol><li>先洗。before 后面的使用动作较晚发生。</li><li>不能。after 表示坐下在先，灯灭在后。</li><li>It rained, so we stayed inside. 先说原因，再说结果。</li><li>but。疲惫让人预计可能会停下，实际却完成了。</li></ol>
+
+<p>下一节　第一模块 · 入门 13｜入门自测｜读懂一则实验室留言</p>
+<p><a href="https://dictionary.cambridge.org/grammar/british-grammar/because">延伸阅读 · Cambridge</a></p><hr/><p>《英语语法小课》第一模块 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>。外部资料按原站许可使用。</p>
+]]></description>
+    </item>
+    <item>
+      <title>第一模块 · 入门 13｜入门自测｜读懂一则实验室留言</title>
+      <link>https://dictionary.cambridge.org/us/grammar/british-grammar/words-sentences-and-clauses</link>
+      <guid isPermaLink="false">english-grammar-basics-module-review</guid>
+      <pubDate>Thu, 17 Dec 2026 19:26:21 +0800</pubDate>
+      <category>第一模块 · 入门</category>
+      <description><![CDATA[
+<p><strong>学完能做到</strong>　不逐字翻译也能还原留言中的人物、动作、时间和因果。</p>
+<p><strong>做法</strong>　先读两遍，再遮住原文复述。每题 1 分，能用自己的话说清意思即可。第 5、6 题用英文作答。</p>
+<h2>实验室留言</h2>
+<blockquote><p>Hi Sam,</p>
+<p>I usually check the samples at nine. Yesterday I arrived at eight because the lab opened early. There were two boxes on the desk. I opened the small box after I called Mia. She gave me a list. The labels on the bottles were wet, so I copied the numbers carefully. I didn’t open the large box.</p>
+<p>Ben</p></blockquote>
+<p>词汇提示　sample 样品，label 标签，wet 湿的，copy 抄写。题目中单独出现的句子不一定出自留言。</p>
+<h2>先独立做题</h2><ol><li>check 在 I usually check the samples 中是什么词？做了什么？</li><li>先写 two boxes，后写 the small box，为什么第二处用 the？</li><li>She gave me a list. 谁给谁？</li><li>The labels on the bottles were wet. 去掉 on the bottles 后，哪个词决定用 were？</li><li>仿照 She gave me a list. 写“本给了我一本书”。</li><li>把 There were two boxes on the desk. 改成一般疑问句。</li><li>昨天几点到？能断定昨天九点检查了样品吗？</li><li>本有没有打开大盒子？哪几个词说明了这一点？</li><li>small 和 carefully 各修饰什么？</li><li>哪件事先发生，打电话还是开小盒子？</li><li>本为什么八点到？又为什么抄下号码？</li><li>能否断定米娅要求本开小盒子？</li></ol>
+<hr/><h2>答案与解析</h2><ol><li>动词，意为检查样品。回看 01。</li><li>小盒子是已提到的两个盒子中可以确定的那一个。回看 02。</li><li>She 指 Mia，me 指写留言的 Ben。米娅给本一张清单。回看 03。</li><li>labels 是复数。on the bottles 只说明标签在哪里。回看 04、05。</li><li>Ben gave me a book. 练习的是主谓双宾。写 Ben gave a book to me. 也表达了原意。回看 06。</li><li>Were there two boxes on the desk? 把 were 提到句首。回看 07、09。</li><li>八点到。usually 说的是平时的习惯，不能确定昨天的检查时间。回看 08。</li><li>没打开。didn’t open 表示过去没做这个动作。回看 09。</li><li>small 描述 box，carefully 说明抄写的方式，修饰 copied。回看 10。</li><li>先打电话。after I called Mia 是时间从句，放在后面也能表示先发生的事。回看 11、12。</li><li>早到是因为实验室提前开门，抄号码是因为标签湿了。because 引出原因，so 引出结果。回看 12。</li><li>不能。留言交代了打电话和开盒的时间顺序，没有交代通话内容。回看 12。</li></ol>
+<h3>怎么复习</h3><p>建议把 10 分作为自查参考。若最后三题有错，先用中文把事实和推测分开，再用 before 或 because 各写一句。其他错题按课号复习，第二天合上答案再试。没有必要赶着学下一模块。</p>
+<p>第一模块到这里结束。看错题对应的课号，隔一天再试一次。</p>
+<p><a href="https://dictionary.cambridge.org/us/grammar/british-grammar/words-sentences-and-clauses">延伸阅读 · Cambridge</a></p><hr/><p>《英语语法小课》第一模块 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>。外部资料按原站许可使用。</p>
 ]]></description>
     </item>
     <item>
