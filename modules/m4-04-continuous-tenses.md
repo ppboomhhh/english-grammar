@@ -1,8 +1,8 @@
-# 第 12 课｜现在进行时、过去进行时与非谓语初探
+# 第 11 课｜现在进行时、过去进行时与非谓语初探
 
-> **模块四 · 动词时态全景与情态助动词**
-> **学习目标**：看透「doing 表进行、be 只占谓语位」的本质与非谓语概念，掌握现在/过去进行时与 4 条 -ing 拼写规则，分清短暂动词表将来、be going to 与状态动词禁区。
-> **说明**：整合自课程第 10 课（现在进行时与过去进行时）并补全 -ie 变 y、when 场景及状态动词边界，纯手机复习版（无习题）。
+> **模块四 · 五大基础时态与情态助动词**
+> **学习目标**：看透「doing 表进行、be 只占谓语位」的本质与非谓语概念，掌握现在/过去进行时与 4 条 -ing 拼写规则，分清短暂动词表将来与状态动词禁区。
+> **说明**：整合自课程第 10 课（现在进行时与过去进行时）并补全 -ie 变 y、when 场景及状态动词边界（be going to 统一收于下一课），纯手机复习版（无习题）。
 
 ## 一、核心心法：doing 才表「正在」，be 只是占谓语位的工具人
 
@@ -61,7 +61,7 @@
 
 > **口诀速记：常规直接加 ing；哑巴 e 结尾先砍 e（双 ee 别砍）；重读短尾双写加；ie 尾巴改 y 加。**
 
-## 三、形似进行、实表将来 + 状态动词禁区
+## 三、特殊边界：短暂动词表将来 + 状态动词禁区
 
 ### 短暂动词 + ing 不表「正在」，表示「近期将要」
 
@@ -74,16 +74,7 @@
 - **过去进行表过去将来：The team was leaving the base camp at dawn.**
   队伍当时正要黎明拔营。· was 把基准拉到过去，表示“当时正要出发”。
 
-### be going to + 原形：going 不表「去」，to 不是介词
-
-*结构里只有 be 是谓语，going 和 to do 都是非谓语挂件，完全符合「一句一谓」*
-
-- **be going to + 原形：The studio is going to publish a vinyl edition next spring.**
-  这家工作室打算明年春天发行黑胶版。· to 是不定式符号，后必接原形 publish（不写 publishes）。
-- **否定与疑问（直接操作 be）：Are they going to upgrade the trail signs? — No, they aren't.**
-  他们打算升级步道指示牌吗？— 不打算。· 绝不漏 be，也不把 going 写成 go。
-
-> **避坑提醒**：不能写 They going to build a bridge（漏谓语 be）、They are go to build（固定结构散架）或 They are going to builds（to 后必须原形）。
+> **避坑提醒**：看到 They are arriving 或 The flight is leaving 别直译成“正在到达/正在离开”；同时注意机场、车站等具体点用 arrive at，大城市和国家才用 arrive in。
 
 ### 【知识完善】状态动词通常不用进行时
 
@@ -94,8 +85,8 @@
 - **知道/明白用一般时：I understand your shortcut now.**
   我现在明白你的捷径了。· 即使有 now，也用一般现在时 understand，不写 am understanding。
 
-> **口诀速记：doing 表正在，be 只占谓位；过去换 was/were，doing 不动摇；短暂动词加 ing 变将来；be going to 后跟原形；知道属于等静态词，一般时态才地道。**
+> **口诀速记：doing 表正在，be 只占谓位；过去换 was/were，doing 不动摇；短暂动词加 ing 变将来；知道属于等静态词，一般时态才地道（be going to 详见下一课将来时专题）。**
 
 ---
 
-[返回总目录](../README.md)　·　[上一课：一般将来时、情态动词与三时态总览](m4-03-simple-future-and-modals.md)　·　[下一课：长句主干与六大修饰、定语从句（上）](m5-01-sentence-structure-and-relative-clauses.md)
+[返回总目录](../README.md)　·　[上一课：一般过去时与不规则动词分类速查](m4-02-simple-past.md)　·　[下一课：一般将来时、情态动词与五大时态总览](m4-03-simple-future-and-modals.md)

@@ -1,6 +1,6 @@
 # 第 04 课｜be 动词家族、主谓一致与 -er 构词
 
-> **模块二 · be 动词与句型铁律**
+> **模块二 · be 动词与四大铁律**
 > **学习目标**：用「记少不记多」1 秒选对 am/is/are，打通 be 动词的全时态家族（be / am,is,are / was,were / will be），搞定并列主语主谓一致，并掌握 -er 构词与边界。
 > **说明**：整合自课程第 04 课及个人问题总账 P-05/P-06/P-07（补全 be 动词全时态与 -or/-ist 构词边界），纯手机复习版（无习题）。
 
@@ -100,4 +100,4 @@
 
 ---
 
-[返回总目录](../README.md)　·　[上一课：指示词四宫格与冠词 a/an/the](m1-03-demonstratives-and-articles.md)　·　[下一课：一句一谓、英语忌重复与及物不及物](m2-02-core-rules-and-verbs.md)
+[返回总目录](../README.md)　·　[上一课：指示词四宫格与冠词 a/an/the](m1-03-demonstratives-and-articles.md)　·　[下一课：英语四大底层铁律与及物/不及物](m2-02-core-rules-and-verbs.md)
