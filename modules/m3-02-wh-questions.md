@@ -96,4 +96,4 @@
 
 ---
 
-[返回总目录](../README.md)　·　[上一课：一般疑问句、简短回答与否定句](m3-01-yes-no-and-negatives.md)　·　[下一课：一般现在时：名片思维与频率时间表达](m4-01-simple-present.md)
+[返回总目录](../README.md)　·　[上一课：一般疑问句、简短回答与否定句](m3-01-yes-no-and-negatives.md)　·　[下一课：否定句底层原理、缩合速查与否定疑问句](m3-03-negatives-and-contractions.md)

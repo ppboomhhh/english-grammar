@@ -3,15 +3,15 @@
   <channel>
     <title>英语语法小课</title>
     <link>https://github.com/ppboomhhh/english-grammar</link>
-    <description>个人英语语法模块复习手册（四大模块共 10 课），汇总并完善第 01–09 课核心语法，配原创课外例句，无习题，专为手机端速查复习优化。</description>
+    <description>个人英语语法模块复习手册（五大模块共 13 课），汇总并完善第 01–12 课核心语法，配原创课外例句，无习题，专为手机端速查复习优化。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 22:30:00 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 23:00:00 +0800</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/ppboomhhh/english-grammar/main/grammar.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>模块一 · 句子骨架｜主谓宾语序、主宾格与第三人称单数</title>
       <link>https://github.com/ppboomhhh/english-grammar/blob/main/modules/m1-01-svo-and-3sg.md</link>
       <guid isPermaLink="false">review-m1-01-svo-3sg</guid>
-      <pubDate>Wed, 30 Dec 2026 22:21:00 +0800</pubDate>
+      <pubDate>Thu, 31 Dec 2026 22:48:00 +0800</pubDate>
       <category>模块一 · 句子骨架与代词体系</category>
       <description><![CDATA[
 <p><strong>学习目标：</strong>吃透「一句一位」的主谓宾骨架，秒切 7 组主格/宾格，彻底分清名词复数 -s 与动词三单 -s，并补全三单与复数的完整拼写规则。</p>
@@ -90,7 +90,7 @@
       <title>模块一 · 代词体系｜四套物主代词与双重所有格</title>
       <link>https://github.com/ppboomhhh/english-grammar/blob/main/modules/m1-02-possessives-and-pronouns.md</link>
       <guid isPermaLink="false">review-m1-02-possessives</guid>
-      <pubDate>Wed, 30 Dec 2026 22:22:00 +0800</pubDate>
+      <pubDate>Thu, 31 Dec 2026 22:49:00 +0800</pubDate>
       <category>模块一 · 句子骨架与代词体系</category>
       <description><![CDATA[
 <p><strong>学习目标：</strong>把人称代词四套衣服彻底打通，1 秒分辨 my 与 mine，攻克 it/its/it&#x27;s、him/his、her/hers、their/theirs 四组高频雷区，并掌握双重所有格与普通所有格的分工。</p>
@@ -162,7 +162,7 @@
       <title>模块一 · 指示与冠词｜this/that/these/those 与冠词 a/an/the</title>
       <link>https://github.com/ppboomhhh/english-grammar/blob/main/modules/m1-03-demonstratives-and-articles.md</link>
       <guid isPermaLink="false">review-m1-03-demonstratives-articles</guid>
-      <pubDate>Wed, 30 Dec 2026 22:23:00 +0800</pubDate>
+      <pubDate>Thu, 31 Dec 2026 22:50:00 +0800</pubDate>
       <category>模块一 · 句子骨架与代词体系</category>
       <description><![CDATA[
 <p><strong>学习目标：</strong>彻底锁死 this/that/these/those 近远单复四宫格，分清指示词与 the 的边界，掌握 a/an/the 与零冠词的实用规则，改掉冠词漏写与时间词乱加介词的习惯。</p>
@@ -215,7 +215,7 @@
       <title>模块二 · be 动词｜am/is/are、工具人 be 与 -er 构词</title>
       <link>https://github.com/ppboomhhh/english-grammar/blob/main/modules/m2-01-be-verb-and-agreement.md</link>
       <guid isPermaLink="false">review-m2-01-be-verb</guid>
-      <pubDate>Wed, 30 Dec 2026 22:24:00 +0800</pubDate>
+      <pubDate>Thu, 31 Dec 2026 22:51:00 +0800</pubDate>
       <category>模块二 · be 动词与句型铁律</category>
       <description><![CDATA[
 <p><strong>学习目标：</strong>用「记少不记多」1 秒选对 am/is/are，打通 be 动词的全时态家族（be / am,is,are / was,were / will be），搞定并列主语主谓一致，并掌握 -er 构词与边界。</p>
@@ -283,7 +283,7 @@
       <title>模块二 · 底层铁律｜一句一谓、英语忌重复与及物不及物</title>
       <link>https://github.com/ppboomhhh/english-grammar/blob/main/modules/m2-02-core-rules-and-verbs.md</link>
       <guid isPermaLink="false">review-m2-02-core-rules</guid>
-      <pubDate>Wed, 30 Dec 2026 22:25:00 +0800</pubDate>
+      <pubDate>Thu, 31 Dec 2026 22:52:00 +0800</pubDate>
       <category>模块二 · be 动词与句型铁律</category>
       <description><![CDATA[
 <p><strong>学习目标：</strong>立住「一句一谓」与「英语忌重复」两条终身语法铁律，背熟动词权限金字塔，彻底根除「be + 实义动词原形」病句，并分清及物动词与不及物动词的用法。</p>
@@ -336,7 +336,7 @@
       <title>模块三 · 句子变换｜一般疑问句、简短回答与否定句</title>
       <link>https://github.com/ppboomhhh/english-grammar/blob/main/modules/m3-01-yes-no-and-negatives.md</link>
       <guid isPermaLink="false">review-m3-01-yes-no-negatives</guid>
-      <pubDate>Wed, 30 Dec 2026 22:26:00 +0800</pubDate>
+      <pubDate>Thu, 31 Dec 2026 22:53:00 +0800</pubDate>
       <category>模块三 · 疑问句与否定句变换</category>
       <description><![CDATA[
 <p><strong>学习目标：</strong>掌握陈述句改一般疑问句与否定句的对称两条路（有 be/情态直接用，无 be 请 do 家族），学会规范简短回答，杜绝助动词重复和动词未还原。</p>
@@ -390,7 +390,7 @@
       <title>模块三 · 特殊疑问句｜8 个疑问词与三类处理法则</title>
       <link>https://github.com/ppboomhhh/english-grammar/blob/main/modules/m3-02-wh-questions.md</link>
       <guid isPermaLink="false">review-m3-02-wh-questions</guid>
-      <pubDate>Wed, 30 Dec 2026 22:27:00 +0800</pubDate>
+      <pubDate>Thu, 31 Dec 2026 22:54:00 +0800</pubDate>
       <category>模块三 · 疑问句与否定句变换</category>
       <description><![CDATA[
 <p><strong>学习目标：</strong>走稳「陈述句 → 一般疑问句 → 句首加疑问词」三层流水线，按「直接加 / 删成分 / 带名词」三类搞定 8 个疑问词，并补全问主语特例与 how 复合疑问词。</p>
@@ -453,14 +453,85 @@
 ]]></description>
     </item>
     <item>
+      <title>模块三 · 否定进阶｜否定句底层原理、缩合速查与否定疑问句</title>
+      <link>https://github.com/ppboomhhh/english-grammar/blob/main/modules/m3-03-negatives-and-contractions.md</link>
+      <guid isPermaLink="false">review-m3-03-negatives-deep</guid>
+      <pubDate>Thu, 31 Dec 2026 22:55:00 +0800</pubDate>
+      <category>模块三 · 疑问句与否定句变换</category>
+      <description><![CDATA[
+<p><strong>学习目标：</strong>用「not 必须挂在助动词插座上」一条原理收编四类否定，背牢 12 组缩合与三大例外、隐含 do 强调句、否定疑问句提前法则及按事实作答习惯。</p>
+<p><em>模块三 · 疑问句与否定句变换 · 整合自课程第 11 课（否定句底层原理）并补全隐形否定词与否定疑问句答法，纯手机复习版（无习题）。</em></p>
+<h2>一、一条底层总原理：not 必须挂在「助动词插座」上</h2>
+<h3>四类宿主一张网：有插座直接插，没插座临时请 do</h3>
+<p><em>三步扫句：有没有 be？有没有情态？有没有完成时 have？三无才请 do / does / did</em></p>
+<p>前面散落在各课里的 don&#x27;t、isn&#x27;t、won&#x27;t、hasn&#x27;t 并不是四套互不相干的规则，而是同一条底层机制：英语的 not 不能孤零零贴在实义动词前面，它必须依附在「助动词」后面。</p>
+<p>只要句子里已经有 be、情态动词或完成时 have，插座现成，直接加 not；只有实义动词时，请临时工 do / does / did 上岗，时态和三单 -s 全交给它扛，实义动词立刻打回原形。</p>
+<ul>
+<li><strong>第①类 · 只有实义动词（请 do / does / did）：This thermostat doesn&#x27;t waste standby power.</strong><br/>这台温控器不浪费待机耗电。· 三单 -s 被 doesn&#x27;t 拿走，waste 回原形。</li>
+<li><strong>第①类 · 过去时实义动词（请 did）：Our drone didn&#x27;t lose signal in the canyon.</strong><br/>我们的无人机在峡谷里没丢信号。· 过去标记归 didn&#x27;t，lose 保持原形。</li>
+<li><strong>第②类 · be 动词作宿主（直接 be + not）：The botanical dome wasn&#x27;t humid this morning.</strong><br/>植物穹顶温室今天早上不潮湿。· 有 be 绝不再请 do / did。</li>
+<li><strong>第③类 · 情态动词作宿主（情态 + not + 原形）：Visitors mustn&#x27;t touch the coral reef.</strong><br/>游客严禁触碰珊瑚礁。· 情态动词不变形，后面接原形 touch。</li>
+<li><strong>第④类 · 完成时 have 作宿主（have / has / had + not）：The crew hasn&#x27;t launched the weather balloon yet.</strong><br/>工作人员还没放飞气象气球。· has 本身就是助动词，后面过去分词 launched 一字不动。</li>
+</ul>
+<blockquote><p>避坑：绝不写 The oven not heats evenly（not 没宿主）、It doesn&#x27;t heats evenly（三单撞车）或 The cabin doesn&#x27;t warm（形容词前必须用 be，应写 isn&#x27;t warm）。</p></blockquote>
+<h3>【知识完善】英语里的「隐形否定词」：自带否定，不再加 not</h3>
+<p><em>never / rarely / seldom / hardly / nobody / nothing 已含否定意味，叠加 not 会变成双重否定</em></p>
+<ul>
+<li><strong>never / rarely：Coastal fog rarely clears before nine.</strong><br/>海边浓雾很少在九点前散去。· 不写 doesn&#x27;t rarely clear。</li>
+<li><strong>hardly（几乎不）：The electric ferry hardly makes any vibration.</strong><br/>电动渡轮几乎没有任何震动。· 已表否定，动词 makes 正常变三单。</li>
+<li><strong>nobody / nothing：Nobody noticed the hairline crack on the lens.</strong><br/>没人注意到镜头上的细微裂纹。· 不写 Nobody didn&#x27;t notice。</li>
+</ul>
+<blockquote><p>口诀：一句只放一把否定锁——要么用助动词加 not，要么用 never / hardly / nobody 这类隐形否定词，绝不双锁叠加。</p></blockquote>
+<h2>二、12 组高频缩合速查卡与三大拼读例外</h2>
+<h3>四大家族缩合全表（手机随时瞄一眼）</h3>
+<p><em>把 not 的 o 换成撇号粘到助动词后面，口语与日常书面最常用</em></p>
+<ul>
+<li><strong>do 家族：don&#x27;t / doesn&#x27;t / didn&#x27;t</strong><br/>I don&#x27;t mind delays; she doesn&#x27;t skip warm-ups; we didn&#x27;t miss the ferry.（我不介意晚点；她不跳过热身；我们没错过渡轮。）</li>
+<li><strong>be 家族：isn&#x27;t / aren&#x27;t / wasn&#x27;t / weren&#x27;t（唯独 am not 不缩合）</strong><br/>I am not ready for winter camping yet, and the tents aren&#x27;t dry either.（我还没准备好冬季露营，帐篷也没干。）</li>
+<li><strong>情态家族：won&#x27;t / can&#x27;t (cannot) / shouldn&#x27;t / mustn&#x27;t / wouldn&#x27;t / couldn&#x27;t</strong><br/>This alloy won&#x27;t rust in salt air, and cheap paint cannot seal it properly.（这种合金在含盐空气中不会生锈，廉价油漆无法妥善密封它。）</li>
+<li><strong>完成时家族：haven&#x27;t / hasn&#x27;t / hadn&#x27;t</strong><br/>They haven&#x27;t calibrated the telescope, and the clouds hadn&#x27;t cleared by midnight.（他们还没校准望远镜，午夜前云层也还没散开。）</li>
+</ul>
+<blockquote><p>避坑：三大例外必须单拎出来——① 没有 amn&#x27;t（am not 只能分开写，或把主语和 am 缩成 I&#x27;m not）；② will not 变 won&#x27;t，不是 willn&#x27;t；③ may not / might not / shall not 不缩合，分开写。</p></blockquote>
+<h3>三个极易读混或写混的细节</h3>
+<p><em>cannot 连成一词、mustn&#x27;t 不发 t 音、won&#x27;t 与 want 靠元音区分</em></p>
+<ul>
+<li><strong>cannot 是一个完整单词：The old bridge cannot bear heavy trucks.</strong><br/>这座老桥承受不了重型卡车。· 正式书写统一用 cannot 或 can&#x27;t，不拆成 can not。</li>
+<li><strong>mustn&#x27;t 读 /ˈmʌsnt/（t 不发音）：You mustn&#x27;t leave lithium batteries in direct sun.</strong><br/>你绝不能把锂电池留在阳光直射处。· 顺读成“马森特”，吞掉第一个 t。</li>
+<li><strong>won&#x27;t /wəʊnt/ vs want /wɒnt/：The zipper won&#x27;t budge, so I want a spare jacket.</strong><br/>拉链拉不动了，所以我想要一件备用夹克。· won&#x27;t 带长元音“欧”，want 开口短“奥”。</li>
+</ul>
+<blockquote><p>口诀速记：am not 分家住，will not 怪成 won&#x27;t，may/might/shall 不缩合，cannot 连一词，mustn&#x27;t 吞掉 t。</p></blockquote>
+<h2>三、隐含助动词 do（强调句）与否定疑问句</h2>
+<h3>肯定句里藏着一个隐形 do：故意请出来 = 强调「真的、确实」</h3>
+<p><em>简短回答 Yes, I do 就是证据；「能省而不省」就会产生强调语气</em></p>
+<p>平时说 I enjoy dark roast 时，助动词 do 藏在幕后；一旦变否定、变问句或做简短回答，do 就会现身。如果你在肯定句里故意把 do / does / did 补出来，意思就升级成「真的、确实」。</p>
+<p>注意：只要强调的 do / does / did 一出场，它照样抢走三单 -s 和过去式，后面的实义动词必须回原形。</p>
+<ul>
+<li><strong>一般现在（非三单 · do + 原形）：I do appreciate your detailed repair notes.</strong><br/>我真的很感谢你详尽的维修笔记。· 比普通陈述语气强一档。</li>
+<li><strong>一般现在（三单 · does + 原形）：This compact stove does boil water in three minutes.</strong><br/>这台便携炉灶确实三分钟就能烧开水。· does 抢走三单，boil 回原形。</li>
+<li><strong>一般过去（did + 原形）：The courier did ring the bell twice before leaving.</strong><br/>快递员离开前确实按了两次门铃。· did 抢走过去标记，ring 回原形（不写 rang）。</li>
+</ul>
+<blockquote><p>避坑：强调句里绝不写 She does prefers tea 或 He did left early——助动词一现身，实义动词立刻回归光身原形。</p></blockquote>
+<h3>否定疑问句：把「助动词 + n&#x27;t」整块提到句首，且必须缩合</h3>
+<p><em>表达「难道不……吗 / 怎么没……」，可在最前面再加 why 等特殊疑问词</em></p>
+<ul>
+<li><strong>一般否定疑问（be 过去进行）：Wasn&#x27;t the bakery testing a rye loaf today?</strong><br/>面包店今天不是在试烤黑麦面包吗？· wasn&#x27;t 整块提前，绝不拆成 Was not the bakery。</li>
+<li><strong>一般否定疑问（实义动词）：Doesn&#x27;t this trail lead to the waterfall?</strong><br/>这条小路难道不通向瀑布吗？· Doesn&#x27;t 整体放主语前面，lead 用原形。</li>
+<li><strong>特殊否定疑问（Why + 缩合块）：Why hasn&#x27;t the radiator warmed up yet?</strong><br/>暖气片怎么还没热起来？· 疑问词 + hasn&#x27;t + 主语 + 过去分词。</li>
+<li><strong>【知识完善】否定疑问句的答法（看事实，不顺着中文）：Didn&#x27;t you pack the tripod? — Yes, I did.（带了）/ No, I didn&#x27;t.（没带）</strong><br/>你没带三脚架吗？· 英语只看客观事实：事实是「带了」就答 Yes, I did；事实是「没带」就答 No, I didn&#x27;t，绝不要受中文“是的，没带”干扰。</li>
+</ul>
+<blockquote><p>口诀速记：否定问句整块搬，缩合必须粘一块（Wasn&#x27;t / Doesn&#x27;t / Hasn&#x27;t）；答句不管问句负，事实为真就答 Yes，事实为假就答 No。</p></blockquote>
+<p>来源与许可声明：本复习卡根据个人英语课程笔记整理并完善，全部例句为原创课外拓展表达，仅供手机速查复习（无习题）。查看 GitHub 讲义：<a href="https://github.com/ppboomhhh/english-grammar/blob/main/modules/m3-03-negatives-and-contractions.md">m3-03-negatives-and-contractions.md</a></p>
+]]></description>
+    </item>
+    <item>
       <title>模块四 · 基础时态｜一般现在时：名片思维与频率表达</title>
       <link>https://github.com/ppboomhhh/english-grammar/blob/main/modules/m4-01-simple-present.md</link>
       <guid isPermaLink="false">review-m4-01-simple-present</guid>
-      <pubDate>Wed, 30 Dec 2026 22:28:00 +0800</pubDate>
-      <category>模块四 · 三大基础时态与情态助动词</category>
+      <pubDate>Thu, 31 Dec 2026 22:56:00 +0800</pubDate>
+      <category>模块四 · 动词时态全景与情态助动词</category>
       <description><![CDATA[
 <p><strong>学习目标：</strong>用「给主语写名片」一条本质打通习惯、性质与规律，划清一般现在时（属性）与一般过去时（事件）的界限，并掌握频率副词位置与时间介词 at/on/in。</p>
-<p><em>模块四 · 三大基础时态与情态助动词 · 整合自课程第 08 课并补全频率副词位置铁律与时间介词 at/on/in，纯手机复习版（无习题）。</em></p>
+<p><em>模块四 · 动词时态全景与情态助动词 · 整合自课程第 08 课并补全频率副词位置铁律与时间介词 at/on/in，纯手机复习版（无习题）。</em></p>
 <h2>一、一条本质看透一般现在时：给主语写名片</h2>
 <h3>它说的不是「此刻正在做」，而是「一直以来的样子」</h3>
 <p><em>把「客观规律」「事物性质」「个人习惯」全部统一为：主语的属性</em></p>
@@ -510,11 +581,11 @@
       <title>模块四 · 基础时态｜一般过去时与不规则动词分类速查</title>
       <link>https://github.com/ppboomhhh/english-grammar/blob/main/modules/m4-02-simple-past.md</link>
       <guid isPermaLink="false">review-m4-02-simple-past</guid>
-      <pubDate>Wed, 30 Dec 2026 22:29:00 +0800</pubDate>
-      <category>模块四 · 三大基础时态与情态助动词</category>
+      <pubDate>Thu, 31 Dec 2026 22:57:00 +0800</pubDate>
+      <category>模块四 · 动词时态全景与情态助动词</category>
       <description><![CDATA[
 <p><strong>学习目标：</strong>吃透一般过去时的时间触发词、规则变化全 4 条、Did/didn&#x27;t 抢变形机制，并用「五类归堆速查卡」在手机上随时翻背 28 个高频不规则动词。</p>
-<p><em>模块四 · 三大基础时态与情态助动词 · 整合自课程第 07 课及个人问题总账 P-15/P-16/P-17（补全规则 -ed 四条拼写、否定句及高频不规则动词速查卡），纯手机复习版（无习题）。</em></p>
+<p><em>模块四 · 动词时态全景与情态助动词 · 整合自课程第 07 课及个人问题总账 P-15/P-16/P-17（补全规则 -ed 四条拼写、否定句及高频不规则动词速查卡），纯手机复习版（无习题）。</em></p>
 <h2>一、一般过去时底层机制：动词自带时间标记</h2>
 <h3>看到过去时间触发词，第一时间检查动词有没有变形</h3>
 <p><em>常见触发词：yesterday / last night / last week / two days ago / then（那时）/ in 2022</em></p>
@@ -581,11 +652,11 @@
       <title>模块四 · 将来与情态｜一般将来时、情态动词与三时态总览</title>
       <link>https://github.com/ppboomhhh/english-grammar/blob/main/modules/m4-03-simple-future-and-modals.md</link>
       <guid isPermaLink="false">review-m4-03-future-modals</guid>
-      <pubDate>Wed, 30 Dec 2026 22:30:00 +0800</pubDate>
-      <category>模块四 · 三大基础时态与情态助动词</category>
+      <pubDate>Thu, 31 Dec 2026 22:58:00 +0800</pubDate>
+      <category>模块四 · 动词时态全景与情态助动词</category>
       <description><![CDATA[
 <p><strong>学习目标：</strong>掌握 will + 动词原形（含 will be）的肯定/否定/疑问，补全 be going to 与常见情态动词的用法边界，并用一张全景表把三大基础时态彻底串成体系。</p>
-<p><em>模块四 · 三大基础时态与情态助动词 · 整合自课程第 09 课并补全 be going to、五大情态动词辨析与三大一般时态全景对照，纯手机复习版（无习题）。</em></p>
+<p><em>模块四 · 动词时态全景与情态助动词 · 整合自课程第 09 课并补全 be going to、五大情态动词辨析与三大一般时态全景对照，纯手机复习版（无习题）。</em></p>
 <h2>一、一般将来时：不改动词，在前面加 will</h2>
 <h3>will + 动词原形（没有「将来式」，也永远没有 wills）</h3>
 <p><em>插入主语与动词之间，后面一切动词（包括 be）全部打回原形</em></p>
@@ -630,6 +701,140 @@
 </ul>
 <blockquote><p>口诀速记：现在写名片（三单加 s，问否请 do/does）；过去标事件（动词变过去，问否请 did，原形马上回）；将来加 will（全员回原形，be 变回 be，问否 will 自己扛）。权限链永不忘：情态 &gt; be &gt; do &gt; 实义动词。</p></blockquote>
 <p>来源与许可声明：本复习卡根据个人英语课程笔记整理并完善，全部例句为原创课外拓展表达，仅供手机速查复习（无习题）。查看 GitHub 讲义：<a href="https://github.com/ppboomhhh/english-grammar/blob/main/modules/m4-03-simple-future-and-modals.md">m4-03-simple-future-and-modals.md</a></p>
+]]></description>
+    </item>
+    <item>
+      <title>模块四 · 进行时态｜现在与过去进行时、-ing 拼写与非谓语初探</title>
+      <link>https://github.com/ppboomhhh/english-grammar/blob/main/modules/m4-04-continuous-tenses.md</link>
+      <guid isPermaLink="false">review-m4-04-continuous-tenses</guid>
+      <pubDate>Thu, 31 Dec 2026 22:59:00 +0800</pubDate>
+      <category>模块四 · 动词时态全景与情态助动词</category>
+      <description><![CDATA[
+<p><strong>学习目标：</strong>看透「doing 表进行、be 只占谓语位」的本质与非谓语概念，掌握现在/过去进行时与 4 条 -ing 拼写规则，分清短暂动词表将来、be going to 与状态动词禁区。</p>
+<p><em>模块四 · 动词时态全景与情态助动词 · 整合自课程第 10 课（现在进行时与过去进行时）并补全 -ie 变 y、when 场景及状态动词边界，纯手机复习版（无习题）。</em></p>
+<h2>一、核心心法：doing 才表「正在」，be 只是占谓语位的工具人</h2>
+<h3>第一次正式分清「谓语（发动机）」与「非谓语（挂件）」</h3>
+<p><em>动词一加 -ing 或 to 就降级成非谓语，自己扛不了时态，所以必须找 be 来顶住谓语位</em></p>
+<p>很多人以为 is 就是「正在」，其实 is 没有任何「正在」的意思，它只是零基础阶段最稳的「补位工具人」，专门占住句子唯一的那台发动机（谓语）位置；真正传递「正在进行」信号的，是动词尾巴上的 -ing。</p>
+<p>因此检查进行时永远做两步安检：① 谓语位有没有人站（am / is / are / was / were）？② 动作词有没有带 -ing？缺哪一步都会立刻出病句。</p>
+<ul>
+<li><strong>标准结构（be 占位 + doing 表进行）：The barista is steaming oat milk.</strong><br/>咖啡师正在打发燕麦奶。· is 是唯一谓语，steaming 是非谓语挂件。</li>
+<li><strong>双步安检对照：The chef is slicing garlic.（对）</strong><br/>别写成 The chef slicing garlic（缺谓语）、The chef is slice garlic（缺 -ing）或 The chef is slices garlic（双谓语撞车）。</li>
+<li><strong>【中高阶后门预览】已有别的谓语时，doing 可不带 be：The photographer standing near the pier is my cousin.</strong><br/>站在码头边的那位摄影师是我表哥。· 主句谓语已是 is，所以 standing 直接挂在名词后表进行，不再多加 is。</li>
+</ul>
+<blockquote><p>避坑：动词一加 -ing 就绝不再加三单 -s，也绝不能在 be 后面放动词原形。牢记「一句一台发动机」：is 和 slices 不能同时出现，is 和 slice 也不能硬拼。</p></blockquote>
+<h2>二、现在进行时 vs 过去进行时：doing 不动，只换 be</h2>
+<h3>从现在切到过去，只需把 am/is/are 换成 was/were</h3>
+<p><em>doing 本身不扛时态，所以时间一变，它一个字母都不用动</em></p>
+<p>现在进行时（am / is / are + doing）描述说话这一刻正在发生或近几天持续中的动作；过去进行时（was / were + doing）把镜头拉回过去某个精确时间点，描述「那时那刻正在做什么」。</p>
+<p>英文交代具体时间习惯「从小到大」（先几点，再哪天），且具体时刻前的 at 绝不能省；表达地点时注意 arrive at 接具体小地点（机场、车站），arrive in 接城市或国家。</p>
+<ul>
+<li><strong>现在进行时（此刻正在）：Two mechanics are inspecting the landing gear right now.</strong><br/>两名机务人员此刻正在检查起落架。· 复数主语配 are + inspecting。</li>
+<li><strong>现在进行时（现阶段持续）：I am learning sourdough fermentation this month.</strong><br/>我这个月一直在学酸种面包发酵。· 不一定说话这秒在揉面，但现阶段持续推进。</li>
+<li><strong>过去进行时（过去某时刻）：The astronomer was adjusting the mirror at 9:30 last night.</strong><br/>昨晚九点半，天文学家正在调节反光镜。· is → was，adjusting 一字不动；时间从小到大 at 9:30 last night。</li>
+<li><strong>过去进行时（复数主语）：Maya and Leo were sketching maps at that time.</strong><br/>那时玛雅和利奥正在画草图。· 两人并列是复数，必须用 were，不写 was。</li>
+<li><strong>【知识完善】黄金搭配「正在做某事，突然……」：We were pitching the tent when a sudden gust hit.</strong><br/>我们正在搭帐篷，这时一阵突如其来的阵风刮了过来。· 背景持续动作用过去进行时 were pitching，突然打断的短动作用一般过去时 hit。</li>
+</ul>
+<blockquote><p>避坑：写过去进行时最容易两处失守——① 看到 last night 却忘把 is/are 改成 was/were；② 并列两人（Maya and Leo）误配 was；③ 漏掉具体时刻前的 at（必须写 at 9:30 last night）。</p></blockquote>
+<h3>【知识完善】动词变 -ing 的 4 条完整拼写规则</h3>
+<p><em>在课堂 3 条基础上补全第 4 条（-ie 变 y）与两大边界，手机默写零丢分</em></p>
+<ul>
+<li><strong>规则 1 · 常规直接加 -ing：roast → roasting / sketch → sketching / climb → climbing</strong><br/>They are roasting chestnuts over a camp stove.（他们正在露营炉上烤栗子。）</li>
+<li><strong>规则 2 · 不发音的单个 e 结尾，去 e 加 -ing：bake → baking / glide → gliding / slide → sliding</strong><br/>注意：ee 结尾的 e 发音，不去 e，写 see → seeing、agree → agreeing。</li>
+<li><strong>规则 3 · 重读闭音节（辅+单元音+单辅），双写尾辅音加 -ing：jog → jogging / wrap → wrapping / plan → planning / swim → swimming</strong><br/>注意：重音不在最后音节的不双写，如 visit → visiting、open → opening、listen → listening。</li>
+<li><strong>规则 4 · 【补全】以 ie 结尾，把 ie 改为 y 再加 -ing：tie → tying / lie → lying / die → dying</strong><br/>He is tying the kayak to the roof rack.（他正在把皮划艇绑到车顶架上。）</li>
+</ul>
+<blockquote><p>口诀速记：常规直接加 ing；哑巴 e 结尾先砍 e（双 ee 别砍）；重读短尾双写加；ie 尾巴改 y 加。</p></blockquote>
+<h2>三、形似进行、实表将来 + 状态动词禁区</h2>
+<h3>短暂动词 + ing 不表「正在」，表示「近期将要」</h3>
+<p><em>come / leave / arrive / start / fly 这类一瞬间完成的动作没法持续三小时，进行时自动转义为将来</em></p>
+<ul>
+<li><strong>现在进行表近期将来：The express ferry is leaving the pier in ten minutes.</strong><br/>快艇十分钟后就要离港了。· 不译“正在离开”，译“即将离开”。</li>
+<li><strong>arrive at 小地点：Our guests are arriving at the train station soon.</strong><br/>我们的客人很快就要到火车站了。· 具体站点用 arrive at（大城市/国家才用 arrive in）。</li>
+<li><strong>过去进行表过去将来：The team was leaving the base camp at dawn.</strong><br/>队伍当时正要黎明拔营。· was 把基准拉到过去，表示“当时正要出发”。</li>
+</ul>
+<h3>be going to + 原形：going 不表「去」，to 不是介词</h3>
+<p><em>结构里只有 be 是谓语，going 和 to do 都是非谓语挂件，完全符合「一句一谓」</em></p>
+<ul>
+<li><strong>be going to + 原形：The studio is going to publish a vinyl edition next spring.</strong><br/>这家工作室打算明年春天发行黑胶版。· to 是不定式符号，后必接原形 publish（不写 publishes）。</li>
+<li><strong>否定与疑问（直接操作 be）：Are they going to upgrade the trail signs? — No, they aren&#x27;t.</strong><br/>他们打算升级步道指示牌吗？— 不打算。· 绝不漏 be，也不把 going 写成 go。</li>
+</ul>
+<blockquote><p>避坑：不能写 They going to build a bridge（漏谓语 be）、They are go to build（固定结构散架）或 They are going to builds（to 后必须原形）。</p></blockquote>
+<h3>【知识完善】状态动词通常不用进行时</h3>
+<p><em>表示认知、所属、情感状态的动词（know / believe / belong / own / contain / understand）本身是静态属性</em></p>
+<ul>
+<li><strong>认知/所属用一般时：This glass bottle contains cold-pressed olive oil.</strong><br/>这个玻璃瓶装的是冷榨橄榄油。· 绝不写 is containing。</li>
+<li><strong>知道/明白用一般时：I understand your shortcut now.</strong><br/>我现在明白你的捷径了。· 即使有 now，也用一般现在时 understand，不写 am understanding。</li>
+</ul>
+<blockquote><p>口诀速记：doing 表正在，be 只占谓位；过去换 was/were，doing 不动摇；短暂动词加 ing 变将来；be going to 后跟原形；知道属于等静态词，一般时态才地道。</p></blockquote>
+<p>来源与许可声明：本复习卡根据个人英语课程笔记整理并完善，全部例句为原创课外拓展表达，仅供手机速查复习（无习题）。查看 GitHub 讲义：<a href="https://github.com/ppboomhhh/english-grammar/blob/main/modules/m4-04-continuous-tenses.md">m4-04-continuous-tenses.md</a></p>
+]]></description>
+    </item>
+    <item>
+      <title>模块五 · 长句与从句｜主干与六大修饰、定语从句（上）</title>
+      <link>https://github.com/ppboomhhh/english-grammar/blob/main/modules/m5-01-sentence-structure-and-relative-clauses.md</link>
+      <guid isPermaLink="false">review-m5-01-relative-clauses-1</guid>
+      <pubDate>Thu, 31 Dec 2026 23:00:00 +0800</pubDate>
+      <category>模块五 · 长句拆解与定语从句</category>
+      <description><![CDATA[
+<p><strong>学习目标：</strong>建立「英语 = 主干 + 六大修饰」的长句拆解框架，一秒区分定语与状语，走熟定语从句五步组装法，记牢 who/whom/which/that 分工、省略铁律与强调原则。</p>
+<p><em>模块五 · 长句拆解与定语从句 · 整合自课程第 12 课（中高阶第 1 讲·定语从句上）并补全口语 who 宾语、从句主谓一致与介词后选词边界，纯手机复习版（无习题）。</em></p>
+<h2>一、中高阶总框架：英语 = 主干 + 六大修饰成分</h2>
+<h3>长句并不难，难的是把六种修饰块从主干上剥下来</h3>
+<p><em>拆完主干（谁 + 谓语 + 什么）后，剩下的任何成分 100% 落在六个筐里</em></p>
+<p>英语里 90% 以上的阅读难点不在主干，而在层层叠叠的修饰成分。主干永远简洁（例如 The watch is accurate），变长只是因为往主干上挂了六种修饰挂件。</p>
+<p>之前学的「一句一谓」到了长句里变成最好用的拆解雷达：先数句子里有几个能扛时态的谓语动词，有 2 个谓语就说明套了 1 个主句 + 1 个从句。</p>
+<ul>
+<li><strong>① 名词作修饰：a cedar cabin / a pocket compass</strong><br/>雪松木屋 / 袖珍指南针 · 前面名词给后面名词限定材质或用途。</li>
+<li><strong>② 形容词作修饰：a compact camera / crisp air</strong><br/>小巧的相机 / 清冽的空气 · 直接给名词贴特征标签。</li>
+<li><strong>③ 副词作修饰：remarkably quiet / departed yesterday</strong><br/>格外安静 / 昨天出发 · 修饰形容词、动词或整句话。</li>
+<li><strong>④ 介词短语作修饰：by the harbor / in the attic</strong><br/>在港口边 / 在阁楼里 · 介词 + 名词整体充当定语或状语。</li>
+<li><strong>⑤ 非谓语作修饰：the lamp hanging overhead / tools to pack</strong><br/>悬在头顶的灯 / 要打包的工具 · doing / to do 不占谓语位。</li>
+<li><strong>⑥ 从句作修饰：the ceramic mug that I fired last week</strong><br/>我上周烧制的那只陶瓷杯 · 带完整主谓结构，整体当大号修饰块。</li>
+</ul>
+<blockquote><p>口诀：读长句先数谓语定层数，再抓主干剥修饰；六大筐（名、形、副、介短、非谓语、从句）装下全部修饰块。</p></blockquote>
+<h3>用「记少不记多」1 秒切分定语与状语 + 英语后置习惯</h3>
+<p><em>修饰名词 = 定语（少数派，记住它）；修饰动词 / 形容词 / 副词 / 整句 = 状语</em></p>
+<p>不必死背状语有多少种，只要问一句「这块内容是在说明什么样的名词吗？」——答是，就是定语；只要修饰的是动作、程度、时间、地点或整句话，统统归为状语。</p>
+<p>中英文最核心的语序反差在于「后置修饰」：中文把长修饰放名词前面，英文把介词短语、非谓语和 99.9% 的定语从句紧贴在名词（先行词）后面。</p>
+<ul>
+<li><strong>整句解剖：The vintage compass that I found at a flea market yesterday is surprisingly accurate.</strong><br/>主干只有 4 个词：The compass is accurate。· vintage 与 that...yesterday 修饰名词 compass → 定语 / 定语从句；at a flea market、yesterday 修饰动作 found → 状语；surprisingly 修饰形容词 accurate → 状语。</li>
+<li><strong>后置紧贴先行词：The train that crosses the glacier leaves at six.</strong><br/>穿越冰川的那趟列车六点发车。· 从句紧贴 train 后面，绝不甩到句尾写成 The train leaves at six that crosses the glacier。</li>
+</ul>
+<blockquote><p>避坑：别把修饰动词的地点介词短语叫成定语！例如 The cyclist who paused under the archway 中，under the archway 修饰动作 paused（在哪儿停），所以是地点状语，不是定语。</p></blockquote>
+<h2>二、定语从句五步组装法：为什么一定要「欺负从句」</h2>
+<h3>从中文到地道英文定语从句的五步流水线</h3>
+<p><em>① 拆成两句 → ② 换掉从句重复词 → ③ 引导词提前 → ④ 判省略 → ⑤ 贴到先行词后</em></p>
+<p>两句合并必然出现同一个名词，按「英语忌重复」必须删一个。主句负责顶住骨架，绝不能掏空，所以永远「欺负从句」——把从句里重复的那个名词换成关系代词。</p>
+<p>下面用「我昨晚在天文台拍到的那颗彗星非常明亮」完整走一遍五步：</p>
+<ul>
+<li><strong>第 1 步 · 拆成两句完整简单句</strong><br/>主干：The comet was remarkably bright.<br/>从句原形：I photographed the comet at the observatory last night.</li>
+<li><strong>第 2 步 · 换掉从句里重复的 the comet（欺负从句）</strong><br/>comet 是物，且作 photographed 的宾语 → 换成 which 或 that：I photographed which/that at the observatory last night.</li>
+<li><strong>第 3 步 · 把引导词提到从句最前面</strong><br/>which/that I photographed at the observatory last night（注意后面不再留 the comet 或 it！）</li>
+<li><strong>第 4 步 · 判断能否省略</strong><br/>which/that 在从句里作宾语 → 可以省略；写出来则是强调。</li>
+<li><strong>第 5 步 · 紧贴先行词 comet 粘贴成型</strong><br/>The comet (which / that) I photographed at the observatory last night was remarkably bright.（昨晚我在天文台拍到的那颗彗星格外明亮。）</li>
+</ul>
+<blockquote><p>避坑：绝对禁止在从句里多留一个代词！不能写 The comet that I photographed it was bright，也不能写 The architect who she designed the library retired——关系代词已经顶替了那个词。</p></blockquote>
+<h2>三、关系代词分工、省略铁律与第四大原则</h2>
+<h3>who / whom / which / that 一眼选准（三问搞定）</h3>
+<p><em>一问人还是物 → 二问主语还是宾语 → 三问省不省</em></p>
+<ul>
+<li><strong>who · 指人，作从句主语（绝不能省）：The botanist who mapped this valley won an award.</strong><br/>绘制这片山谷植物图的植物学家获了奖。· who 就是从句主语，删掉会造成 mapped 和 won 双谓语撞车。</li>
+<li><strong>whom · 指人，作从句宾语（可省；口语也常用 who/that）：The violinist (whom / who / that) we met backstage plays Bach.</strong><br/>我们在后台见到的那位小提琴手拉巴赫作品。· 正式书面宾语位用 whom，日常口语常省略或用 who / that。</li>
+<li><strong>which · 指非人（物/动物），作主语不可省、作宾语可省：The lighthouse which guards the reef runs on solar power.</strong><br/>守卫暗礁的那座灯塔靠太阳能运转。· which 作主语不能省；若作宾语（The kayak which we rented）则可省。</li>
+<li><strong>that · 万能词（人/物皆可），作主语不可省、作宾语可省：The hiking boots (that) she recommended kept my feet dry.</strong><br/>她推荐的那双徒步靴让我的脚保持干爽。· that 作 recommended 的宾语，可省；若保留则强调「正是她推荐的那双」。</li>
+</ul>
+<blockquote><p>避坑：省略只看一个标准——引导词在从句里作宾语才能省，作主语绝不能省！绝不写 The robot cleans the pool is quiet（省掉主语位 which/that 后会主次不分）。</p></blockquote>
+<h3>第四大原则「能省而不省 = 强调」+ 【知识完善】三个实战边界</h3>
+<p><em>把课堂框架再往前推半步：主谓一致、介词后选词、以及与非谓语定语的轻重切换</em></p>
+<ul>
+<li><strong>第四大原则 · 能省而不省 = 强调：This is the exact lens that I borrowed for the eclipse.</strong><br/>这就是我为了拍日食借的那支镜头。· 宾语位刻意写出 that，相当于给从句加了下划线。</li>
+<li><strong>【知识完善】双层主谓一致：The satellites that orbit Mars transmit crisp images.</strong><br/>绕火星运行的卫星传回清晰图像。· 从句谓语 orbit 看先行词 satellites（复数），主句谓语 transmit 看主句主语 satellites（复数）；单数先行词则两处同步单数（The satellite that orbits Mars transmits...）。</li>
+<li><strong>【知识完善】介词紧跟其后时，不用 that：The shelf on which I store vinyl records is solid oak.</strong><br/>我放黑胶唱片的那层架子是实心橡木的。· 介词提到关系代词前时，物只能用 which，人只能用 whom，不能用 that，且不可省略。</li>
+<li><strong>【知识完善】定语从句 vs 非谓语轻重对照：the ferry crossing the strait（轻快）vs the ferry that crosses the strait every hour（信息重）</strong><br/>短信息用非谓语更利落，需要交代时态、主语或长细节时用定语从句更清楚。</li>
+</ul>
+<blockquote><p>口诀速记：人看主宾 who/whom，非人 which，万能 that；宾语可省主语留，能省不省表强调；先写主干再贴从，从句谓语跟先行。</p></blockquote>
+<p>来源与许可声明：本复习卡根据个人英语课程笔记整理并完善，全部例句为原创课外拓展表达，仅供手机速查复习（无习题）。查看 GitHub 讲义：<a href="https://github.com/ppboomhhh/english-grammar/blob/main/modules/m5-01-sentence-structure-and-relative-clauses.md">m5-01-sentence-structure-and-relative-clauses.md</a></p>
 ]]></description>
     </item>
   </channel>
